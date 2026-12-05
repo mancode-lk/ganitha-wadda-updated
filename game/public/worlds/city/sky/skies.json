@@ -1,0 +1,34 @@
+{
+ "schema": "ganitha.sky-index/1",
+ "zone": "city",
+ "skies": {
+  "main": {
+   "levels": [
+    21,
+    27
+   ],
+   "json": "main/sky.json",
+   "source": "syferfontein_18d_clear_puresky",
+   "timeOfDay": {
+    "id": "morning",
+    "label": "Morning"
+   },
+   "grade": "warm-morning",
+   "bytes": 2350201
+  },
+  "finale": {
+   "levels": [
+    28,
+    30
+   ],
+   "json": "finale/sky.json",
+   "source": "evening_road_01_puresky",
+   "timeOfDay": {
+    "id": "dusk",
+    "label": "Dusk"
+   },
+   "grade": "neon-dusk",
+   "bytes": 2726519
+  }
+ }
+}

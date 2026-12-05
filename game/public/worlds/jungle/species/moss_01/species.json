@@ -1,0 +1,504 @@
+{
+ "id": "moss_01",
+ "kind": "plant",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "moss_01",
+  "url": "https://polyhaven.com/a/moss_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/moss_01/moss_01_1k.gltf",
+   "polyhaven/moss_01/textures/moss_01_nor_gl_1k.jpg",
+   "polyhaven/moss_01/textures/moss_01_arm_1k.jpg",
+   "polyhaven/moss_01/moss_01.bin",
+   "polyhaven/moss_01/textures/moss_01_diff_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  2
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "moss_01_lod0.glb",
+   "bytes": 26064,
+   "tris": 204,
+   "maxTrisPerVariant": 24,
+   "target": 40
+  }
+ ],
+ "variants": [
+  {
+   "name": "moss_01_c",
+   "bounds": {
+    "min": [
+     -0.014,
+     0,
+     -0.009
+    ],
+    "max": [
+     0.004,
+     0.028,
+     0.005
+    ],
+    "center": [
+     -0.005,
+     0.014,
+     -0.002
+    ],
+    "radius": 0.015,
+    "radiusXZ": 0.017,
+    "height": 0.028
+   },
+   "offsetApplied": [
+    -0.0399,
+    0,
+    -0.0003
+   ],
+   "lod0": {
+    "mesh": "moss_01_c",
+    "tris": 24,
+    "verts": 24,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_d",
+   "bounds": {
+    "min": [
+     -0.006,
+     -0.004,
+     -0.006
+    ],
+    "max": [
+     0.008,
+     0.023,
+     0.01
+    ],
+    "center": [
+     0.001,
+     0.01,
+     0.002
+    ],
+    "radius": 0.014,
+    "radiusXZ": 0.01,
+    "height": 0.027
+   },
+   "offsetApplied": [
+    -0.053,
+    0,
+    0.001
+   ],
+   "lod0": {
+    "mesh": "moss_01_d",
+    "tris": 16,
+    "verts": 16,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_e",
+   "bounds": {
+    "min": [
+     -0.007,
+     0,
+     -0.005
+    ],
+    "max": [
+     0.004,
+     0.022,
+     0.008
+    ],
+    "center": [
+     -0.001,
+     0.011,
+     0.002
+    ],
+    "radius": 0.012,
+    "radiusXZ": 0.008,
+    "height": 0.022
+   },
+   "offsetApplied": [
+    -0.0803,
+    0,
+    -0.0001
+   ],
+   "lod0": {
+    "mesh": "moss_01_e",
+    "tris": 20,
+    "verts": 19,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_f",
+   "bounds": {
+    "min": [
+     -0.007,
+     0,
+     -0.007
+    ],
+    "max": [
+     0.006,
+     0.03,
+     0.006
+    ],
+    "center": [
+     0,
+     0.015,
+     0
+    ],
+    "radius": 0.015,
+    "radiusXZ": 0.007,
+    "height": 0.03
+   },
+   "offsetApplied": [
+    -0.097,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "moss_01_f",
+    "tris": 20,
+    "verts": 19,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_b",
+   "bounds": {
+    "min": [
+     -0.004,
+     0,
+     -0.005
+    ],
+    "max": [
+     0.005,
+     0.015,
+     0.004
+    ],
+    "center": [
+     0.001,
+     0.007,
+     0
+    ],
+    "radius": 0.007,
+    "radiusXZ": 0.005,
+    "height": 0.015
+   },
+   "offsetApplied": [
+    -0.0178,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "moss_01_b",
+    "tris": 16,
+    "verts": 16,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_g",
+   "bounds": {
+    "min": [
+     -0.006,
+     0,
+     -0.004
+    ],
+    "max": [
+     0.007,
+     0.022,
+     0.006
+    ],
+    "center": [
+     0,
+     0.011,
+     0.001
+    ],
+    "radius": 0.011,
+    "radiusXZ": 0.007,
+    "height": 0.022
+   },
+   "offsetApplied": [
+    -0.111,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "moss_01_g",
+    "tris": 16,
+    "verts": 16,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_a",
+   "bounds": {
+    "min": [
+     -0.009,
+     0,
+     -0.01
+    ],
+    "max": [
+     0.005,
+     0.026,
+     0.006
+    ],
+    "center": [
+     -0.002,
+     0.013,
+     -0.002
+    ],
+    "radius": 0.014,
+    "radiusXZ": 0.01,
+    "height": 0.026
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "moss_01_a",
+    "tris": 24,
+    "verts": 24,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_h",
+   "bounds": {
+    "min": [
+     -0.006,
+     0,
+     -0.006
+    ],
+    "max": [
+     0.005,
+     0.018,
+     0
+    ],
+    "center": [
+     0,
+     0.009,
+     -0.003
+    ],
+    "radius": 0.009,
+    "radiusXZ": 0.008,
+    "height": 0.018
+   },
+   "offsetApplied": [
+    -0.1563,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "moss_01_h",
+    "tris": 6,
+    "verts": 7,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_i",
+   "bounds": {
+    "min": [
+     -0.001,
+     0,
+     -0.006
+    ],
+    "max": [
+     0.016,
+     0.015,
+     0.007
+    ],
+    "center": [
+     0.008,
+     0.007,
+     0.001
+    ],
+    "radius": 0.011,
+    "radiusXZ": 0.016,
+    "height": 0.015
+   },
+   "offsetApplied": [
+    -0.1744,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "moss_01_i",
+    "tris": 6,
+    "verts": 7,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_j",
+   "bounds": {
+    "min": [
+     -0.013,
+     -0.002,
+     0
+    ],
+    "max": [
+     0.004,
+     0.007,
+     0.019
+    ],
+    "center": [
+     -0.004,
+     0.002,
+     0.009
+    ],
+    "radius": 0.011,
+    "radiusXZ": 0.02,
+    "height": 0.009
+   },
+   "offsetApplied": [
+    -0.2025,
+    0,
+    -0.0005
+   ],
+   "lod0": {
+    "mesh": "moss_01_j",
+    "tris": 8,
+    "verts": 8,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_tall_a",
+   "bounds": {
+    "min": [
+     -0.003,
+     0,
+     -0.007
+    ],
+    "max": [
+     0.018,
+     0.033,
+     0.004
+    ],
+    "center": [
+     0.007,
+     0.016,
+     -0.002
+    ],
+    "radius": 0.02,
+    "radiusXZ": 0.018,
+    "height": 0.034
+   },
+   "offsetApplied": [
+    -0.1233,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "moss_01_tall_a",
+    "tris": 24,
+    "verts": 24,
+    "target": 40
+   }
+  },
+  {
+   "name": "moss_01_tall_b",
+   "bounds": {
+    "min": [
+     -0.012,
+     0,
+     -0.006
+    ],
+    "max": [
+     0.006,
+     0.037,
+     0.006
+    ],
+    "center": [
+     -0.003,
+     0.018,
+     0
+    ],
+    "radius": 0.019,
+    "radiusXZ": 0.012,
+    "height": 0.037
+   },
+   "offsetApplied": [
+    -0.1442,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "moss_01_tall_b",
+    "tris": 24,
+    "verts": 24,
+    "target": 40
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "moss_01",
+   "family": "leaf-cutout",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "moss_01_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "moss_01_albedo.ktx2",
+   "role": "albedo+coverage",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), A coverage (alpha test / alpha-to-coverage at 0.5)",
+   "bytes": 23444
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0,
+  "flutterScale": 0.2,
+  "frondBend": false,
+  "worldStrength": 0.25,
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Tiny moss tufts (17 tris each) for the ballast between sleepers; no LOD1 (cull beyond 15 m)."
+ ]
+}

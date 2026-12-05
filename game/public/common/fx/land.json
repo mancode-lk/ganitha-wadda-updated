@@ -1,0 +1,117 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "land",
+ "class": "impact",
+ "durationS": 0.9,
+ "notes": "Landing (§15): a wider dust ring and puffs that spread sideways.",
+ "budget": 12,
+ "emitters": [
+  {
+   "name": "ring",
+   "blend": "alpha",
+   "cells": [
+    13,
+    13
+   ],
+   "frameMode": "fixed",
+   "billboard": "ground",
+   "anchor": "world",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "offset": [
+    0,
+    0.05,
+    0
+   ],
+   "lifeS": [
+    0.6,
+    0.6
+   ],
+   "speedMps": [
+    0,
+    0
+   ],
+   "sizeM": [
+    0.8,
+    0.8
+   ],
+   "sizeEnd": 3,
+   "colors": [
+    "#B79C7E"
+   ],
+   "alpha": [
+    0.55,
+    0
+   ],
+   "fade": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "name": "puffs",
+   "blend": "alpha",
+   "cells": [
+    0,
+    7
+   ],
+   "frameMode": "random",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    10,
+    10
+   ],
+   "shape": {
+    "type": "ring",
+    "radius": 0.4
+   },
+   "offset": [
+    0,
+    0.12,
+    0
+   ],
+   "dir": [
+    0,
+    0.3,
+    0
+   ],
+   "lifeS": [
+    0.45,
+    0.8
+   ],
+   "speedMps": [
+    1.2,
+    2.4
+   ],
+   "drag": 3.2,
+   "sizeM": [
+    0.2,
+    0.34
+   ],
+   "sizeEnd": 1.9,
+   "rotationDeg": [
+    0,
+    360
+   ],
+   "colors": [
+    "#B79C7E"
+   ],
+   "alpha": [
+    0.55,
+    0
+   ],
+   "fade": [
+    0.05,
+    0.3
+   ],
+   "soft": true
+  }
+ ]
+}

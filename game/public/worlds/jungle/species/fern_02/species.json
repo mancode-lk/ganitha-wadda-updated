@@ -1,0 +1,262 @@
+{
+ "id": "fern_02",
+ "kind": "plant",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "fern_02",
+  "url": "https://polyhaven.com/a/fern_02",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/fern_02/fern_02_1k.gltf",
+   "polyhaven/fern_02/textures/fern_02_arm_1k.jpg",
+   "polyhaven/fern_02/textures/fern_02_diff_1k.jpg",
+   "polyhaven/fern_02/textures/fern_02_nor_gl_1k.jpg",
+   "polyhaven/fern_02/fern_02.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.2,
+  1.6
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "fern_02_lod0.glb",
+   "bytes": 56148,
+   "tris": 4600,
+   "maxTrisPerVariant": 1500,
+   "target": 1500
+  },
+  {
+   "level": 1,
+   "file": "fern_02_lod1.glb",
+   "bytes": 30964,
+   "tris": 1800,
+   "maxTrisPerVariant": 450,
+   "target": 450
+  }
+ ],
+ "variants": [
+  {
+   "name": "fern_02_b",
+   "bounds": {
+    "min": [
+     -0.414,
+     -0.031,
+     -0.46
+    ],
+    "max": [
+     0.575,
+     0.397,
+     0.434
+    ],
+    "center": [
+     0.08,
+     0.183,
+     -0.013
+    ],
+    "radius": 0.656,
+    "radiusXZ": 0.725,
+    "height": 0.428
+   },
+   "offsetApplied": [
+    0.1136,
+    0,
+    -0.038
+   ],
+   "lod0": {
+    "mesh": "fern_02_b",
+    "tris": 1500,
+    "verts": 1061,
+    "target": 1500
+   },
+   "lod1": {
+    "mesh": "fern_02_b",
+    "tris": 450,
+    "verts": 394,
+    "target": 450
+   }
+  },
+  {
+   "name": "fern_02_c",
+   "bounds": {
+    "min": [
+     -0.439,
+     -0.029,
+     -0.409
+    ],
+    "max": [
+     0.435,
+     0.32,
+     0.356
+    ],
+    "center": [
+     -0.002,
+     0.146,
+     -0.027
+    ],
+    "radius": 0.509,
+    "radiusXZ": 0.501,
+    "height": 0.349
+   },
+   "offsetApplied": [
+    -1.0092,
+    0,
+    0.008
+   ],
+   "lod0": {
+    "mesh": "fern_02_c",
+    "tris": 1500,
+    "verts": 1049,
+    "target": 1500
+   },
+   "lod1": {
+    "mesh": "fern_02_c",
+    "tris": 450,
+    "verts": 390,
+    "target": 450
+   }
+  },
+  {
+   "name": "fern_02_a",
+   "bounds": {
+    "min": [
+     -0.306,
+     -0.029,
+     -0.275
+    ],
+    "max": [
+     0.246,
+     0.258,
+     0.338
+    ],
+    "center": [
+     -0.03,
+     0.115,
+     0.031
+    ],
+    "radius": 0.369,
+    "radiusXZ": 0.343,
+    "height": 0.287
+   },
+   "offsetApplied": [
+    -0.0081,
+    0,
+    -0.9642
+   ],
+   "lod0": {
+    "mesh": "fern_02_a",
+    "tris": 784,
+    "verts": 525,
+    "target": 1500
+   },
+   "lod1": {
+    "mesh": "fern_02_a",
+    "tris": 450,
+    "verts": 324,
+    "target": 450
+   }
+  },
+  {
+   "name": "fern_02_d",
+   "bounds": {
+    "min": [
+     -0.293,
+     -0.014,
+     -0.349
+    ],
+    "max": [
+     0.28,
+     0.2,
+     0.244
+    ],
+    "center": [
+     -0.007,
+     0.093,
+     -0.053
+    ],
+    "radius": 0.355,
+    "radiusXZ": 0.396,
+    "height": 0.213
+   },
+   "offsetApplied": [
+    -1.0025,
+    0,
+    -0.9973
+   ],
+   "lod0": {
+    "mesh": "fern_02_d",
+    "tris": 816,
+    "verts": 545,
+    "target": 1500
+   },
+   "lod1": {
+    "mesh": "fern_02_d",
+    "tris": 450,
+    "verts": 329,
+    "target": 450
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "fern_02",
+   "family": "leaf-cutout",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "fern_02_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "fern_02_albedo.ktx2",
+   "role": "albedo+coverage",
+   "size": [
+    1024,
+    1024
+   ],
+   "mips": 11,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), A coverage (alpha test / alpha-to-coverage at 0.5)",
+   "bytes": 138990
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.051,
+  "flutterScale": 1,
+  "frondBend": false,
+  "worldStrength": 0.25,
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

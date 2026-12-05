@@ -1,0 +1,149 @@
+{
+ "id": "painted_wooden_bench",
+ "kind": "prop",
+ "world": "city",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "painted_wooden_bench",
+  "url": "https://polyhaven.com/a/painted_wooden_bench",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/painted_wooden_bench/painted_wooden_bench_1k.gltf",
+   "polyhaven/painted_wooden_bench/textures/painted_wooden_bench_diff_1k.jpg",
+   "polyhaven/painted_wooden_bench/textures/painted_wooden_bench_nor_gl_1k.jpg",
+   "polyhaven/painted_wooden_bench/textures/painted_wooden_bench_arm_1k.jpg",
+   "polyhaven/painted_wooden_bench/painted_wooden_bench.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "painted_wooden_bench_lod0.glb",
+   "bytes": 9368,
+   "tris": 630,
+   "maxTrisPerVariant": 630,
+   "target": 700
+  },
+  {
+   "level": 1,
+   "file": "painted_wooden_bench_lod1.glb",
+   "bytes": 6592,
+   "tris": 300,
+   "maxTrisPerVariant": 300,
+   "target": 300
+  }
+ ],
+ "variants": [
+  {
+   "name": "painted_wooden_bench",
+   "bounds": {
+    "min": [
+     -0.576,
+     0,
+     -0.254
+    ],
+    "max": [
+     0.589,
+     0.889,
+     0.243
+    ],
+    "center": [
+     0.006,
+     0.444,
+     -0.005
+    ],
+    "radius": 0.774,
+    "radiusXZ": 0.641,
+    "height": 0.889
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "painted_wooden_bench",
+    "tris": 630,
+    "verts": 677,
+    "target": 700
+   },
+   "lod1": {
+    "mesh": "painted_wooden_bench",
+    "tris": 300,
+    "verts": 365,
+    "target": 300
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "painted_wooden_bench",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.706,
+   "textures": {
+    "albedo": "painted_wooden_bench_albedo.ktx2",
+    "normal": "painted_wooden_bench_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "painted_wooden_bench_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.706 (material roughnessFactor)",
+   "bytes": 63867
+  },
+  {
+   "file": "painted_wooden_bench_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 16648
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

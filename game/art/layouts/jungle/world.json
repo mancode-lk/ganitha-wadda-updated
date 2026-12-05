@@ -1,0 +1,103 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "world",
+  "zone": "jungle",
+  "title": "Kelani Valley morning railway (Jungle, levels 1-10)",
+  "notes": "WP07 (DESIGN 10.1). Kid scale 1.3x (9.1): lanes at x = -3, -1, 1, 3 with narrow-gauge rails at lane x +- 0.5. Every chunk carries the track kit (jt_track), the train's parallel line at x = -27 on a 0.6 m shelf (jt_far_track), a telegraph pole at x = 6.6, d = 20 and the periodic wire span (jt_wires). Track and structures share one trim atlas material (jungle_trim); ballast uses gravel_stones (world-space tiling). Lightmaps ship as ETC1S for both skies (the UASTC main-sky lightmaps of DESIGN 8.4 do not fit the 19 MB budget). Bake settings are modest (128 samples) because the GPU is shared.",
+  "loop": ["j_r1_forest", "j_r2_clearing", "j_r3_riverbank", "j_s1_bridge", "j_r4_bamboo", "j_r5_cutting", "j_s2_tunnel", "j_r6_banana", "j_r7_palms", "j_r8_approach", "j_s3_halt"],
+  "kit": "D:/ganitha/assets-build/jungle/kit/jungle_kit.glb",
+  "species": ["art/species/jungle.json"],
+  "speciesPacks": ["public/worlds/jungle/species", "public/common/species"],
+  "placeholders": {
+    "ph_tree": { "shape": "tree", "height": 12, "radius": 4.5, "color": [0.05, 0.11, 0.03], "trunk": [0.1, 0.075, 0.055], "wind": "tree", "shadow": "layer2" },
+    "ph_bush": { "shape": "bush", "height": 1.5, "radius": 1.0, "color": [0.05, 0.12, 0.03], "wind": "shrub" }
+  },
+  "skies": {
+    "main": { "sky": "sky/main/sky.json", "lut": "../../common/luts/lush-morning.png", "dusk": false },
+    "finale": { "sky": "sky/finale/sky.json", "lut": "../../common/luts/golden-shafts.png", "dusk": false }
+  },
+  "joinProfile": [[-60, 2.6], [-42, 1.6], [-31, 0.6], [-23, 0.6], [-17, 0.12], [-14, 0], [14, 0], [17, 0.12], [24, 0.5], [40, 1.5], [60, 2.6]],
+  "terrainLayers": ["forest_floor", "laterite", "grass_ground"],
+  "materials": {
+    "forest_floor": { "color": [0.142, 0.101, 0.06], "roughness": 0.95, "tile": 2, "texture": "forest_ground_04", "source": ["forest_ground_04"] },
+    "laterite": { "color": [0.108, 0.041, 0.023], "roughness": 0.9, "tile": 2, "texture": "red_laterite_soil_stones", "source": ["red_laterite_soil_stones"] },
+    "grass_ground": { "color": [0.2, 0.17, 0.07], "roughness": 0.95, "tile": 2, "texture": "leafy_grass", "source": ["leafy_grass"] },
+    "ballast": { "color": [0.068, 0.067, 0.063], "roughness": 0.78, "tile": 1.6, "texture": "gravel_stones", "source": ["gravel_stones"] },
+    "jungle_trim": {
+      "color": [0.18, 0.117, 0.058], "roughness": 0.7, "metalness": 0, "tile": 1,
+      "maps": { "albedo": "assets-build/jungle/kit/trim_albedo.png", "normal": "assets-build/jungle/kit/trim_normal.png", "orm": "assets-build/jungle/kit/trim_orm.png" },
+      "size": 1024,
+      "source": ["weathered_planks", "concrete_floor_01", "rusty_metal_02", "white_plaster_rough_01", "clay_roof_tiles_02", "corrugated_iron_02", "gravel_stones", "LeafSet029", "custom"],
+      "notes": "Trim atlas of kit_jungle.py: horizontal strips tiling in U plus 16 colour swatches; UV0 as authored (0..1, no world tiling). ORM (R AO, G roughness, B metalness) carries the per-strip roughness and the polished rail heads; albedo A is a constant."
+    },
+    "rock_wall": { "color": [0.0697, 0.0382, 0.0173], "roughness": 0.85, "tile": 3, "texture": "rock_wall_10", "source": ["rock_wall_10"] },
+    "lamp": { "color": [0.9, 0.8, 0.6], "roughness": 0.3, "tile": 1, "emissive": [1, 0.78, 0.5], "emissiveIntensity": 3, "source": ["custom"] },
+    "far_ground": { "color": [0.1308, 0.0941, 0.0215], "roughness": 0.95, "tile": 6, "texture": "aerial_grass_rock", "source": ["aerial_grass_rock"], "notes": "far strips and landmark hills" },
+    "leaf_litter": { "color": [0.1241, 0.0887, 0.0337], "roughness": 0.95, "tile": 2, "texture": "brown_mud_leaves_01", "source": ["brown_mud_leaves_01"], "notes": "third terrain layer of the forest chunks (R1, R4, R5, S2)" },
+    "monolith_rock": { "color": [0.3859, 0.327, 0.2627], "roughness": 0.9, "tile": 10, "texture": "rock_boulder_dry", "source": ["rock_boulder_dry"], "notes": "landmark monolith" },
+    "palm_frond": { "color": [0.1, 0.17, 0.03], "roughness": 0.6, "tile": 1, "maps": { "albedo": "assets-build/jungle/species/tex/palm_frond_albedo.png" }, "size": 256, "source": ["custom"], "notes": "custom strip: U along the frond (frond bend driven by uv.x), V bands per palm" },
+    "palm_bark": { "color": [0.0935, 0.072, 0.0564], "roughness": 0.85, "tile": 1.1, "texture": "palm_bark", "source": ["palm_bark"] },
+    "leaf_broad": { "color": [0.232, 0.381, 0.064], "roughness": 0.45, "tile": 1, "texture": "LeafSet022", "source": ["LeafSet022"], "notes": "opaque use (banana, colocasia, bamboo leaves): UVs stay inside the leaf interiors" },
+    "leaf_card": { "color": [0.232, 0.381, 0.064], "roughness": 0.45, "tile": 1, "texture": "LeafSet022", "source": ["LeafSet022"], "notes": "cut-out cards (canopy giant crown), alpha test 0.5" },
+    "jungle_ivy": { "color": [0.178, 0.3175, 0.0085], "roughness": 0.47, "tile": 1, "texture": "LeafSet029", "source": ["LeafSet029"] },
+    "bamboo_culm": { "color": [0.323, 0.33, 0.044], "roughness": 0.5, "tile": 1.6, "texture": "Bamboo001A", "source": ["Bamboo001A"] },
+    "canopy_bark": { "color": [0.105, 0.086, 0.052], "roughness": 0.9, "tile": 1.8, "texture": "bark_brown_02", "source": ["bark_brown_02"] }
+  },
+  "farStrips": {
+    "variants": 3,
+    "length": 64,
+    "xInner": 40,
+    "xOuter": 160,
+    "profile": [[40, 1.0], [60, 2.2], [80, 7], [110, 18], [135, 30], [160, 40]],
+    "noise": { "amp": 6, "scale": 30, "octaves": 3, "seed": 7 },
+    "material": "far_ground",
+    "impostors": [
+      { "species": "canopy_giant", "count": 10, "scale": [0.8, 1.15] },
+      { "species": "island_tree_02", "count": 20, "scale": [1.8, 2.6] },
+      { "species": "coconut_palm", "count": 10, "scale": [0.85, 1.15] },
+      { "species": "areca_palm", "count": 8, "scale": [0.9, 1.1] }
+    ],
+    "seed": 91
+  },
+  "backdrop": {
+    "radius": 900,
+    "cameraY": 4.1,
+    "elMin": -8,
+    "elMax": 37,
+    "width": 8192,
+    "height": 1024,
+    "samples": 24,
+    "ground": [0.055, 0.08, 0.032],
+    "ridges": [
+      { "distance": [380, 560], "azimuth": [-180, 180], "height": [24, 70], "scale": 120, "color": [0.05, 0.085, 0.032], "seed": 11, "trees": 45 },
+      { "distance": [600, 780], "azimuth": [-180, 180], "height": [45, 125], "scale": 210, "color": [0.065, 0.095, 0.048], "seed": 12, "trees": 25 },
+      { "distance": [840, 1150], "azimuth": [-180, 180], "height": [95, 250], "scale": 330, "color": [0.085, 0.105, 0.08], "seed": 13, "trees": 8 }
+    ],
+    "landmarks": []
+  },
+  "landmarks": [
+    { "id": "monolith", "asset": "jungle_monolith", "distance": 650, "azimuth": 28, "height": 175, "approach": 0.25 },
+    { "id": "stupa", "asset": "jungle_stupa", "distance": 460, "azimuth": -38, "height": 75, "approach": 0.2 }
+  ],
+  "life": {
+    "note": "Opaque block for WP10 (DESIGN 10.1 Life). Paths never enter the camera-to-gate volume (|x| <= 5.2 m, up to 5.5 m) while a question is active.",
+    "parrotFlocks": { "count": 2, "size": 12, "look": "green rose-ringed parakeets", "height": [12, 30] },
+    "hornbills": { "count": 2, "look": "grey hornbill pair", "perch": "canopy_giant" },
+    "butterflies": { "count": 12, "chunks": ["j_r2_clearing", "j_r6_banana", "j_s3_halt"] },
+    "motes": 200,
+    "fallingLeaves": 40,
+    "dragonflies": { "count": 8, "chunks": ["j_r3_riverbank", "j_s1_bridge"] },
+    "macaques": { "optional": true, "count": 2, "perch": "canopy_giant" },
+    "train": { "mover": "jungle_train", "chunk": "j_r2_clearing", "periodSeconds": 40, "line": "x = -27 (parallel line, > 20 m from the lanes)" },
+    "lightShafts": { "max": 6, "finale": "golden" },
+    "mist": { "river": ["j_r3_riverbank", "j_s1_bridge"], "waterfallSpray": "j_s1_bridge" },
+    "glowStrength": 0.6
+  },
+  "windStrength": 0.25,
+  "grassPalette": { "base": [0.03, 0.075, 0.015], "tip": [0.14, 0.26, 0.04], "dry": [0.22, 0.18, 0.07] },
+  "gateSkin": "teak-brass",
+  "obstacleSkin": "jungle",
+  "budgetMB": 18.11,
+  "lightmapCodec": { "main": "etc1s", "finale": "etc1s" },
+  "bake": { "samples": 128, "sunSamples": 24, "bounces": 3, "denoise": true, "neighbours": 2 }
+}

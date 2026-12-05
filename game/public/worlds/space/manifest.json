@@ -1,0 +1,908 @@
+{
+ "version": 1,
+ "zone": "space",
+ "generated": "2026-12-01T04:02:45.577Z",
+ "files": [
+  {
+   "path": "backdrop/main_0.ktx2",
+   "bytes": 77105,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "backdrop/main_1.ktx2",
+   "bytes": 69319,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r1_craters.glb",
+   "bytes": 113036,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_r1_craters.mask.png",
+   "bytes": 2626,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r1_craters.scatter.bin",
+   "bytes": 1344,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r2_domes.glb",
+   "bytes": 195568,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_r2_domes.mask.png",
+   "bytes": 2405,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r2_domes.scatter.bin",
+   "bytes": 960,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r3_crystals.glb",
+   "bytes": 154824,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_r3_crystals.mask.png",
+   "bytes": 2464,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r3_crystals.scatter.bin",
+   "bytes": 960,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r4_solar.glb",
+   "bytes": 224612,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_r4_solar.mask.png",
+   "bytes": 2440,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r4_solar.scatter.bin",
+   "bytes": 384,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r5_canyon_edge.glb",
+   "bytes": 136260,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_r5_canyon_edge.mask.png",
+   "bytes": 2623,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r5_canyon_edge.scatter.bin",
+   "bytes": 960,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r6_cargo.glb",
+   "bytes": 189992,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_r6_cargo.mask.png",
+   "bytes": 2546,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r6_cargo.scatter.bin",
+   "bytes": 768,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r7_antenna.glb",
+   "bytes": 182144,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_r7_antenna.mask.png",
+   "bytes": 2444,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r7_antenna.scatter.bin",
+   "bytes": 960,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r8_dust.glb",
+   "bytes": 123804,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_r8_dust.mask.png",
+   "bytes": 2460,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_r8_dust.scatter.bin",
+   "bytes": 1536,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_s1_dock.glb",
+   "bytes": 190708,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_s1_dock.mask.png",
+   "bytes": 2552,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_s1_dock.scatter.bin",
+   "bytes": 960,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_s2_canyon.glb",
+   "bytes": 200076,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_s2_canyon.mask.png",
+   "bytes": 2496,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_s2_canyon.scatter.bin",
+   "bytes": 240,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_s3_rocket.glb",
+   "bytes": 169688,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01",
+    "moon_meteor_01"
+   ]
+  },
+  {
+   "path": "chunks/s_s3_rocket.mask.png",
+   "bytes": 2505,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/s_s3_rocket.scatter.bin",
+   "bytes": 960,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far0.glb",
+   "bytes": 11348,
+   "sources": [
+    "custom",
+    "moon_01"
+   ]
+  },
+  {
+   "path": "far/far0.scatter.bin",
+   "bytes": 528,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far1.glb",
+   "bytes": 11556,
+   "sources": [
+    "custom",
+    "moon_01"
+   ]
+  },
+  {
+   "path": "far/far1.scatter.bin",
+   "bytes": 528,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far2.glb",
+   "bytes": 11336,
+   "sources": [
+    "custom",
+    "moon_01"
+   ]
+  },
+  {
+   "path": "far/far2.scatter.bin",
+   "bytes": 528,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "impostors/atlas.json",
+   "bytes": 2531,
+   "sources": [
+    "custom",
+    "moon_rock_02",
+    "moon_rock_04"
+   ]
+  },
+  {
+   "path": "impostors/atlas_albedo.ktx2",
+   "bytes": 174022,
+   "sources": [
+    "custom",
+    "moon_rock_02",
+    "moon_rock_04"
+   ]
+  },
+  {
+   "path": "impostors/atlas_normal_depth.ktx2",
+   "bytes": 117459,
+   "sources": [
+    "custom",
+    "moon_rock_02",
+    "moon_rock_04"
+   ]
+  },
+  {
+   "path": "lm/main/s_r1_craters.ktx2",
+   "bytes": 63430,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r1_craters.probes.png",
+   "bytes": 2229,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r2_domes.ktx2",
+   "bytes": 96816,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r2_domes.probes.png",
+   "bytes": 2672,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r3_crystals.ktx2",
+   "bytes": 87122,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r3_crystals.probes.png",
+   "bytes": 2415,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r4_solar.ktx2",
+   "bytes": 98751,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r4_solar.probes.png",
+   "bytes": 2420,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r5_canyon_edge.ktx2",
+   "bytes": 73878,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r5_canyon_edge.probes.png",
+   "bytes": 2225,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r6_cargo.ktx2",
+   "bytes": 89315,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r6_cargo.probes.png",
+   "bytes": 2415,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r7_antenna.ktx2",
+   "bytes": 87012,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r7_antenna.probes.png",
+   "bytes": 2346,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r8_dust.ktx2",
+   "bytes": 65740,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_r8_dust.probes.png",
+   "bytes": 2164,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_s1_dock.ktx2",
+   "bytes": 45041,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_s1_dock.probes.png",
+   "bytes": 1659,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_s2_canyon.ktx2",
+   "bytes": 40549,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_s2_canyon.probes.png",
+   "bytes": 1481,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_s3_rocket.ktx2",
+   "bytes": 44898,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/main/s_s3_rocket.probes.png",
+   "bytes": 2364,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/space_rocket.glb",
+   "bytes": 15448,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01"
+   ]
+  },
+  {
+   "path": "models/space_station.glb",
+   "bytes": 53748,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01"
+   ]
+  },
+  {
+   "path": "tex/space_trim/albedo.ktx2",
+   "bytes": 131248,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01"
+   ]
+  },
+  {
+   "path": "tex/space_trim/normal.ktx2",
+   "bytes": 44531,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01"
+   ]
+  },
+  {
+   "path": "tex/space_trim/orm.ktx2",
+   "bytes": 14680,
+   "sources": [
+    "MetalPlates017A",
+    "aerial_rocks_02",
+    "custom",
+    "metal_plate_02",
+    "moon_01"
+   ]
+  },
+  {
+   "path": "world.json",
+   "bytes": 26507,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "manifest.json",
+   "bytes": 14594,
+   "sources": [
+    "custom"
+   ]
+  }
+ ],
+ "sources": {
+  "backdrop/main_0.ktx2": [
+   "custom"
+  ],
+  "backdrop/main_1.ktx2": [
+   "custom"
+  ],
+  "chunks/s_r1_craters.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_r1_craters.mask.png": [
+   "custom"
+  ],
+  "chunks/s_r1_craters.scatter.bin": [
+   "custom"
+  ],
+  "chunks/s_r2_domes.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_r2_domes.mask.png": [
+   "custom"
+  ],
+  "chunks/s_r2_domes.scatter.bin": [
+   "custom"
+  ],
+  "chunks/s_r3_crystals.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_r3_crystals.mask.png": [
+   "custom"
+  ],
+  "chunks/s_r3_crystals.scatter.bin": [
+   "custom"
+  ],
+  "chunks/s_r4_solar.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_r4_solar.mask.png": [
+   "custom"
+  ],
+  "chunks/s_r4_solar.scatter.bin": [
+   "custom"
+  ],
+  "chunks/s_r5_canyon_edge.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_r5_canyon_edge.mask.png": [
+   "custom"
+  ],
+  "chunks/s_r5_canyon_edge.scatter.bin": [
+   "custom"
+  ],
+  "chunks/s_r6_cargo.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_r6_cargo.mask.png": [
+   "custom"
+  ],
+  "chunks/s_r6_cargo.scatter.bin": [
+   "custom"
+  ],
+  "chunks/s_r7_antenna.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_r7_antenna.mask.png": [
+   "custom"
+  ],
+  "chunks/s_r7_antenna.scatter.bin": [
+   "custom"
+  ],
+  "chunks/s_r8_dust.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_r8_dust.mask.png": [
+   "custom"
+  ],
+  "chunks/s_r8_dust.scatter.bin": [
+   "custom"
+  ],
+  "chunks/s_s1_dock.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_s1_dock.mask.png": [
+   "custom"
+  ],
+  "chunks/s_s1_dock.scatter.bin": [
+   "custom"
+  ],
+  "chunks/s_s2_canyon.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_s2_canyon.mask.png": [
+   "custom"
+  ],
+  "chunks/s_s2_canyon.scatter.bin": [
+   "custom"
+  ],
+  "chunks/s_s3_rocket.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01",
+   "moon_meteor_01"
+  ],
+  "chunks/s_s3_rocket.mask.png": [
+   "custom"
+  ],
+  "chunks/s_s3_rocket.scatter.bin": [
+   "custom"
+  ],
+  "far/far0.glb": [
+   "custom",
+   "moon_01"
+  ],
+  "far/far0.scatter.bin": [
+   "custom"
+  ],
+  "far/far1.glb": [
+   "custom",
+   "moon_01"
+  ],
+  "far/far1.scatter.bin": [
+   "custom"
+  ],
+  "far/far2.glb": [
+   "custom",
+   "moon_01"
+  ],
+  "far/far2.scatter.bin": [
+   "custom"
+  ],
+  "impostors/atlas.json": [
+   "custom",
+   "moon_rock_02",
+   "moon_rock_04"
+  ],
+  "impostors/atlas_albedo.ktx2": [
+   "custom",
+   "moon_rock_02",
+   "moon_rock_04"
+  ],
+  "impostors/atlas_normal_depth.ktx2": [
+   "custom",
+   "moon_rock_02",
+   "moon_rock_04"
+  ],
+  "lm/main/s_r1_craters.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_r1_craters.probes.png": [
+   "custom"
+  ],
+  "lm/main/s_r2_domes.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_r2_domes.probes.png": [
+   "custom"
+  ],
+  "lm/main/s_r3_crystals.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_r3_crystals.probes.png": [
+   "custom"
+  ],
+  "lm/main/s_r4_solar.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_r4_solar.probes.png": [
+   "custom"
+  ],
+  "lm/main/s_r5_canyon_edge.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_r5_canyon_edge.probes.png": [
+   "custom"
+  ],
+  "lm/main/s_r6_cargo.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_r6_cargo.probes.png": [
+   "custom"
+  ],
+  "lm/main/s_r7_antenna.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_r7_antenna.probes.png": [
+   "custom"
+  ],
+  "lm/main/s_r8_dust.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_r8_dust.probes.png": [
+   "custom"
+  ],
+  "lm/main/s_s1_dock.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_s1_dock.probes.png": [
+   "custom"
+  ],
+  "lm/main/s_s2_canyon.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_s2_canyon.probes.png": [
+   "custom"
+  ],
+  "lm/main/s_s3_rocket.ktx2": [
+   "custom"
+  ],
+  "lm/main/s_s3_rocket.probes.png": [
+   "custom"
+  ],
+  "models/space_rocket.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01"
+  ],
+  "models/space_station.glb": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01"
+  ],
+  "tex/space_trim/albedo.ktx2": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01"
+  ],
+  "tex/space_trim/normal.ktx2": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01"
+  ],
+  "tex/space_trim/orm.ktx2": [
+   "MetalPlates017A",
+   "aerial_rocks_02",
+   "custom",
+   "metal_plate_02",
+   "moon_01"
+  ],
+  "world.json": [
+   "custom"
+  ],
+  "manifest.json": [
+   "custom"
+  ]
+ },
+ "totalBytes": 3512263
+}

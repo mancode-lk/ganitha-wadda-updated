@@ -1,0 +1,282 @@
+{
+ "$schema": "../_schema.json",
+ "kind": "chunk",
+ "id": "s_s2_canyon",
+ "theme": "S2 Crystal canyon: rock walls close in, two rock arches span the deck, crystals glow at the wall feet",
+ "setPiece": true,
+ "length": 48,
+ "seed": 4701,
+ "atlas": [
+  2048,
+  1024
+ ],
+ "terrain": {
+  "layers": [
+   "regolith",
+   "craters",
+   "rocks"
+  ],
+  "sections": [
+   {
+    "d": 0,
+    "profile": "join"
+   },
+   {
+    "d": 6,
+    "profile": [
+     [
+      -60,
+      26
+     ],
+     [
+      -30,
+      19
+     ],
+     [
+      -17,
+      17.5
+     ],
+     [
+      -15.5,
+      4
+     ],
+     [
+      -14,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15.5,
+      4
+     ],
+     [
+      17,
+      17.5
+     ],
+     [
+      30,
+      19
+     ],
+     [
+      60,
+      26
+     ]
+    ]
+   },
+   {
+    "d": 42,
+    "profile": [
+     [
+      -60,
+      26
+     ],
+     [
+      -30,
+      19
+     ],
+     [
+      -17,
+      17.5
+     ],
+     [
+      -15.5,
+      4
+     ],
+     [
+      -14,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15.5,
+      4
+     ],
+     [
+      17,
+      17.5
+     ],
+     [
+      30,
+      19
+     ],
+     [
+      60,
+      26
+     ]
+    ]
+   },
+   {
+    "d": 48,
+    "profile": "join"
+   }
+  ],
+  "noise": {
+   "amp": 0.6,
+   "scale": 14,
+   "octaves": 3,
+   "fromX": 16,
+   "seed": 4704
+  },
+  "paint": [
+   {
+    "layer": 1,
+    "x": [
+     16,
+     40
+    ],
+    "side": "both",
+    "value": 0.55,
+    "feather": 5,
+    "noise": 0.85
+   },
+   {
+    "layer": 2,
+    "x": [
+     5.2,
+     9
+    ],
+    "side": "both",
+    "value": 0.35,
+    "feather": 1.5,
+    "noise": 0.8
+   }
+  ]
+ },
+ "kit": [
+  {
+   "asset": "st_deck",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mesh": "track"
+  },
+  {
+   "asset": "st_struts",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "asset": "st_canyon",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "asset": "st_canyon_arch_a",
+   "pos": [
+    0,
+    0,
+    14
+   ]
+  },
+  {
+   "asset": "st_canyon_arch_b",
+   "pos": [
+    0,
+    0,
+    34
+   ]
+  }
+ ],
+ "scatter": [
+  {
+   "species": "moon_rock_02",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 8.6,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 121
+  },
+  {
+   "species": "moon_rock_04",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 8.6,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 122
+  },
+  {
+   "species": "moon_rock_06",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 8.6,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 123
+  },
+  {
+   "species": "moon_rock_07",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 8.6,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 124
+  }
+ ],
+ "masks": [
+  {
+   "channel": "debris",
+   "x": [
+    5.2,
+    12
+   ],
+   "side": "both",
+   "value": 0.5,
+   "feather": 1,
+   "noise": 0.6
+  }
+ ],
+ "overhead": [
+  {
+   "d": [
+    12.3,
+    15.7
+   ],
+   "kind": "arch"
+  },
+  {
+   "d": [
+    32.3,
+    35.7
+   ],
+   "kind": "arch"
+  }
+ ],
+ "localLight": [
+  0.35,
+  0.22,
+  0.6
+ ]
+}

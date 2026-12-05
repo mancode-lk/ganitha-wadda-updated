@@ -1,0 +1,155 @@
+{
+ "format": "ig_vfx_index",
+ "version": 1,
+ "note": "WP10 effect data (DESIGN 15). Each <id>.json overrides the built-in defaults of src/game/fx/defs.ts at level load (emitters merge by name).",
+ "atlas": {
+  "url": "atlas.ktx2",
+  "size": 1024,
+  "grid": 8,
+  "cells": {
+   "puff": 0,
+   "star4": 8,
+   "star6": 9,
+   "glow": 10,
+   "twinkle": 11,
+   "ringThin": 12,
+   "ringSoft": 13,
+   "pulse": 14,
+   "streak": 15,
+   "confettiRect": 16,
+   "confettiCurl": 17,
+   "confettiDisc": 18,
+   "confettiStar": 19,
+   "leaf": 20,
+   "splash": 24,
+   "droplet": 28,
+   "sand": 29,
+   "splinter": 30,
+   "print": 31,
+   "mist": 32,
+   "bird": 36,
+   "butterfly": 40,
+   "dragonfly": 44,
+   "kite": 46,
+   "gull": 47,
+   "splashRing": 48,
+   "glint": 52,
+   "bubble": 53,
+   "dizzy": 54,
+   "spray": 55,
+   "petal": 56,
+   "pollen": 57
+  },
+  "painter": "scripts/blender/vfx_atlas.py"
+ },
+ "palette": {
+  "gold": "#FFC94A",
+  "goldLight": "#FFE7A0",
+  "mint": "#3EE6A0",
+  "coral": "#FF6B5A",
+  "white": "#F5F7FF",
+  "pink": "#FF8FC7",
+  "violet": "#A98BFF",
+  "orange": "#FFA54A",
+  "gateCyan": "#5AD7FF",
+  "dustJungle": "#B79C7E",
+  "dustTea": "#A99179",
+  "sand": "#E8D3A8",
+  "water": "#E2EEF4",
+  "energy": "#B48CFF",
+  "splinter": "#C89A66",
+  "mist": "#EEF3F2"
+ },
+ "effects": {
+  "correct": {
+   "class": "feedback",
+   "durationS": 2.2,
+   "budget": 150,
+   "peak": 146
+  },
+  "wrong": {
+   "class": "feedback",
+   "durationS": 2.4,
+   "budget": 42,
+   "peak": 41
+  },
+  "bump": {
+   "class": "impact",
+   "durationS": 1.2,
+   "budget": 50,
+   "peak": 47
+  },
+  "coin": {
+   "class": "feedback",
+   "durationS": 0.6,
+   "budget": 13,
+   "peak": 13
+  },
+  "jump": {
+   "class": "impact",
+   "durationS": 0.8,
+   "budget": 8,
+   "peak": 7
+  },
+  "land": {
+   "class": "impact",
+   "durationS": 0.9,
+   "budget": 12,
+   "peak": 11
+  },
+  "gateOn": {
+   "class": "feedback",
+   "durationS": 1,
+   "budget": 24,
+   "peak": 6
+  },
+  "gateOff": {
+   "class": "feedback",
+   "durationS": 1.2,
+   "budget": 8,
+   "peak": 8
+  },
+  "speedLines": {
+   "class": "screen",
+   "durationS": 0.4,
+   "budget": 1,
+   "peak": 1
+  },
+  "footDust": {
+   "class": "footstep",
+   "durationS": 0.7,
+   "budget": 2,
+   "peak": 2
+  },
+  "footSand": {
+   "class": "footstep",
+   "durationS": 0.7,
+   "budget": 3,
+   "peak": 3
+  },
+  "footSplash": {
+   "class": "footstep",
+   "durationS": 0.6,
+   "budget": 3,
+   "peak": 3
+  },
+  "footEnergy": {
+   "class": "footstep",
+   "durationS": 0.9,
+   "budget": 2,
+   "peak": 2
+  },
+  "waterfallMist": {
+   "class": "water",
+   "durationS": 3.2,
+   "budget": 1,
+   "peak": 1
+  },
+  "waterfallSplash": {
+   "class": "water",
+   "durationS": 1.1,
+   "budget": 4,
+   "peak": 4
+  }
+ }
+}

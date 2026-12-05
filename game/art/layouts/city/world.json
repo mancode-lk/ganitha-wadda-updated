@@ -1,0 +1,102 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "world",
+  "zone": "city",
+  "title": "Colombo-inspired seaside city (City, levels 21-30)",
+  "notes": "WP12 (DESIGN 10.3). Kid scale 1.3x. The track is a 4-lane asphalt road (ct_road: lane paint, kerbs at |x| 5.0-5.25, paver sidewalks to |x| 9). Every chunk has street-lamp pairs at d 4, 20, 36 (|x| 6.7/6.9, heads at |x| 5.4-5.6, 7.2 m up; emissive group dusk_lights, lit and baked for the dusk finale only), power poles and wire bundles on the left (x -8.0), colonial shophouses with icon-only signs from |x| 9, the coastal railway viaduct at x +27 (the train mover), the sea beyond x ~36 on the right (WP10 ocean, 'ocean' block injected by scripts/world/finish_pack_beach_city.mjs) and a back street at x -18..-30 on the left with side-road traffic (movers, never in the lanes). Neon blade signs (magenta, amber, violet; >= 7.7 m from the lane centre) light up at dusk; their positions and the lamp heads go to world.json 'lamps' for the wet-road streaks. L3 towers with the EmissiveWindow window atlas are the zone module's band (src/game/world/zones/city).",
+  "loop": ["c_r1_shops", "c_r2_park", "c_r3_market", "c_s1_railway", "c_r4_roundabout", "c_r5_promenade", "c_s2_green", "c_r6_towers", "c_r7_school", "c_r8_canal", "c_s3_bazaar"],
+  "kit": "D:/ganitha/assets-build/city/kit/city_kit.glb",
+  "species": ["art/species/city.json", "art/species/jungle.json"],
+  "speciesPacks": ["public/worlds/city/species", "public/common/species", "public/worlds/jungle/species"],
+  "placeholders": {
+    "ph_tree": { "shape": "tree", "height": 11, "radius": 5, "color": [0.05, 0.11, 0.03], "trunk": [0.1, 0.075, 0.055], "wind": "tree", "shadow": "layer2" },
+    "ph_bush": { "shape": "bush", "height": 1.2, "radius": 0.9, "color": [0.06, 0.12, 0.03], "wind": "shrub" }
+  },
+  "skies": {
+    "main": { "sky": "sky/main/sky.json", "lut": "../../common/luts/warm-morning.png", "dusk": false },
+    "finale": { "sky": "sky/finale/sky.json", "lut": "../../common/luts/neon-dusk.png", "dusk": true }
+  },
+  "joinProfile": [[-60, 0.6], [-40, 0.4], [-25, 0.2], [-16, 0.05], [-14, 0], [14, 0], [16, 0.05], [24, 0.15], [33, 0.3], [35.5, 0.12], [37, -0.4], [42, -1.4], [50, -2.4], [60, -3.0]],
+  "terrainLayers": ["pavers_ground", "asphalt_ground", "park_grass"],
+  "materials": {
+    "pavers_ground": { "color": [0.3, 0.29, 0.27], "roughness": 0.85, "tile": 2.4, "texture": "concrete_pavers", "source": ["concrete_pavers"] },
+    "asphalt_ground": { "color": [0.09, 0.09, 0.09], "roughness": 0.8, "tile": 4, "texture": "asphalt_02", "source": ["asphalt_02"] },
+    "park_grass": {
+      "color": [0.12, 0.17, 0.05], "roughness": 0.92, "tile": 3,
+      "maps": { "albedo": "assets-src/cc0/polyhaven/leafy_grass/leafy_grass_diff_1k.jpg", "normal": "assets-src/cc0/polyhaven/leafy_grass/leafy_grass_nor_gl_1k.jpg" },
+      "size": 512, "source": ["leafy_grass"], "notes": "parks and the seafront green (third terrain layer) and the far strips"
+    },
+    "road": { "color": [0.09, 0.09, 0.09], "roughness": 0.62, "tile": 4, "texture": "asphalt_02", "source": ["asphalt_02"], "notes": "the road surface (world-space box UVs, metres / 4), a little glossier than the back streets: the wet-after-rain look" },
+    "city_trim": {
+      "color": [0.4, 0.36, 0.3], "roughness": 0.7, "metalness": 0, "tile": 1,
+      "maps": { "albedo": "assets-build/city/kit/trim_albedo.png", "normal": "assets-build/city/kit/trim_normal.png", "orm": "assets-build/city/kit/trim_orm.png" },
+      "size": 1024,
+      "source": ["concrete_pavers", "concrete_floor_01", "white_stucco_02", "yellow_plaster_02", "blue_plaster_weathered", "red_plaster_weathered", "painted_plaster_wall", "red_brick_03", "clay_roof_tiles_02", "painted_metal_shutter", "corrugated_iron_02", "concrete_tile_facade", "custom"],
+      "notes": "Trim atlas of kit_city.py (plaster, brick, roof, shutter, facade bands, shape murals, icon-only shop signs, 16 swatches)."
+    },
+    "lamp": { "color": [0.22, 0.2, 0.17], "roughness": 0.25, "tile": 1, "emissive": [1, 0.74, 0.45], "emissiveIntensity": 3.5, "source": ["custom"], "notes": "sodium lamp heads, lit shop windows and paper lanterns (one material, emissive group dusk_lights: lit and baked at dusk only)" },
+    "neon": { "color": [0.8, 0.5, 0.8], "roughness": 0.2, "tile": 1, "emissive": [1, 0.3, 0.85], "emissiveIntensity": 5, "source": ["custom"] },
+    "neon_magenta": { "color": [0.75, 0.42, 0.7], "roughness": 0.2, "tile": 1, "emissive": [1, 0.22, 0.82], "emissiveIntensity": 5, "source": ["custom"], "notes": "R3: magenta, never the reserved coral/mint/cyan" },
+    "neon_amber": { "color": [0.8, 0.62, 0.4], "roughness": 0.2, "tile": 1, "emissive": [1, 0.62, 0.18], "emissiveIntensity": 5, "source": ["custom"] },
+    "neon_violet": { "color": [0.55, 0.45, 0.8], "roughness": 0.2, "tile": 1, "emissive": [0.58, 0.32, 1], "emissiveIntensity": 5, "source": ["custom"] },
+    "palm_frond": { "color": [0.1, 0.17, 0.03], "roughness": 0.6, "tile": 1, "maps": { "albedo": "assets-build/jungle/species/tex/palm_frond_albedo.png" }, "size": 256, "source": ["custom"] },
+    "palm_bark": { "color": [0.0935, 0.072, 0.0564], "roughness": 0.85, "tile": 1.1, "texture": "palm_bark", "source": ["palm_bark"] },
+    "canopy_bark": { "color": [0.105, 0.086, 0.052], "roughness": 0.9, "tile": 1.8, "texture": "bark_brown_02", "source": ["bark_brown_02"] },
+    "leaf_card": { "color": [0.232, 0.381, 0.064], "roughness": 0.45, "tile": 1, "texture": "LeafSet022", "source": ["LeafSet022"] },
+    "jungle_ivy": { "color": [0.178, 0.3175, 0.0085], "roughness": 0.47, "tile": 1, "maps": { "albedo": "assets-build/jungle/species/tex/leafset029_rgba.png" }, "size": 256, "source": ["LeafSet029"] }
+  },
+  "farStrips": {
+    "variants": 3,
+    "length": 64,
+    "xInner": 40,
+    "xOuter": 160,
+    "profile": [[40, 0.4], [60, 0.6], [90, 1.0], [120, 1.6], [160, 2.4]],
+    "noise": { "amp": 0.4, "scale": 30, "octaves": 2, "seed": 27 },
+    "material": "park_grass",
+    "impostors": [
+      { "species": "coconut_palm", "count": 14, "scale": [0.85, 1.1] },
+      { "species": "canopy_giant", "count": 4, "scale": [0.55, 0.7] }
+    ],
+    "seed": 127
+  },
+  "backdrop": {
+    "radius": 900,
+    "cameraY": 4.1,
+    "elMin": -8,
+    "elMax": 37,
+    "width": 8192,
+    "height": 1024,
+    "samples": 24,
+    "ground": [0.12, 0.12, 0.11],
+    "ridges": [
+      { "distance": [420, 600], "azimuth": [-176, -6], "height": [18, 60], "scale": 45, "color": [0.16, 0.16, 0.16], "seed": 31, "trees": 0 },
+      { "distance": [640, 860], "azimuth": [-170, -10], "height": [30, 95], "scale": 60, "color": [0.19, 0.19, 0.2], "seed": 32, "trees": 0 },
+      { "distance": [900, 1150], "azimuth": [-160, -20], "height": [40, 110], "scale": 330, "color": [0.12, 0.14, 0.12], "seed": 33, "trees": 4 }
+    ],
+    "landmarks": []
+  },
+  "landmarks": [
+    { "id": "lotus-tower", "asset": "city_lotus_tower", "distance": 820, "azimuth": -22, "height": 232, "approach": 0.3 },
+    { "id": "clock-tower", "asset": "city_clock_tower", "distance": 380, "azimuth": -48, "height": 46, "approach": 0.2 },
+    { "id": "harbour-cranes", "asset": "city_cranes", "distance": 700, "azimuth": 38, "height": 62, "approach": 0.25 }
+  ],
+  "life": {
+    "note": "Opaque block for WP10 (DESIGN 10.3 Life). Paths never enter the camera-to-gate volume (|x| <= 5.2 m, up to 5.5 m) while a question is active.",
+    "crows": { "count": 6, "perch": ["ct_power_pole", "ct_lamp"], "takeOffAsRunnerPasses": true },
+    "pigeons": { "count": 10, "x": [6, 9], "takeOffAsRunnerPasses": true },
+    "kites": { "count": 5, "chunks": ["c_s2_green", "c_r5_promenade"], "x": [14, 40], "height": [18, 36] },
+    "steam": { "chunks": ["c_r3_market", "c_s2_green", "c_s3_bazaar"], "from": "ct_food_cart" },
+    "flags": { "chunks": ["c_s3_bazaar"] },
+    "traffic": { "movers": ["city_tuktuk", "city_bus"], "where": "the back street x -22..-27 and the R4 roundabout ring (|x| >= 17); never in the lanes", "draws": 2 },
+    "train": { "mover": "city_train", "periodSeconds": 35, "line": "the coastal viaduct at x +27, 4.6 m up" },
+    "dusk": { "levels": [28, 30], "lamps": "world.json lamps.lights (kind lamp)", "neon": "world.json lamps.lights (kind neon)", "streaks": "elongated additive quads on the wet road below every lamp head and neon sign", "grade": "neon-dusk", "glowStrength": 1.0 },
+    "glowStrength": 0.7
+  },
+  "windStrength": 0.3,
+  "grassPalette": { "base": [0.04, 0.08, 0.02], "tip": [0.2, 0.3, 0.07], "dry": [0.3, 0.27, 0.12] },
+  "gateSkin": "aluminium",
+  "obstacleSkin": "city",
+  "budgetMB": 19,
+  "lightmapCodec": { "main": "etc1s", "finale": "etc1s" },
+  "bake": { "samples": 128, "sunSamples": 24, "bounces": 3, "denoise": true, "neighbours": 2 }
+}

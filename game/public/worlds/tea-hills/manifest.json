@@ -1,0 +1,1558 @@
+{
+ "version": 1,
+ "zone": "tea-hills",
+ "generated": "2026-12-01T03:48:49.581Z",
+ "files": [
+  {
+   "path": "backdrop/finale_0.ktx2",
+   "bytes": 99691,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/finale_1.ktx2",
+   "bytes": 87663,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/main_0.ktx2",
+   "bytes": 94685,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/main_1.ktx2",
+   "bytes": 83410,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "chunks/t_r1_terraces.glb",
+   "bytes": 436928,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_r1_terraces.mask.png",
+   "bytes": 1149,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r1_terraces.scatter.bin",
+   "bytes": 1968,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r2_valley.glb",
+   "bytes": 337232,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_r2_valley.mask.png",
+   "bytes": 1079,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r2_valley.scatter.bin",
+   "bytes": 2496,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r3_pluckers.glb",
+   "bytes": 408956,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_r3_pluckers.mask.png",
+   "bytes": 1368,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r3_pluckers.scatter.bin",
+   "bytes": 2928,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r4_eucalyptus.glb",
+   "bytes": 235092,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_r4_eucalyptus.mask.png",
+   "bytes": 1081,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r4_eucalyptus.scatter.bin",
+   "bytes": 3312,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r5_stream.glb",
+   "bytes": 373168,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_r5_stream.mask.png",
+   "bytes": 1238,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r5_stream.scatter.bin",
+   "bytes": 3024,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r6_bungalow.glb",
+   "bytes": 324792,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_r6_bungalow.mask.png",
+   "bytes": 2985,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r6_bungalow.scatter.bin",
+   "bytes": 5376,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r7_outcrop.glb",
+   "bytes": 300360,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_r7_outcrop.mask.png",
+   "bytes": 1143,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r7_outcrop.scatter.bin",
+   "bytes": 2592,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r8_hairpin.glb",
+   "bytes": 270764,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_r8_hairpin.mask.png",
+   "bytes": 1360,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_r8_hairpin.scatter.bin",
+   "bytes": 3648,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_s1_viaduct.glb",
+   "bytes": 409076,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_s1_viaduct.mask.png",
+   "bytes": 1154,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_s1_viaduct.scatter.bin",
+   "bytes": 2208,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_s2_factory.glb",
+   "bytes": 307032,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_s2_factory.mask.png",
+   "bytes": 1394,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_s2_factory.scatter.bin",
+   "bytes": 2640,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_s3_waterfall.glb",
+   "bytes": 261048,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rocky_trail",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/t_s3_waterfall.mask.png",
+   "bytes": 1291,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/t_s3_waterfall.scatter.bin",
+   "bytes": 3984,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far0.glb",
+   "bytes": 11780,
+   "sources": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far0.scatter.bin",
+   "bytes": 1536,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far1.glb",
+   "bytes": 11680,
+   "sources": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far1.scatter.bin",
+   "bytes": 1536,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far2.glb",
+   "bytes": 11764,
+   "sources": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far2.scatter.bin",
+   "bytes": 1536,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "impostors/atlas.json",
+   "bytes": 2565,
+   "sources": [
+    "LeafSet024",
+    "LeafSet026",
+    "bark_bluegum",
+    "bark_willow_02",
+    "custom"
+   ]
+  },
+  {
+   "path": "impostors/atlas_albedo.ktx2",
+   "bytes": 195460,
+   "sources": [
+    "LeafSet024",
+    "LeafSet026",
+    "bark_bluegum",
+    "bark_willow_02",
+    "custom"
+   ]
+  },
+  {
+   "path": "impostors/atlas_normal_depth.ktx2",
+   "bytes": 101788,
+   "sources": [
+    "LeafSet024",
+    "LeafSet026",
+    "bark_bluegum",
+    "bark_willow_02",
+    "custom"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r1_terraces.ktx2",
+   "bytes": 94594,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r1_terraces.probes.png",
+   "bytes": 1435,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r2_valley.ktx2",
+   "bytes": 94039,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r2_valley.probes.png",
+   "bytes": 1469,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r3_pluckers.ktx2",
+   "bytes": 86182,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r3_pluckers.probes.png",
+   "bytes": 1211,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r4_eucalyptus.ktx2",
+   "bytes": 83361,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r4_eucalyptus.probes.png",
+   "bytes": 1209,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r5_stream.ktx2",
+   "bytes": 97521,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r5_stream.probes.png",
+   "bytes": 1548,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r6_bungalow.ktx2",
+   "bytes": 94652,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r6_bungalow.probes.png",
+   "bytes": 1546,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r7_outcrop.ktx2",
+   "bytes": 91078,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r7_outcrop.probes.png",
+   "bytes": 1310,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r8_hairpin.ktx2",
+   "bytes": 88840,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_r8_hairpin.probes.png",
+   "bytes": 1433,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_s1_viaduct.ktx2",
+   "bytes": 53663,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_s1_viaduct.probes.png",
+   "bytes": 1197,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_s2_factory.ktx2",
+   "bytes": 52015,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_s2_factory.probes.png",
+   "bytes": 2803,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_s3_waterfall.ktx2",
+   "bytes": 55942,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/t_s3_waterfall.probes.png",
+   "bytes": 1664,
+   "sources": [
+    "custom",
+    "kloppenheim_06_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r1_terraces.ktx2",
+   "bytes": 89131,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r1_terraces.probes.png",
+   "bytes": 1459,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r2_valley.ktx2",
+   "bytes": 91972,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r2_valley.probes.png",
+   "bytes": 1493,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r3_pluckers.ktx2",
+   "bytes": 94213,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r3_pluckers.probes.png",
+   "bytes": 1546,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r4_eucalyptus.ktx2",
+   "bytes": 97422,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r4_eucalyptus.probes.png",
+   "bytes": 1671,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r5_stream.ktx2",
+   "bytes": 91008,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r5_stream.probes.png",
+   "bytes": 1689,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r6_bungalow.ktx2",
+   "bytes": 92346,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r6_bungalow.probes.png",
+   "bytes": 1704,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r7_outcrop.ktx2",
+   "bytes": 96704,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r7_outcrop.probes.png",
+   "bytes": 1545,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r8_hairpin.ktx2",
+   "bytes": 80112,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_r8_hairpin.probes.png",
+   "bytes": 1483,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_s1_viaduct.ktx2",
+   "bytes": 52090,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_s1_viaduct.probes.png",
+   "bytes": 1508,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_s2_factory.ktx2",
+   "bytes": 45094,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_s2_factory.probes.png",
+   "bytes": 2559,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_s3_waterfall.ktx2",
+   "bytes": 52739,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/t_s3_waterfall.probes.png",
+   "bytes": 1417,
+   "sources": [
+    "custom",
+    "kloofendal_28d_misty_puresky"
+   ]
+  },
+  {
+   "path": "models/eucalyptus_lod0.glb",
+   "bytes": 117752,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/eucalyptus_lod1.glb",
+   "bytes": 40740,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/silver_oak_lod0.glb",
+   "bytes": 143496,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/silver_oak_lod1.glb",
+   "bytes": 43744,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/tea_bush_lod0.glb",
+   "bytes": 34136,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/tea_bush_lod1.glb",
+   "bytes": 11792,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/tea_peak.glb",
+   "bytes": 74420,
+   "sources": [
+    "LeafSet024",
+    "custom",
+    "mountainside",
+    "rock_wall_10"
+   ]
+  },
+  {
+   "path": "models/tea_train.glb",
+   "bytes": 12840,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "rock_wall_10",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "tex/far_ground/albedo.ktx2",
+   "bytes": 21826,
+   "sources": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/far_ground/nh.ktx2",
+   "bytes": 66649,
+   "sources": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/far_tea/albedo.ktx2",
+   "bytes": 21834,
+   "sources": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/far_tea/nh.ktx2",
+   "bytes": 66649,
+   "sources": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/tea_rows/albedo.ktx2",
+   "bytes": 55498,
+   "sources": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/tea_rows/nh.ktx2",
+   "bytes": 252509,
+   "sources": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/tea_trim/albedo.ktx2",
+   "bytes": 190822,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "rock_wall_10",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "tex/tea_trim/normal.ktx2",
+   "bytes": 73447,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "rock_wall_10",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "tex/tea_trim/orm.ktx2",
+   "bytes": 15911,
+   "sources": [
+    "LeafSet024",
+    "cobblestone_floor_08",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "mossy_stone_wall",
+    "rock_wall_10",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "world.json",
+   "bytes": 43094,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "manifest.json",
+   "bytes": 28373,
+   "sources": [
+    "custom"
+   ]
+  }
+ ],
+ "sources": {
+  "backdrop/finale_0.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "backdrop/finale_1.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "backdrop/main_0.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "backdrop/main_1.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "chunks/t_r1_terraces.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_r1_terraces.mask.png": [
+   "custom"
+  ],
+  "chunks/t_r1_terraces.scatter.bin": [
+   "custom"
+  ],
+  "chunks/t_r2_valley.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_r2_valley.mask.png": [
+   "custom"
+  ],
+  "chunks/t_r2_valley.scatter.bin": [
+   "custom"
+  ],
+  "chunks/t_r3_pluckers.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_r3_pluckers.mask.png": [
+   "custom"
+  ],
+  "chunks/t_r3_pluckers.scatter.bin": [
+   "custom"
+  ],
+  "chunks/t_r4_eucalyptus.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_r4_eucalyptus.mask.png": [
+   "custom"
+  ],
+  "chunks/t_r4_eucalyptus.scatter.bin": [
+   "custom"
+  ],
+  "chunks/t_r5_stream.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_r5_stream.mask.png": [
+   "custom"
+  ],
+  "chunks/t_r5_stream.scatter.bin": [
+   "custom"
+  ],
+  "chunks/t_r6_bungalow.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_r6_bungalow.mask.png": [
+   "custom"
+  ],
+  "chunks/t_r6_bungalow.scatter.bin": [
+   "custom"
+  ],
+  "chunks/t_r7_outcrop.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_r7_outcrop.mask.png": [
+   "custom"
+  ],
+  "chunks/t_r7_outcrop.scatter.bin": [
+   "custom"
+  ],
+  "chunks/t_r8_hairpin.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_r8_hairpin.mask.png": [
+   "custom"
+  ],
+  "chunks/t_r8_hairpin.scatter.bin": [
+   "custom"
+  ],
+  "chunks/t_s1_viaduct.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_s1_viaduct.mask.png": [
+   "custom"
+  ],
+  "chunks/t_s1_viaduct.scatter.bin": [
+   "custom"
+  ],
+  "chunks/t_s2_factory.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_s2_factory.mask.png": [
+   "custom"
+  ],
+  "chunks/t_s2_factory.scatter.bin": [
+   "custom"
+  ],
+  "chunks/t_s3_waterfall.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rocky_trail",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/t_s3_waterfall.mask.png": [
+   "custom"
+  ],
+  "chunks/t_s3_waterfall.scatter.bin": [
+   "custom"
+  ],
+  "far/far0.glb": [
+   "LeafSet024",
+   "custom"
+  ],
+  "far/far0.scatter.bin": [
+   "custom"
+  ],
+  "far/far1.glb": [
+   "LeafSet024",
+   "custom"
+  ],
+  "far/far1.scatter.bin": [
+   "custom"
+  ],
+  "far/far2.glb": [
+   "LeafSet024",
+   "custom"
+  ],
+  "far/far2.scatter.bin": [
+   "custom"
+  ],
+  "impostors/atlas.json": [
+   "LeafSet024",
+   "LeafSet026",
+   "bark_bluegum",
+   "bark_willow_02",
+   "custom"
+  ],
+  "impostors/atlas_albedo.ktx2": [
+   "LeafSet024",
+   "LeafSet026",
+   "bark_bluegum",
+   "bark_willow_02",
+   "custom"
+  ],
+  "impostors/atlas_normal_depth.ktx2": [
+   "LeafSet024",
+   "LeafSet026",
+   "bark_bluegum",
+   "bark_willow_02",
+   "custom"
+  ],
+  "lm/finale/t_r1_terraces.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r1_terraces.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r2_valley.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r2_valley.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r3_pluckers.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r3_pluckers.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r4_eucalyptus.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r4_eucalyptus.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r5_stream.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r5_stream.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r6_bungalow.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r6_bungalow.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r7_outcrop.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r7_outcrop.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r8_hairpin.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_r8_hairpin.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_s1_viaduct.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_s1_viaduct.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_s2_factory.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_s2_factory.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_s3_waterfall.ktx2": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/finale/t_s3_waterfall.probes.png": [
+   "custom",
+   "kloppenheim_06_puresky"
+  ],
+  "lm/main/t_r1_terraces.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r1_terraces.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r2_valley.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r2_valley.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r3_pluckers.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r3_pluckers.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r4_eucalyptus.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r4_eucalyptus.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r5_stream.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r5_stream.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r6_bungalow.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r6_bungalow.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r7_outcrop.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r7_outcrop.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r8_hairpin.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_r8_hairpin.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_s1_viaduct.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_s1_viaduct.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_s2_factory.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_s2_factory.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_s3_waterfall.ktx2": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "lm/main/t_s3_waterfall.probes.png": [
+   "custom",
+   "kloofendal_28d_misty_puresky"
+  ],
+  "models/eucalyptus_lod0.glb": [
+   "custom"
+  ],
+  "models/eucalyptus_lod1.glb": [
+   "custom"
+  ],
+  "models/silver_oak_lod0.glb": [
+   "custom"
+  ],
+  "models/silver_oak_lod1.glb": [
+   "custom"
+  ],
+  "models/tea_bush_lod0.glb": [
+   "custom"
+  ],
+  "models/tea_bush_lod1.glb": [
+   "custom"
+  ],
+  "models/tea_peak.glb": [
+   "LeafSet024",
+   "custom",
+   "mountainside",
+   "rock_wall_10"
+  ],
+  "models/tea_train.glb": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "rock_wall_10",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "tex/far_ground/albedo.ktx2": [
+   "LeafSet024",
+   "custom"
+  ],
+  "tex/far_ground/nh.ktx2": [
+   "LeafSet024",
+   "custom"
+  ],
+  "tex/far_tea/albedo.ktx2": [
+   "LeafSet024",
+   "custom"
+  ],
+  "tex/far_tea/nh.ktx2": [
+   "LeafSet024",
+   "custom"
+  ],
+  "tex/tea_rows/albedo.ktx2": [
+   "LeafSet024",
+   "custom"
+  ],
+  "tex/tea_rows/nh.ktx2": [
+   "LeafSet024",
+   "custom"
+  ],
+  "tex/tea_trim/albedo.ktx2": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "rock_wall_10",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "tex/tea_trim/normal.ktx2": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "rock_wall_10",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "tex/tea_trim/orm.ktx2": [
+   "LeafSet024",
+   "cobblestone_floor_08",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "mossy_stone_wall",
+   "rock_wall_10",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "world.json": [
+   "custom"
+  ],
+  "manifest.json": [
+   "custom"
+  ]
+ },
+ "totalBytes": 7544109
+}

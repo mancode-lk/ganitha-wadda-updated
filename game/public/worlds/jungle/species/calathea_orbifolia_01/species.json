@@ -1,0 +1,181 @@
+{
+ "id": "calathea_orbifolia_01",
+ "kind": "plant",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "calathea_orbifolia_01",
+  "url": "https://polyhaven.com/a/calathea_orbifolia_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/calathea_orbifolia_01/calathea_orbifolia_01_1k.gltf",
+   "polyhaven/calathea_orbifolia_01/textures/calathea_orbifolia_01_arm_1k.jpg",
+   "polyhaven/calathea_orbifolia_01/textures/calathea_orbifolia_01_diff_1k.jpg",
+   "polyhaven/calathea_orbifolia_01/calathea_orbifolia_01.bin",
+   "polyhaven/calathea_orbifolia_01/textures/calathea_orbifolia_01_nor_gl_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.2,
+  1.5
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "calathea_orbifolia_01_lod0.glb",
+   "bytes": 64424,
+   "tris": 7446,
+   "maxTrisPerVariant": 4000,
+   "target": 4000
+  },
+  {
+   "level": 1,
+   "file": "calathea_orbifolia_01_lod1.glb",
+   "bytes": 27444,
+   "tris": 2400,
+   "maxTrisPerVariant": 1200,
+   "target": 1200
+  }
+ ],
+ "variants": [
+  {
+   "name": "calathea_orbifolia_01_a",
+   "bounds": {
+    "min": [
+     -0.295,
+     -0.008,
+     -0.318
+    ],
+    "max": [
+     0.305,
+     0.416,
+     0.208
+    ],
+    "center": [
+     0.005,
+     0.204,
+     -0.055
+    ],
+    "radius": 0.357,
+    "radiusXZ": 0.325,
+    "height": 0.424
+   },
+   "offsetApplied": [
+    0.9983,
+    0,
+    -0.0023
+   ],
+   "lod0": {
+    "mesh": "calathea_orbifolia_01_a",
+    "tris": 4000,
+    "verts": 2369,
+    "target": 4000
+   },
+   "lod1": {
+    "mesh": "calathea_orbifolia_01_a",
+    "tris": 1200,
+    "verts": 792,
+    "target": 1200
+   }
+  },
+  {
+   "name": "calathea_orbifolia_01_b",
+   "bounds": {
+    "min": [
+     -0.18,
+     -0.006,
+     -0.199
+    ],
+    "max": [
+     0.168,
+     0.297,
+     0.241
+    ],
+    "center": [
+     -0.006,
+     0.146,
+     0.021
+    ],
+    "radius": 0.241,
+    "radiusXZ": 0.257,
+    "height": 0.303
+   },
+   "offsetApplied": [
+    -0.0011,
+    0,
+    -0.0014
+   ],
+   "lod0": {
+    "mesh": "calathea_orbifolia_01_b",
+    "tris": 3446,
+    "verts": 1990,
+    "target": 4000
+   },
+   "lod1": {
+    "mesh": "calathea_orbifolia_01_b",
+    "tris": 1200,
+    "verts": 750,
+    "target": 1200
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "calathea_orbifolia_01",
+   "family": "leaf",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "calathea_orbifolia_01_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "calathea_orbifolia_01_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), no alpha",
+   "bytes": 61709
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.051,
+  "flutterScale": 1,
+  "frondBend": false,
+  "worldStrength": 0.25,
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

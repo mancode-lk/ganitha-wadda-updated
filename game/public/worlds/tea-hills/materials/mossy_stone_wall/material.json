@@ -1,0 +1,135 @@
+{
+  "schema": "ganitha.material/1",
+  "generator": "scripts/assets/textures.mjs",
+  "generatorVersion": 4,
+  "built": "2026-11-29",
+  "id": "mossy_stone_wall",
+  "world": "tea-hills",
+  "class": "trim",
+  "classLabel": "Prop and structure material",
+  "family": "WorldMaterial",
+  "use": "0.5 m wall edges; low-wall barrier obstacle; mossy-stone gate frame",
+  "priority": 0.45,
+  "trackLayer": false,
+  "alphaMode": "OPAQUE",
+  "doubleSided": false,
+  "tiling": {
+    "metres": [
+      2.6,
+      2.6
+    ],
+    "note": "World metres per texture repeat (estimate; confirm at lookdev). Terrain and track layers use 2 m (§8.5); kit materials include the 1.3x kid scale (§9.1)."
+  },
+  "uvConvention": "KTX2 is uploaded with flipY = false: texel row 0 is the top of the image (glTF convention, v = 0 at the top).",
+  "normalConvention": "OpenGL (+Y towards the top of the image), as a glTF normalTexture. With flipY = false and the derivative tangent frame use normalScale (1, -1) like GLTFLoader; with glTF vertex tangents use (1, 1).",
+  "maps": {
+    "albedoRough": {
+      "file": "albedo_rough.ktx2",
+      "width": 1024,
+      "height": 1024,
+      "levels": 11,
+      "bytes": 350447,
+      "encoding": "ETC1S",
+      "settings": {
+        "qualityLevel": 160,
+        "compressionLevel": 2,
+        "supercompression": "BasisLZ"
+      },
+      "colorSpace": "srgb",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "base colour (sRGB), texture AO pre-multiplied by factors.aoInAlbedo",
+        "a": "roughness (linear, perceptual roughness as authored)"
+      },
+      "skipLevels": {
+        "low": 1,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 1398128,
+        "high": 1398128,
+        "ultra": 1398128
+      },
+      "verify": {
+        "psnrRGB": 31.45,
+        "psnrA": 40.61
+      }
+    },
+    "normal": {
+      "file": "normal.ktx2",
+      "width": 512,
+      "height": 512,
+      "levels": 10,
+      "bytes": 326741,
+      "encoding": "UASTC",
+      "settings": {
+        "uastcLevel": 1,
+        "rdo": 1,
+        "supercompression": "zstd 19",
+        "normalMapMode": true,
+        "mipRenormalize": true
+      },
+      "colorSpace": "linear",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "tangent-space normal XYZ, OpenGL convention (+Y towards the top of the image), n = rgb * 2 - 1"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 349552,
+        "high": 349552,
+        "ultra": 349552
+      },
+      "verify": {
+        "meanDeg": 2.87,
+        "p95Deg": 6.1
+      }
+    }
+  },
+  "factors": {
+    "normalStrength": 1,
+    "roughness": 1,
+    "metalness": 0,
+    "aoInAlbedo": 0.5
+  },
+  "tierMaxSize": {
+    "low": 512,
+    "medium": 1024,
+    "high": 1024,
+    "ultra": 1024
+  },
+  "stats": {
+    "albedoMeanLinear": [
+      0.0856,
+      0.0651,
+      0.037
+    ],
+    "roughnessMean": 0.912,
+    "roughnessMedian": 0.914,
+    "metalnessMax": 0.078,
+    "metalFraction": 0,
+    "opaqueFraction": 1,
+    "albedoMeanSrgb": "#534836"
+  },
+  "notes": [],
+  "source": {
+    "site": "Poly Haven",
+    "page": "https://polyhaven.com/a/mossy_stone_wall",
+    "license": "CC0 1.0 Universal (public domain)",
+    "ledger": [
+      "polyhaven\\mossy_stone_wall\\mossy_stone_wall_diff_1k.jpg",
+      "polyhaven\\mossy_stone_wall\\mossy_stone_wall_nor_gl_1k.jpg",
+      "polyhaven\\mossy_stone_wall\\mossy_stone_wall_arm_1k.jpg"
+    ],
+    "resolution": "1024x1024"
+  }
+}

@@ -1,0 +1,1720 @@
+{
+ "version": 1,
+ "zone": "beach",
+ "generated": "2026-12-01T04:21:39.011Z",
+ "files": [
+  {
+   "path": "backdrop/finale_0.ktx2",
+   "bytes": 48644,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/finale_1.ktx2",
+   "bytes": 36637,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/main_0.ktx2",
+   "bytes": 52396,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/main_1.ktx2",
+   "bytes": 29469,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "chunks/b_r1_open.glb",
+   "bytes": 120796,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_r1_open.mask.png",
+   "bytes": 5598,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r1_open.scatter.bin",
+   "bytes": 4176,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r2_dunes.glb",
+   "bytes": 119468,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_r2_dunes.mask.png",
+   "bytes": 5345,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r2_dunes.scatter.bin",
+   "bytes": 5184,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r3_cove.glb",
+   "bytes": 116948,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_r3_cove.mask.png",
+   "bytes": 4979,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r3_cove.scatter.bin",
+   "bytes": 3600,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r4_village.glb",
+   "bytes": 179820,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_r4_village.mask.png",
+   "bytes": 4472,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r4_village.scatter.bin",
+   "bytes": 2736,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r5_cabanas.glb",
+   "bytes": 161444,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_r5_cabanas.mask.png",
+   "bytes": 4791,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r5_cabanas.scatter.bin",
+   "bytes": 3408,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r6_grove.glb",
+   "bytes": 113560,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_r6_grove.mask.png",
+   "bytes": 5343,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r6_grove.scatter.bin",
+   "bytes": 4992,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r7_lifeguard.glb",
+   "bytes": 143156,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_r7_lifeguard.mask.png",
+   "bytes": 5488,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r7_lifeguard.scatter.bin",
+   "bytes": 3024,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r8_seawall.glb",
+   "bytes": 122896,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_r8_seawall.mask.png",
+   "bytes": 4096,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_r8_seawall.scatter.bin",
+   "bytes": 2976,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_s1_pier.glb",
+   "bytes": 238144,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_s1_pier.mask.png",
+   "bytes": 4049,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_s1_pier.scatter.bin",
+   "bytes": 2928,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_s2_fort.glb",
+   "bytes": 146856,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_s2_fort.mask.png",
+   "bytes": 3274,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_s2_fort.scatter.bin",
+   "bytes": 2304,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_s3_lagoon.glb",
+   "bytes": 136808,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coast_sand_05",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "chunks/b_s3_lagoon.mask.png",
+   "bytes": 227,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/b_s3_lagoon.scatter.bin",
+   "bytes": 2496,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far0.glb",
+   "bytes": 7076,
+   "sources": [
+    "aerial_grass_rock",
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far0.scatter.bin",
+   "bytes": 1104,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far1.glb",
+   "bytes": 7224,
+   "sources": [
+    "aerial_grass_rock",
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far1.scatter.bin",
+   "bytes": 1104,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far2.glb",
+   "bytes": 7064,
+   "sources": [
+    "aerial_grass_rock",
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far2.scatter.bin",
+   "bytes": 1200,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "impostors/atlas.json",
+   "bytes": 2773,
+   "sources": [
+    "custom",
+    "palm_bark"
+   ]
+  },
+  {
+   "path": "impostors/atlas_albedo.ktx2",
+   "bytes": 225552,
+   "sources": [
+    "custom",
+    "palm_bark"
+   ]
+  },
+  {
+   "path": "impostors/atlas_normal_depth.ktx2",
+   "bytes": 112872,
+   "sources": [
+    "custom",
+    "palm_bark"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r1_open.ktx2",
+   "bytes": 140577,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r1_open.probes.png",
+   "bytes": 1434,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r2_dunes.ktx2",
+   "bytes": 144905,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r2_dunes.probes.png",
+   "bytes": 1735,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r3_cove.ktx2",
+   "bytes": 143915,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r3_cove.probes.png",
+   "bytes": 1660,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r4_village.ktx2",
+   "bytes": 195841,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r4_village.probes.png",
+   "bytes": 1604,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r5_cabanas.ktx2",
+   "bytes": 203835,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r5_cabanas.probes.png",
+   "bytes": 1851,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r6_grove.ktx2",
+   "bytes": 142788,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r6_grove.probes.png",
+   "bytes": 1769,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r7_lifeguard.ktx2",
+   "bytes": 180285,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r7_lifeguard.probes.png",
+   "bytes": 1739,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r8_seawall.ktx2",
+   "bytes": 190778,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_r8_seawall.probes.png",
+   "bytes": 1491,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_s1_pier.ktx2",
+   "bytes": 126612,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_s1_pier.probes.png",
+   "bytes": 1652,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_s2_fort.ktx2",
+   "bytes": 119040,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_s2_fort.probes.png",
+   "bytes": 1961,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_s3_lagoon.ktx2",
+   "bytes": 198708,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/b_s3_lagoon.probes.png",
+   "bytes": 1453,
+   "sources": [
+    "custom",
+    "qwantani_sunset_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r1_open.ktx2",
+   "bytes": 155259,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r1_open.probes.png",
+   "bytes": 1466,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r2_dunes.ktx2",
+   "bytes": 149679,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r2_dunes.probes.png",
+   "bytes": 1438,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r3_cove.ktx2",
+   "bytes": 150102,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r3_cove.probes.png",
+   "bytes": 1392,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r4_village.ktx2",
+   "bytes": 183845,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r4_village.probes.png",
+   "bytes": 1269,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r5_cabanas.ktx2",
+   "bytes": 200224,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r5_cabanas.probes.png",
+   "bytes": 1503,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r6_grove.ktx2",
+   "bytes": 171841,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r6_grove.probes.png",
+   "bytes": 1737,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r7_lifeguard.ktx2",
+   "bytes": 165497,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r7_lifeguard.probes.png",
+   "bytes": 1390,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r8_seawall.ktx2",
+   "bytes": 177489,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_r8_seawall.probes.png",
+   "bytes": 1194,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_s1_pier.ktx2",
+   "bytes": 114742,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_s1_pier.probes.png",
+   "bytes": 1322,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_s2_fort.ktx2",
+   "bytes": 117725,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_s2_fort.probes.png",
+   "bytes": 1863,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_s3_lagoon.ktx2",
+   "bytes": 194224,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/b_s3_lagoon.probes.png",
+   "bytes": 1356,
+   "sources": [
+    "custom",
+    "qwantani_late_afternoon_puresky"
+   ]
+  },
+  {
+   "path": "models/beach_lighthouse.glb",
+   "bytes": 25876,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "aerial_grass_rock",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coral_fort_wall_01",
+    "custom",
+    "rock_wall_10",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "models/beach_oruwa_sail.glb",
+   "bytes": 13920,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "models/beach_palm_a_lod0.glb",
+   "bytes": 104884,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/beach_palm_a_lod1.glb",
+   "bytes": 23688,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/beach_palm_b_lod0.glb",
+   "bytes": 104152,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/beach_palm_b_lod1.glb",
+   "bytes": 22424,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/beach_sailboat.glb",
+   "bytes": 3960,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "models/coconut_palm_lod0.glb",
+   "bytes": 108524,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/coconut_palm_lod1.glb",
+   "bytes": 23524,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/beach_trim/albedo.ktx2",
+   "bytes": 196520,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "tex/beach_trim/normal.ktx2",
+   "bytes": 71212,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "tex/beach_trim/orm.ktx2",
+   "bytes": 17841,
+   "sources": [
+    "Net002A",
+    "Rope001",
+    "blue_painted_planks",
+    "coast_sand_01",
+    "coral_fort_wall_01",
+    "custom",
+    "sandstone_blocks_05",
+    "thatch_roof_angled",
+    "weathered_planks",
+    "white_plaster_rough_01",
+    "white_sandstone_bricks",
+    "wood_floor_deck"
+   ]
+  },
+  {
+   "path": "tex/dune_grass/albedo.ktx2",
+   "bytes": 69772,
+   "sources": [
+    "aerial_grass_rock"
+   ]
+  },
+  {
+   "path": "tex/dune_grass/normal.ktx2",
+   "bytes": 335893,
+   "sources": [
+    "aerial_grass_rock"
+   ]
+  },
+  {
+   "path": "tex/palm_frond/albedo.ktx2",
+   "bytes": 13215,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "world.json",
+   "bytes": 54040,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "manifest.json",
+   "bytes": 31589,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_r1_open.png",
+   "bytes": 17271,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_r2_dunes.png",
+   "bytes": 4799,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_r3_cove.png",
+   "bytes": 13125,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_s1_pier.png",
+   "bytes": 18100,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_r4_village.png",
+   "bytes": 16783,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_r5_cabanas.png",
+   "bytes": 15982,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_s2_fort.png",
+   "bytes": 14127,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_r6_grove.png",
+   "bytes": 17884,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_r7_lifeguard.png",
+   "bytes": 17336,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_r8_seawall.png",
+   "bytes": 14366,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "shore/b_s3_lagoon.png",
+   "bytes": 4799,
+   "sources": [
+    "custom"
+   ]
+  }
+ ],
+ "sources": {
+  "backdrop/finale_0.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "backdrop/finale_1.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "backdrop/main_0.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "backdrop/main_1.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "chunks/b_r1_open.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_r1_open.mask.png": [
+   "custom"
+  ],
+  "chunks/b_r1_open.scatter.bin": [
+   "custom"
+  ],
+  "chunks/b_r2_dunes.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_r2_dunes.mask.png": [
+   "custom"
+  ],
+  "chunks/b_r2_dunes.scatter.bin": [
+   "custom"
+  ],
+  "chunks/b_r3_cove.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_r3_cove.mask.png": [
+   "custom"
+  ],
+  "chunks/b_r3_cove.scatter.bin": [
+   "custom"
+  ],
+  "chunks/b_r4_village.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_r4_village.mask.png": [
+   "custom"
+  ],
+  "chunks/b_r4_village.scatter.bin": [
+   "custom"
+  ],
+  "chunks/b_r5_cabanas.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_r5_cabanas.mask.png": [
+   "custom"
+  ],
+  "chunks/b_r5_cabanas.scatter.bin": [
+   "custom"
+  ],
+  "chunks/b_r6_grove.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_r6_grove.mask.png": [
+   "custom"
+  ],
+  "chunks/b_r6_grove.scatter.bin": [
+   "custom"
+  ],
+  "chunks/b_r7_lifeguard.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_r7_lifeguard.mask.png": [
+   "custom"
+  ],
+  "chunks/b_r7_lifeguard.scatter.bin": [
+   "custom"
+  ],
+  "chunks/b_r8_seawall.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_r8_seawall.mask.png": [
+   "custom"
+  ],
+  "chunks/b_r8_seawall.scatter.bin": [
+   "custom"
+  ],
+  "chunks/b_s1_pier.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_s1_pier.mask.png": [
+   "custom"
+  ],
+  "chunks/b_s1_pier.scatter.bin": [
+   "custom"
+  ],
+  "chunks/b_s2_fort.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_s2_fort.mask.png": [
+   "custom"
+  ],
+  "chunks/b_s2_fort.scatter.bin": [
+   "custom"
+  ],
+  "chunks/b_s3_lagoon.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coast_sand_05",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "chunks/b_s3_lagoon.mask.png": [
+   "custom"
+  ],
+  "chunks/b_s3_lagoon.scatter.bin": [
+   "custom"
+  ],
+  "far/far0.glb": [
+   "aerial_grass_rock",
+   "custom"
+  ],
+  "far/far0.scatter.bin": [
+   "custom"
+  ],
+  "far/far1.glb": [
+   "aerial_grass_rock",
+   "custom"
+  ],
+  "far/far1.scatter.bin": [
+   "custom"
+  ],
+  "far/far2.glb": [
+   "aerial_grass_rock",
+   "custom"
+  ],
+  "far/far2.scatter.bin": [
+   "custom"
+  ],
+  "impostors/atlas.json": [
+   "custom",
+   "palm_bark"
+  ],
+  "impostors/atlas_albedo.ktx2": [
+   "custom",
+   "palm_bark"
+  ],
+  "impostors/atlas_normal_depth.ktx2": [
+   "custom",
+   "palm_bark"
+  ],
+  "lm/finale/b_r1_open.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r1_open.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r2_dunes.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r2_dunes.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r3_cove.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r3_cove.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r4_village.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r4_village.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r5_cabanas.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r5_cabanas.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r6_grove.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r6_grove.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r7_lifeguard.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r7_lifeguard.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r8_seawall.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_r8_seawall.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_s1_pier.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_s1_pier.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_s2_fort.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_s2_fort.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_s3_lagoon.ktx2": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/finale/b_s3_lagoon.probes.png": [
+   "custom",
+   "qwantani_sunset_puresky"
+  ],
+  "lm/main/b_r1_open.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r1_open.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r2_dunes.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r2_dunes.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r3_cove.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r3_cove.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r4_village.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r4_village.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r5_cabanas.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r5_cabanas.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r6_grove.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r6_grove.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r7_lifeguard.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r7_lifeguard.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r8_seawall.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_r8_seawall.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_s1_pier.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_s1_pier.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_s2_fort.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_s2_fort.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_s3_lagoon.ktx2": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "lm/main/b_s3_lagoon.probes.png": [
+   "custom",
+   "qwantani_late_afternoon_puresky"
+  ],
+  "models/beach_lighthouse.glb": [
+   "Net002A",
+   "Rope001",
+   "aerial_grass_rock",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coral_fort_wall_01",
+   "custom",
+   "rock_wall_10",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "models/beach_oruwa_sail.glb": [
+   "Net002A",
+   "Rope001",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "models/beach_palm_a_lod0.glb": [
+   "custom"
+  ],
+  "models/beach_palm_a_lod1.glb": [
+   "custom"
+  ],
+  "models/beach_palm_b_lod0.glb": [
+   "custom"
+  ],
+  "models/beach_palm_b_lod1.glb": [
+   "custom"
+  ],
+  "models/beach_sailboat.glb": [
+   "Net002A",
+   "Rope001",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "models/coconut_palm_lod0.glb": [
+   "custom"
+  ],
+  "models/coconut_palm_lod1.glb": [
+   "custom"
+  ],
+  "tex/beach_trim/albedo.ktx2": [
+   "Net002A",
+   "Rope001",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "tex/beach_trim/normal.ktx2": [
+   "Net002A",
+   "Rope001",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "tex/beach_trim/orm.ktx2": [
+   "Net002A",
+   "Rope001",
+   "blue_painted_planks",
+   "coast_sand_01",
+   "coral_fort_wall_01",
+   "custom",
+   "sandstone_blocks_05",
+   "thatch_roof_angled",
+   "weathered_planks",
+   "white_plaster_rough_01",
+   "white_sandstone_bricks",
+   "wood_floor_deck"
+  ],
+  "tex/dune_grass/albedo.ktx2": [
+   "aerial_grass_rock"
+  ],
+  "tex/dune_grass/normal.ktx2": [
+   "aerial_grass_rock"
+  ],
+  "tex/palm_frond/albedo.ktx2": [
+   "custom"
+  ],
+  "world.json": [
+   "custom"
+  ],
+  "manifest.json": [
+   "custom"
+  ],
+  "shore/b_r1_open.png": [
+   "custom"
+  ],
+  "shore/b_r2_dunes.png": [
+   "custom"
+  ],
+  "shore/b_r3_cove.png": [
+   "custom"
+  ],
+  "shore/b_s1_pier.png": [
+   "custom"
+  ],
+  "shore/b_r4_village.png": [
+   "custom"
+  ],
+  "shore/b_r5_cabanas.png": [
+   "custom"
+  ],
+  "shore/b_s2_fort.png": [
+   "custom"
+  ],
+  "shore/b_r6_grove.png": [
+   "custom"
+  ],
+  "shore/b_r7_lifeguard.png": [
+   "custom"
+  ],
+  "shore/b_r8_seawall.png": [
+   "custom"
+  ],
+  "shore/b_s3_lagoon.png": [
+   "custom"
+  ]
+ },
+ "totalBytes": 7196293
+}

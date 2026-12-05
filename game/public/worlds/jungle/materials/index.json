@@ -1,0 +1,157 @@
+{
+  "schema": "ganitha.materials-index/1",
+  "generator": "scripts/assets/textures.mjs",
+  "built": "2026-11-29",
+  "pack": "jungle",
+  "totalBytes": 3252563,
+  "gpuBytesASTCIfAllResident": {
+    "low": 5505504,
+    "medium": 7602656,
+    "high": 7602656,
+    "ultra": 7602656
+  },
+  "budgets": {
+    "jungle": {
+      "budgetBytes": 3000000,
+      "bytes": 2723937
+    },
+    "jungle-foliage": {
+      "budgetBytes": 600000,
+      "bytes": 528626
+    }
+  },
+  "materials": [
+    {
+      "id": "aerial_grass_rock",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "aerial_grass_rock/",
+      "bytes": 192380,
+      "maps": {
+        "albedoRough": "aerial_grass_rock/albedo_rough.ktx2",
+        "normalHeight": "aerial_grass_rock/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        12,
+        12
+      ]
+    },
+    {
+      "id": "Bamboo001A",
+      "class": "bark",
+      "family": "WorldMaterial",
+      "dir": "Bamboo001A/",
+      "bytes": 256191,
+      "maps": {
+        "albedoRough": "Bamboo001A/albedo_rough.ktx2",
+        "normal": "Bamboo001A/normal.ktx2"
+      },
+      "tilingMetres": [
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "id": "brown_mud_leaves_01",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "brown_mud_leaves_01/",
+      "bytes": 450983,
+      "maps": {
+        "albedoRough": "brown_mud_leaves_01/albedo_rough.ktx2",
+        "normalHeight": "brown_mud_leaves_01/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "forest_ground_04",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "forest_ground_04/",
+      "bytes": 438451,
+      "maps": {
+        "albedoRough": "forest_ground_04/albedo_rough.ktx2",
+        "normalHeight": "forest_ground_04/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "gravel_stones",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "gravel_stones/",
+      "bytes": 709516,
+      "maps": {
+        "albedoRough": "gravel_stones/albedo_rough.ktx2",
+        "normalHeight": "gravel_stones/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "LeafSet029",
+      "class": "foliage",
+      "family": "FoliageMaterial",
+      "dir": "LeafSet029/",
+      "bytes": 528626,
+      "maps": {
+        "albedoAlpha": "LeafSet029/albedo_alpha.ktx2",
+        "normalThickness": "LeafSet029/normal_thickness.ktx2"
+      },
+      "tilingMetres": null
+    },
+    {
+      "id": "leafy_grass",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "leafy_grass/",
+      "bytes": 192544,
+      "maps": {
+        "albedoRough": "leafy_grass/albedo_rough.ktx2",
+        "normalHeight": "leafy_grass/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "rock_boulder_dry",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "rock_boulder_dry/",
+      "bytes": 190901,
+      "maps": {
+        "albedoRough": "rock_boulder_dry/albedo_rough.ktx2",
+        "normalHeight": "rock_boulder_dry/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "rusty_metal_02",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "rusty_metal_02/",
+      "bytes": 292971,
+      "maps": {
+        "albedoRough": "rusty_metal_02/albedo_rough.ktx2",
+        "normal": "rusty_metal_02/normal.ktx2"
+      },
+      "tilingMetres": [
+        1.3,
+        1.3
+      ]
+    }
+  ]
+}

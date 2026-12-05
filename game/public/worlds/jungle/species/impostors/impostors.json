@@ -1,0 +1,107 @@
+{
+ "version": 1,
+ "world": "jungle",
+ "size": [
+  2048,
+  1024
+ ],
+ "frameSize": [
+  128,
+  256
+ ],
+ "columns": 16,
+ "rows": 4,
+ "usedRows": 4,
+ "frames": {
+  "count": 16,
+  "yawStepDeg": 22.5,
+  "elevationDeg": 5,
+  "convention": "column k = view from azimuth k*22.5 deg, measured in the species' local frame from +Z toward +X (glTF/three Y-up), camera 5 deg above the horizon, orthographic. Pick k = round(atan2(v.x, v.z) / 22.5deg) mod 16 for v = direction from the instance to the camera in instance space, and crossfade with the neighbour across 4 deg (DESIGN.md 11.3). Image right = the camera's right (frame 0 looks from +Z toward -Z with +X to the right)."
+ },
+ "textures": {
+  "albedo": {
+   "file": "jungle_impostor_albedo.ktx2",
+   "width": 2048,
+   "height": 1024,
+   "levels": 12,
+   "supercompression": "BasisLZ",
+   "srgb": true,
+   "model": "ETC1S",
+   "channels": "RGB albedo (sRGB, unlit), A coverage (alpha test at 0.5)",
+   "bytes": 405465
+  },
+  "normalDepth": {
+   "file": "jungle_impostor_normal_depth.ktx2",
+   "width": 1024,
+   "height": 512,
+   "levels": 11,
+   "supercompression": "BasisLZ",
+   "srgb": false,
+   "model": "ETC1S",
+   "channels": "RGB object-space normal in glTF axes (n*0.5+0.5), A depth: 0.5 - d/(2*radius), d = signed distance from the pivot plane toward the camera. Half the albedo resolution (64x128 per frame), same UVs",
+   "bytes": 186227
+  }
+ },
+ "measured": {
+  "etc1sKB": [
+   396,
+   182
+  ],
+  "uastcZstdKB": [
+   1370,
+   488
+  ],
+  "note": "ETC1S ships (size budget); UASTC+zstd sizes for the same atlases are listed for comparison (DESIGN.md 8.4 asks for UASTC). The normal+depth atlas ships at 1024x512."
+ },
+ "rowsLayout": [
+  {
+   "row": 0,
+   "species": "island_tree_02",
+   "variant": "island_tree_02_v1",
+   "quad": {
+    "width": 6.5119,
+    "height": 3.8533,
+    "bottom": -0.1029
+   },
+   "radius": 3.1857,
+   "frames": 16
+  },
+  {
+   "row": 1,
+   "species": "island_tree_02",
+   "variant": "island_tree_02_v2",
+   "quad": {
+    "width": 6.5257,
+    "height": 3.7405,
+    "bottom": -0.1012
+   },
+   "radius": 3.1996,
+   "frames": 16
+  },
+  {
+   "row": 2,
+   "species": "island_tree_02",
+   "variant": "island_tree_02_v3",
+   "quad": {
+    "width": 6.4607,
+    "height": 3.9322,
+    "bottom": -0.104
+   },
+   "radius": 3.1396,
+   "frames": 16
+  },
+  {
+   "row": 3,
+   "species": "pachira_aquatica_01",
+   "variant": "pachira_aquatica_01_a",
+   "quad": {
+    "width": 0.8836,
+    "height": 1.3545,
+    "bottom": -0.0482
+   },
+   "radius": 0.6508,
+   "frames": 16
+  }
+ ],
+ "quadNote": "Draw each frame on a vertical, camera-facing (Y-axis) quad of quad.width x quad.height metres at scale 1, bottom edge at quad.bottom (y), centred on the pivot; multiply by the instance scale. Atlas addressing: image row 0 is the top and KTX2 textures load with flipY = false, so in three.js UV space v = 0 is the top of the atlas. Frame (k, r) covers u in [k/16, (k+1)/16] and v in [r/4, (r+1)/4]; the quad's top edge samples v = r/4 and its bottom edge v = (r+1)/4. Frames are stretched to fill 128x256 whatever the tree's aspect, so always size the quad from quad.width/height."
+}

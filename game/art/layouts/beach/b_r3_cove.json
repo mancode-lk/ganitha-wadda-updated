@@ -1,0 +1,240 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "b_r3_cove",
+  "theme": "R3 Rocky cove: granite boulders spilling from the sand into the surf on the right (spray at the rocks), a lateral sea marker, palms and dune grass on the left",
+  "length": 48,
+  "seed": 3103,
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 18,
+        "profile": [
+          [-60, 3.6],
+          [-44, 2.7],
+          [-30, 1.5],
+          [-20, 0.6],
+          [-16, 0.15],
+          [-12, 0.04],
+          [-6, 0],
+          [6, 0],
+          [12, 0.04],
+          [14.5, 0.1],
+          [15.8, 0.15],
+          [16.6, 0.11],
+          [18.1, 0.03],
+          [20.1, -0.25],
+          [23.6, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 32,
+        "profile": [
+          [-60, 3.6],
+          [-44, 2.7],
+          [-30, 1.5],
+          [-20, 0.6],
+          [-16, 0.15],
+          [-12, 0.04],
+          [-6, 0],
+          [6, 0],
+          [12, 0.04],
+          [14.5, 0.1],
+          [15.8, 0.15],
+          [16.6, 0.11],
+          [18.1, 0.03],
+          [20.1, -0.25],
+          [23.6, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.22,
+      "scale": 10,
+      "octaves": 3,
+      "fromX": 22,
+      "seed": 103
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [16.1, 60],
+        "side": "right",
+        "value": 1,
+        "feather": 2.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [18, 60],
+        "side": "left",
+        "value": 0.85,
+        "feather": 5,
+        "noise": 0.6
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "bt_track",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "bt_driftwood",
+      "pos": [17, 0.15, 30],
+      "rotY": 70
+    }
+  ],
+  "scatter": [
+    {
+      "species": "namaqualand_boulder_04",
+      "count": 6,
+      "band": "L1",
+      "side": "right",
+      "minX": 9,
+      "maxX": 24,
+      "scale": [1.6, 2.5],
+      "cluster": 0.7,
+      "seed": 1
+    },
+    {
+      "species": "namaqualand_boulder_05",
+      "count": 8,
+      "band": "L2",
+      "side": "right",
+      "minX": 20,
+      "maxX": 34,
+      "scale": [2, 2.5],
+      "cluster": 0.6,
+      "seed": 2
+    },
+    {
+      "species": "boulder_01",
+      "count": 4,
+      "band": "L2",
+      "side": "right",
+      "minX": 24,
+      "maxX": 38,
+      "scale": [1.8, 2.5],
+      "cluster": 0.5,
+      "seed": 3
+    },
+    {
+      "species": "lateral_sea_marker",
+      "count": 1,
+      "band": "L2",
+      "side": "right",
+      "minX": 36,
+      "maxX": 39,
+      "d": [10, 20],
+      "scale": [1.3, 1.3],
+      "seed": 4
+    },
+    {
+      "species": "lambis_shell",
+      "count": 6,
+      "band": "L1",
+      "side": "right",
+      "minX": 6,
+      "maxX": 14,
+      "scale": [1.6, 2.4],
+      "seed": 5
+    },
+    {
+      "species": "grass_bermuda_01",
+      "count": 30,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 6
+    },
+    {
+      "species": "shrub_04",
+      "count": 10,
+      "band": "L1",
+      "side": "left",
+      "minX": 7,
+      "maxX": 18,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "seed": 7
+    },
+    {
+      "species": "namaqualand_boulder_04",
+      "count": 2,
+      "band": "L2",
+      "side": "left",
+      "minX": 14,
+      "maxX": 26,
+      "scale": [1.3, 2],
+      "seed": 8
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 10,
+      "maxX": 26,
+      "scale": [0.85, 1.1],
+      "seed": 21
+    },
+    {
+      "species": "coconut_palm",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 16,
+      "maxX": 40,
+      "scale": [0.9, 1.1],
+      "seed": 22
+    },
+    {
+      "species": "beach_palm_b",
+      "count": 2,
+      "band": "L2",
+      "side": "left",
+      "minX": 24,
+      "maxX": 40,
+      "scale": [0.9, 1.05],
+      "seed": 23
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [7, 40],
+      "side": "left",
+      "value": 0.5,
+      "feather": 3,
+      "noise": 0.6
+    },
+    {
+      "channel": "debris",
+      "x": [8, 24],
+      "side": "right",
+      "value": 0.6,
+      "feather": 2,
+      "noise": 0.6
+    }
+  ]
+}

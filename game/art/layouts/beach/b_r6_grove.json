@@ -1,0 +1,209 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "b_r6_grove",
+  "theme": "R6 Palm grove: a dense coconut grove on the left with shrubs and dune grass, a few palms leaning out over the sand on the right",
+  "length": 48,
+  "seed": 3106,
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 24,
+        "profile": [
+          [-60, 3.8],
+          [-44, 2.9],
+          [-30, 1.7],
+          [-20, 0.7],
+          [-16, 0.2],
+          [-12, 0.05],
+          [-6, 0],
+          [6, 0],
+          [12, 0.04],
+          [14.5, 0.1],
+          [16.35, 0.15],
+          [17.7, 0.11],
+          [19.2, 0.03],
+          [21.2, -0.25],
+          [24.7, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.2,
+      "scale": 12,
+      "octaves": 3,
+      "fromX": 22,
+      "seed": 106
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [17.2, 60],
+        "side": "right",
+        "value": 1,
+        "feather": 2.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [10, 60],
+        "side": "left",
+        "value": 0.9,
+        "feather": 4,
+        "noise": 0.6
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "bt_track",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    }
+  ],
+  "scatter": [
+    {
+      "species": "beach_palm_a",
+      "count": 8,
+      "band": "L2",
+      "side": "left",
+      "minX": 8,
+      "maxX": 30,
+      "scale": [0.85, 1.1],
+      "seed": 21
+    },
+    {
+      "species": "beach_palm_b",
+      "count": 6,
+      "band": "L2",
+      "side": "left",
+      "minX": 10,
+      "maxX": 36,
+      "scale": [0.9, 1.05],
+      "seed": 22
+    },
+    {
+      "species": "coconut_palm",
+      "count": 6,
+      "band": "L2",
+      "side": "left",
+      "minX": 16,
+      "maxX": 44,
+      "scale": [0.9, 1.1],
+      "seed": 23
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 3,
+      "band": "L2",
+      "side": "right",
+      "minX": 9,
+      "maxX": 17,
+      "scale": [0.85, 1],
+      "seed": 24
+    },
+    {
+      "species": "coconut_palm",
+      "count": 2,
+      "band": "L2",
+      "side": "right",
+      "minX": 10,
+      "maxX": 16,
+      "scale": [0.85, 1],
+      "seed": 25
+    },
+    {
+      "species": "grass_bermuda_01",
+      "count": 40,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 24,
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.45,
+      "seed": 1
+    },
+    {
+      "species": "grass_medium_02",
+      "count": 14,
+      "band": "L1",
+      "side": "left",
+      "minX": 6,
+      "maxX": 20,
+      "scale": [1.5, 2],
+      "cluster": 0.6,
+      "seed": 2
+    },
+    {
+      "species": "shrub_04",
+      "count": 12,
+      "band": "L1",
+      "side": "left",
+      "minX": 7,
+      "maxX": 22,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "seed": 3
+    },
+    {
+      "species": "shrub_02",
+      "count": 6,
+      "band": "L2",
+      "side": "left",
+      "minX": 12,
+      "maxX": 30,
+      "scale": [1.2, 1.6],
+      "seed": 4
+    },
+    {
+      "species": "boulder_01",
+      "count": 1,
+      "band": "L2",
+      "side": "left",
+      "minX": 14,
+      "maxX": 26,
+      "scale": [1.4, 2],
+      "seed": 5
+    },
+    {
+      "species": "lambis_shell",
+      "count": 6,
+      "band": "L1",
+      "side": "right",
+      "minX": 6,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "seed": 6
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [6, 44],
+      "side": "left",
+      "value": 0.75,
+      "feather": 3,
+      "noise": 0.5
+    },
+    {
+      "channel": "debris",
+      "x": [6, 24],
+      "side": "right",
+      "value": 0.4,
+      "feather": 2,
+      "noise": 0.6
+    }
+  ]
+}

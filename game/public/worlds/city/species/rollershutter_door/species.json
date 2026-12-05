@@ -1,0 +1,167 @@
+{
+ "id": "rollershutter_door",
+ "kind": "prop",
+ "world": "city",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "rollershutter_door",
+  "url": "https://polyhaven.com/a/rollershutter_door",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/rollershutter_door/rollershutter_door_1k.gltf",
+   "polyhaven/rollershutter_door/rollershutter_door.bin",
+   "polyhaven/rollershutter_door/textures/rollershutter_door_arm_1k.jpg",
+   "polyhaven/rollershutter_door/textures/rollershutter_door_diff_1k.jpg",
+   "polyhaven/rollershutter_door/textures/rollershutter_door_nor_gl_1k.jpg",
+   "polyhaven/rollershutter_door/textures/rollershutter_door_graffiti_diff_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "rollershutter_door_lod0.glb",
+   "bytes": 8528,
+   "tris": 552,
+   "maxTrisPerVariant": 552,
+   "target": 600
+  },
+  {
+   "level": 1,
+   "file": "rollershutter_door_lod1.glb",
+   "bytes": 6664,
+   "tris": 300,
+   "maxTrisPerVariant": 300,
+   "target": 300
+  }
+ ],
+ "variants": [
+  {
+   "name": "rollershutter_door",
+   "bounds": {
+    "min": [
+     -0.54,
+     0,
+     -0.001
+    ],
+    "max": [
+     0.54,
+     2.4,
+     0.299
+    ],
+    "center": [
+     0,
+     1.2,
+     0.149
+    ],
+    "radius": 1.324,
+    "radiusXZ": 0.616,
+    "height": 2.4
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "rollershutter_door",
+    "tris": 552,
+    "verts": 670,
+    "target": 600
+   },
+   "lod1": {
+    "mesh": "rollershutter_door",
+    "tris": 300,
+    "verts": 430,
+    "target": 300
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "rollershutter_door",
+   "family": "world-metal",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": "ORM green",
+   "textures": {
+    "albedo": "rollershutter_door_albedo.ktx2",
+    "normal": "rollershutter_door_normal.ktx2",
+    "orm": "rollershutter_door_orm.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "rollershutter_door_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), no alpha; roughness and metalness come from the ORM map",
+   "bytes": 61102
+  },
+  {
+   "file": "rollershutter_door_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 9779
+  },
+  {
+   "file": "rollershutter_door_orm.ktx2",
+   "role": "orm",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "R occlusion, G roughness, B metalness (glTF ORM)",
+   "bytes": 17225
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   13.2
+  ],
+  "lod1": [
+   13.2,
+   46.3
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Plain variant only; the graffiti variant is dropped (no text in the world)."
+ ]
+}

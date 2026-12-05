@@ -1,0 +1,206 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "b_r5_cabanas",
+  "theme": "R5 Cabanas and umbrellas: three thatched cabanas and a king-coconut stall on the left, thatched umbrellas on the sand to the right",
+  "length": 48,
+  "seed": 3105,
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 24,
+        "profile": [
+          [-60, 3.4],
+          [-44, 2.6],
+          [-30, 1.4],
+          [-20, 0.5],
+          [-16, 0.1],
+          [-14, 0.02],
+          [-6, 0],
+          [6, 0],
+          [12, 0.04],
+          [14.5, 0.1],
+          [16.7, 0.15],
+          [18.4, 0.11],
+          [19.9, 0.03],
+          [21.9, -0.25],
+          [25.4, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.18,
+      "scale": 14,
+      "octaves": 3,
+      "fromX": 22,
+      "seed": 105
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [17.9, 60],
+        "side": "right",
+        "value": 1,
+        "feather": 2.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [20, 60],
+        "side": "left",
+        "value": 0.85,
+        "feather": 5,
+        "noise": 0.6
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "bt_track_sandy",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "bt_cabana",
+      "pos": [-9.6, 0, 8],
+      "rotY": 90
+    },
+    {
+      "asset": "bt_cabana",
+      "pos": [-10.6, 0, 22],
+      "rotY": 90
+    },
+    {
+      "asset": "bt_cabana",
+      "pos": [-9.8, 0, 36],
+      "rotY": 90
+    },
+    {
+      "asset": "bt_kc_stall",
+      "pos": [-7.4, 0, 44],
+      "rotY": 90
+    },
+    {
+      "asset": "bt_umbrella",
+      "pos": [9.5, 0.04, 10]
+    },
+    {
+      "asset": "bt_umbrella",
+      "pos": [12.5, 0.1, 17]
+    },
+    {
+      "asset": "bt_umbrella",
+      "pos": [10, 0.05, 28]
+    },
+    {
+      "asset": "bt_umbrella",
+      "pos": [13.5, 0.12, 38]
+    }
+  ],
+  "scatter": [
+    {
+      "species": "grass_bermuda_01",
+      "count": 24,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 7.2,
+      "scale": [1.6, 2.2],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 1
+    },
+    {
+      "species": "grass_bermuda_01",
+      "count": 20,
+      "band": "L1",
+      "side": "left",
+      "minX": 13,
+      "maxX": 22,
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 2
+    },
+    {
+      "species": "shrub_04",
+      "count": 8,
+      "band": "L2",
+      "side": "left",
+      "minX": 14,
+      "maxX": 24,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "seed": 3
+    },
+    {
+      "species": "lambis_shell",
+      "count": 8,
+      "band": "L1",
+      "side": "right",
+      "minX": 6,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "seed": 4
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 4,
+      "band": "L2",
+      "side": "left",
+      "minX": 15,
+      "maxX": 30,
+      "scale": [0.85, 1.1],
+      "seed": 21
+    },
+    {
+      "species": "beach_palm_b",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 16,
+      "maxX": 34,
+      "scale": [0.9, 1.05],
+      "seed": 22
+    },
+    {
+      "species": "coconut_palm",
+      "count": 4,
+      "band": "L2",
+      "side": "left",
+      "minX": 22,
+      "maxX": 44,
+      "scale": [0.9, 1.1],
+      "seed": 23
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [14, 40],
+      "side": "left",
+      "value": 0.55,
+      "feather": 3,
+      "noise": 0.6
+    },
+    {
+      "channel": "debris",
+      "x": [6, 24],
+      "side": "right",
+      "value": 0.4,
+      "feather": 2,
+      "noise": 0.6
+    }
+  ]
+}

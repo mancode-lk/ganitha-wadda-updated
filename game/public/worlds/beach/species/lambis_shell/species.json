@@ -1,0 +1,122 @@
+{
+ "id": "lambis_shell",
+ "kind": "prop",
+ "world": "beach",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "lambis_shell",
+  "url": "https://polyhaven.com/a/lambis_shell",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/lambis_shell/lambis_shell_1k.gltf",
+   "polyhaven/lambis_shell/lambis_shell.bin",
+   "polyhaven/lambis_shell/textures/lambis_shell_diff_1k.jpg",
+   "polyhaven/lambis_shell/textures/lambis_shell_arm_1k.jpg",
+   "polyhaven/lambis_shell/textures/lambis_shell_nor_gl_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  2
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "lambis_shell_lod0.glb",
+   "bytes": 6720,
+   "tris": 300,
+   "maxTrisPerVariant": 300,
+   "target": 300
+  }
+ ],
+ "variants": [
+  {
+   "name": "lambis_shell",
+   "bounds": {
+    "min": [
+     -0.071,
+     0,
+     -0.032
+    ],
+    "max": [
+     0.067,
+     0.046,
+     0.04
+    ],
+    "center": [
+     -0.002,
+     0.023,
+     0.004
+    ],
+    "radius": 0.07,
+    "radiusXZ": 0.072,
+    "height": 0.046
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "lambis_shell",
+    "tris": 300,
+    "verts": 349,
+    "target": 300
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "lambis_shell",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.405,
+   "textures": {
+    "albedo": "lambis_shell_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "lambis_shell_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.405 (material roughnessFactor)",
+   "bytes": 24570
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Shell scatter (about 0.2 m): LOD0 only, cull beyond about 15 m (a 100-triangle LOD1 breaks the spiral into shards)."
+ ]
+}

@@ -1,0 +1,210 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "b_s1_pier",
+  "theme": "S1 Wooden pier reaching 60 m out to sea on the right (x 6-66, d 18-22) with a thatched shelter on its T-head, stilt fishermen on their poles in the shallows beyond it (x >= 42), a fishermen's hut and a beached oruwa",
+  "setPiece": true,
+  "length": 48,
+  "seed": 3201,
+  "atlas": [2048, 1024],
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 20,
+        "profile": [
+          [-60, 3.3],
+          [-44, 2.5],
+          [-30, 1.4],
+          [-20, 0.55],
+          [-16, 0.13],
+          [-12, 0.04],
+          [-6, 0],
+          [6, 0],
+          [12, 0.04],
+          [14.5, 0.1],
+          [16.65, 0.15],
+          [18.3, 0.11],
+          [19.8, 0.03],
+          [21.8, -0.25],
+          [25.3, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.18,
+      "scale": 14,
+      "octaves": 3,
+      "fromX": 22,
+      "seed": 201
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [17.8, 60],
+        "side": "right",
+        "value": 1,
+        "feather": 2.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [18, 60],
+        "side": "left",
+        "value": 0.85,
+        "feather": 5,
+        "noise": 0.6
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "bt_track_sandy",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "bt_pier",
+      "pos": [0, 0, 0]
+    },
+    {
+      "asset": "bt_stilt_fishers",
+      "pos": [44, 0, 28],
+      "rotY": 0
+    },
+    {
+      "asset": "bt_hut",
+      "pos": [-11, 0, 20],
+      "rotY": 90
+    },
+    {
+      "asset": "bt_oruwa",
+      "pos": [12.5, 0.12, 34],
+      "rotY": 8
+    },
+    {
+      "asset": "bt_buoy_post",
+      "pos": [6.4, 0, 14],
+      "rotY": 180
+    }
+  ],
+  "scatter": [
+    {
+      "species": "grass_bermuda_01",
+      "count": 30,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 1
+    },
+    {
+      "species": "shrub_04",
+      "count": 8,
+      "band": "L1",
+      "side": "left",
+      "minX": 7,
+      "maxX": 16,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "d": [0, 14],
+      "seed": 2
+    },
+    {
+      "species": "shrub_04",
+      "count": 6,
+      "band": "L1",
+      "side": "left",
+      "minX": 7,
+      "maxX": 16,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "d": [26, 48],
+      "seed": 3
+    },
+    {
+      "species": "lambis_shell",
+      "count": 6,
+      "band": "L1",
+      "side": "right",
+      "minX": 6,
+      "maxX": 16,
+      "d": [0, 16],
+      "scale": [1.6, 2.4],
+      "seed": 4
+    },
+    {
+      "species": "namaqualand_boulder_05",
+      "count": 3,
+      "band": "L2",
+      "side": "right",
+      "minX": 22,
+      "maxX": 30,
+      "d": [2, 14],
+      "scale": [1.8, 2.5],
+      "seed": 5
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 16,
+      "maxX": 30,
+      "scale": [0.85, 1.1],
+      "seed": 21
+    },
+    {
+      "species": "beach_palm_b",
+      "count": 2,
+      "band": "L2",
+      "side": "left",
+      "minX": 14,
+      "maxX": 34,
+      "scale": [0.9, 1.05],
+      "seed": 22
+    },
+    {
+      "species": "coconut_palm",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 20,
+      "maxX": 42,
+      "scale": [0.9, 1.1],
+      "seed": 23
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [7, 40],
+      "side": "left",
+      "value": 0.5,
+      "feather": 3,
+      "noise": 0.6
+    },
+    {
+      "channel": "debris",
+      "x": [6, 24],
+      "side": "right",
+      "d": [0, 16],
+      "value": 0.4,
+      "feather": 2,
+      "noise": 0.6
+    }
+  ]
+}

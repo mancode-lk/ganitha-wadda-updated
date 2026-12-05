@@ -1,0 +1,149 @@
+{
+ "id": "covered_car",
+ "kind": "prop",
+ "world": "city",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "covered_car",
+  "url": "https://polyhaven.com/a/covered_car",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/covered_car/covered_car_1k.gltf",
+   "polyhaven/covered_car/covered_car.bin",
+   "polyhaven/covered_car/textures/covered_car_nor_gl_1k.jpg",
+   "polyhaven/covered_car/textures/covered_car_arm_1k.jpg",
+   "polyhaven/covered_car/textures/covered_car_diff_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "covered_car_lod0.glb",
+   "bytes": 39284,
+   "tris": 2983,
+   "maxTrisPerVariant": 2983,
+   "target": 3000
+  },
+  {
+   "level": 1,
+   "file": "covered_car_lod1.glb",
+   "bytes": 18432,
+   "tris": 977,
+   "maxTrisPerVariant": 977,
+   "target": 1000
+  }
+ ],
+ "variants": [
+  {
+   "name": "covered_car",
+   "bounds": {
+    "min": [
+     -0.841,
+     0.006,
+     -2.162
+    ],
+    "max": [
+     0.942,
+     1.4,
+     2.193
+    ],
+    "center": [
+     0.051,
+     0.703,
+     0.016
+    ],
+    "radius": 2.287,
+    "radiusXZ": 2.259,
+    "height": 1.4
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "covered_car",
+    "tris": 2983,
+    "verts": 3564,
+    "target": 3000
+   },
+   "lod1": {
+    "mesh": "covered_car",
+    "tris": 977,
+    "verts": 1423,
+    "target": 1000
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "covered_car",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.727,
+   "textures": {
+    "albedo": "covered_car_albedo.ktx2",
+    "normal": "covered_car_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "covered_car_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.727 (material roughnessFactor)",
+   "bytes": 62850
+  },
+  {
+   "file": "covered_car_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 17603
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   22.9
+  ],
+  "lod1": [
+   22.9,
+   80
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

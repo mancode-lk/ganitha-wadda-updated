@@ -1,0 +1,2317 @@
+{
+ "version": 1,
+ "zone": "tea-hills",
+ "skies": {
+  "main": "sky/main/sky.json",
+  "finale": "sky/finale/sky.json"
+ },
+ "lut": {
+  "main": "../../common/luts/highland-mist.png",
+  "finale": "../../common/luts/sunrise-rays.png"
+ },
+ "loop": [
+  "t_r1_terraces",
+  "t_r2_valley",
+  "t_r3_pluckers",
+  "t_s1_viaduct",
+  "t_r4_eucalyptus",
+  "t_r5_stream",
+  "t_s2_factory",
+  "t_r6_bungalow",
+  "t_r7_outcrop",
+  "t_r8_hairpin",
+  "t_s3_waterfall"
+ ],
+ "chunkLength": 48,
+ "chunks": {
+  "t_r1_terraces": {
+   "id": "t_r1_terraces",
+   "theme": "R1 Terraces on both sides: 3D hedge rows by the road, terraced slopes beyond, silver oaks",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/t_r1_terraces.glb",
+   "scatter": "chunks/t_r1_terraces.scatter.bin",
+   "scatterCount": 41,
+   "mask": "chunks/t_r1_terraces.mask.png",
+   "probes": {
+    "main": "lm/main/t_r1_terraces.probes.png",
+    "finale": "lm/finale/t_r1_terraces.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_r1_terraces.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.8125,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_r1_terraces.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.5,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 17206,
+    "lod1": 4732
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 5,
+    "lod1": 5
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -8.635,
+    "yMax": 22.124
+   }
+  },
+  "t_r2_valley": {
+   "id": "t_r2_valley",
+   "theme": "R2 Valley view on the right: the slope falls away to the misty valley below the road",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/t_r2_valley.glb",
+   "scatter": "chunks/t_r2_valley.scatter.bin",
+   "scatterCount": 52,
+   "mask": "chunks/t_r2_valley.mask.png",
+   "probes": {
+    "main": "lm/main/t_r2_valley.probes.png",
+    "finale": "lm/finale/t_r2_valley.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_r2_valley.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_r2_valley.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.53125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 14720,
+    "lod1": 3720
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 5,
+    "lod1": 5
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -13.921,
+    "yMax": 22.264
+   }
+  },
+  "t_r3_pluckers": {
+   "id": "t_r3_pluckers",
+   "theme": "R3 Pluckers' path: a red laterite path between the rows, basket racks and tea chests",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/t_r3_pluckers.glb",
+   "scatter": "chunks/t_r3_pluckers.scatter.bin",
+   "scatterCount": 61,
+   "mask": "chunks/t_r3_pluckers.mask.png",
+   "probes": {
+    "main": "lm/main/t_r3_pluckers.probes.png",
+    "finale": "lm/finale/t_r3_pluckers.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_r3_pluckers.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.84375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_r3_pluckers.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.53125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 16412,
+    "lod1": 5010
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 5,
+    "lod1": 5
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -8.567,
+    "yMax": 22.323
+   }
+  },
+  "t_s1_viaduct": {
+   "id": "t_s1_viaduct",
+   "theme": "S1 Nine-arch-inspired stone viaduct of the lower railway across a ravine on the right; the blue train crosses",
+   "setPiece": true,
+   "length": 48,
+   "glb": "chunks/t_s1_viaduct.glb",
+   "scatter": "chunks/t_s1_viaduct.scatter.bin",
+   "scatterCount": 46,
+   "mask": "chunks/t_s1_viaduct.mask.png",
+   "probes": {
+    "main": "lm/main/t_s1_viaduct.probes.png",
+    "finale": "lm/finale/t_s1_viaduct.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_s1_viaduct.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 0.9375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_s1_viaduct.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 0.53125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 2048,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [
+    0
+   ],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 16724,
+    "lod1": 4380
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 7,
+    "lod1": 6
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -19.4,
+    "yMax": 22.174
+   }
+  },
+  "t_r4_eucalyptus": {
+   "id": "t_r4_eucalyptus",
+   "theme": "R4 Eucalyptus grove: tall pale blue gums on both sides, ferns at their feet",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/t_r4_eucalyptus.glb",
+   "scatter": "chunks/t_r4_eucalyptus.scatter.bin",
+   "scatterCount": 69,
+   "mask": "chunks/t_r4_eucalyptus.mask.png",
+   "probes": {
+    "main": "lm/main/t_r4_eucalyptus.probes.png",
+    "finale": "lm/finale/t_r4_eucalyptus.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_r4_eucalyptus.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_r4_eucalyptus.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.53125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 12174,
+    "lod1": 2648
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 5,
+    "lod1": 5
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -8.4,
+    "yMax": 22.286
+   }
+  },
+  "t_r5_stream": {
+   "id": "t_r5_stream",
+   "theme": "R5 Stream crossing: a stone culvert under the road, the stream cascades down to the valley on the right",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/t_r5_stream.glb",
+   "scatter": "chunks/t_r5_stream.scatter.bin",
+   "scatterCount": 63,
+   "mask": "chunks/t_r5_stream.mask.png",
+   "probes": {
+    "main": "lm/main/t_r5_stream.probes.png",
+    "finale": "lm/finale/t_r5_stream.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_r5_stream.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.90625,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_r5_stream.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.53125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [
+    1,
+    2
+   ],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 15324,
+    "lod1": 4988
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 8,
+    "lod1": 6
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -8.703,
+    "yMax": 22.23
+   }
+  },
+  "t_s2_factory": {
+   "id": "t_s2_factory",
+   "theme": "S2 Tea factory: four white storeys with glowing windows, red roof, withering lofts and the chimney",
+   "setPiece": true,
+   "length": 48,
+   "glb": "chunks/t_s2_factory.glb",
+   "scatter": "chunks/t_s2_factory.scatter.bin",
+   "scatterCount": 55,
+   "mask": "chunks/t_s2_factory.mask.png",
+   "probes": {
+    "main": "lm/main/t_s2_factory.probes.png",
+    "finale": "lm/finale/t_s2_factory.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_s2_factory.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 3.5,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_s2_factory.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 3.5,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 2048,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [
+    {
+     "group": "factory",
+     "color": [
+      1,
+      0.72,
+      0.42
+     ],
+     "intensity": 2.5,
+     "skies": [
+      "main",
+      "finale"
+     ]
+    }
+   ],
+   "water": [],
+   "localLight": [
+    0.6,
+    0.45,
+    0.28
+   ],
+   "tris": {
+    "lod0": 14650,
+    "lod1": 3714
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 6,
+    "lod1": 6
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -8.608,
+    "yMax": 22.3
+   }
+  },
+  "t_r6_bungalow": {
+   "id": "t_r6_bungalow",
+   "theme": "R6 Bungalow garden: the estate bungalow with its verandah, lawn, tea bushes and shade trees",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/t_r6_bungalow.glb",
+   "scatter": "chunks/t_r6_bungalow.scatter.bin",
+   "scatterCount": 112,
+   "mask": "chunks/t_r6_bungalow.mask.png",
+   "probes": {
+    "main": "lm/main/t_r6_bungalow.probes.png",
+    "finale": "lm/finale/t_r6_bungalow.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_r6_bungalow.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_r6_bungalow.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.53125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [
+    {
+     "group": "bungalow",
+     "color": [
+      1,
+      0.75,
+      0.45
+     ],
+     "intensity": 1.5,
+     "skies": [
+      "main",
+      "finale"
+     ]
+    }
+   ],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 14454,
+    "lod1": 4199
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 5,
+    "lod1": 5
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -8.534,
+    "yMax": 22
+   }
+  },
+  "t_r7_outcrop": {
+   "id": "t_r7_outcrop",
+   "theme": "R7 Rock outcrop: grey rock faces push through the terraces on both sides",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/t_r7_outcrop.glb",
+   "scatter": "chunks/t_r7_outcrop.scatter.bin",
+   "scatterCount": 54,
+   "mask": "chunks/t_r7_outcrop.mask.png",
+   "probes": {
+    "main": "lm/main/t_r7_outcrop.probes.png",
+    "finale": "lm/finale/t_r7_outcrop.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_r7_outcrop.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_r7_outcrop.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.53125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 13822,
+    "lod1": 3224
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 5,
+    "lod1": 5
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -8.504,
+    "yMax": 22.155
+   }
+  },
+  "t_r8_hairpin": {
+   "id": "t_r8_hairpin",
+   "theme": "R8 Hairpin view: an open bend over the lower railway and the valley floor on the right",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/t_r8_hairpin.glb",
+   "scatter": "chunks/t_r8_hairpin.scatter.bin",
+   "scatterCount": 76,
+   "mask": "chunks/t_r8_hairpin.mask.png",
+   "probes": {
+    "main": "lm/main/t_r8_hairpin.probes.png",
+    "finale": "lm/finale/t_r8_hairpin.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_r8_hairpin.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.84375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_r8_hairpin.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 0.53125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 13118,
+    "lod1": 3056
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 5,
+    "lod1": 5
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -12.689,
+    "yMax": 22.278
+   }
+  },
+  "t_s3_waterfall": {
+   "id": "t_s3_waterfall",
+   "theme": "S3 Waterfall cliff on the left: water falls from the rock into a pool, crosses under the road and cascades into the valley",
+   "setPiece": true,
+   "length": 48,
+   "glb": "chunks/t_s3_waterfall.glb",
+   "scatter": "chunks/t_s3_waterfall.scatter.bin",
+   "scatterCount": 83,
+   "mask": "chunks/t_s3_waterfall.mask.png",
+   "probes": {
+    "main": "lm/main/t_s3_waterfall.probes.png",
+    "finale": "lm/finale/t_s3_waterfall.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/t_s3_waterfall.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 1,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/t_s3_waterfall.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 0.53125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 2048,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 12450,
+    "lod1": 3220
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 11,
+    "lod1": 7
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -8.804,
+    "yMax": 32.24
+   }
+  }
+ },
+ "materials": {
+  "cobble": {
+   "color": [
+    0.16,
+    0.15,
+    0.13
+   ],
+   "roughness": 0.8,
+   "metalness": 0,
+   "tile": 2.4,
+   "textures": {
+    "albedo": "materials/cobblestone_floor_08/albedo_rough.ktx2",
+    "nh": "materials/cobblestone_floor_08/normal_height.ktx2"
+   },
+   "set": "materials/cobblestone_floor_08/material.json",
+   "source": [
+    "cobblestone_floor_08"
+   ]
+  },
+  "far_ground": {
+   "color": [
+    0.06,
+    0.1,
+    0.04
+   ],
+   "roughness": 0.95,
+   "metalness": 0,
+   "tile": 7.2,
+   "textures": {
+    "albedo": "tex/far_ground/albedo.ktx2",
+    "nh": "tex/far_ground/nh.ktx2"
+   },
+   "set": null,
+   "source": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  "far_tea": {
+   "color": [
+    0.06,
+    0.12,
+    0.035
+   ],
+   "roughness": 0.85,
+   "metalness": 0,
+   "tile": 7.2,
+   "textures": {
+    "albedo": "tex/far_tea/albedo.ktx2",
+    "nh": "tex/far_tea/nh.ktx2"
+   },
+   "set": null,
+   "source": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  "gum_bark": {
+   "color": [
+    0.36,
+    0.33,
+    0.28
+   ],
+   "roughness": 0.8,
+   "metalness": 0,
+   "tile": 2.5,
+   "textures": {
+    "albedo": "materials/bark_bluegum/albedo_rough.ktx2",
+    "normal": "materials/bark_bluegum/normal.ktx2"
+   },
+   "set": "materials/bark_bluegum/material.json",
+   "source": [
+    "bark_bluegum"
+   ]
+  },
+  "gum_leaf": {
+   "color": [
+    0.16,
+    0.2,
+    0.12
+   ],
+   "roughness": 0.5,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {
+    "albedo": "materials/LeafSet024/albedo_alpha.ktx2",
+    "normal": "materials/LeafSet024/normal_thickness.ktx2"
+   },
+   "set": "materials/LeafSet024/material.json",
+   "source": [
+    "LeafSet024"
+   ]
+  },
+  "laterite": {
+   "color": [
+    0.108,
+    0.041,
+    0.023
+   ],
+   "roughness": 0.9,
+   "metalness": 0,
+   "tile": 2,
+   "textures": {
+    "albedo": "../../common/materials/red_laterite_soil_stones/albedo_rough.ktx2",
+    "nh": "../../common/materials/red_laterite_soil_stones/normal_height.ktx2"
+   },
+   "set": "../../common/materials/red_laterite_soil_stones/material.json",
+   "source": [
+    "red_laterite_soil_stones"
+   ]
+  },
+  "oak_bark": {
+   "color": [
+    0.11,
+    0.09,
+    0.07
+   ],
+   "roughness": 0.9,
+   "metalness": 0,
+   "tile": 2.2,
+   "textures": {
+    "albedo": "../../common/materials/bark_willow_02/albedo_rough.ktx2",
+    "normal": "../../common/materials/bark_willow_02/normal.ktx2"
+   },
+   "set": "../../common/materials/bark_willow_02/material.json",
+   "source": [
+    "bark_willow_02"
+   ]
+  },
+  "oak_leaf": {
+   "color": [
+    0.14,
+    0.24,
+    0.06
+   ],
+   "roughness": 0.5,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {
+    "albedo": "../../common/materials/LeafSet026/albedo_alpha.ktx2",
+    "normal": "../../common/materials/LeafSet026/normal_thickness.ktx2"
+   },
+   "set": "../../common/materials/LeafSet026/material.json",
+   "source": [
+    "LeafSet026"
+   ]
+  },
+  "peak_rock": {
+   "color": [
+    0.2,
+    0.19,
+    0.17
+   ],
+   "roughness": 0.9,
+   "metalness": 0,
+   "tile": 12,
+   "textures": {
+    "albedo": "../../common/materials/rock_wall_10/albedo_rough.ktx2",
+    "normal": "../../common/materials/rock_wall_10/normal.ktx2"
+   },
+   "set": "../../common/materials/rock_wall_10/material.json",
+   "source": [
+    "rock_wall_10"
+   ]
+  },
+  "rock_wall": {
+   "color": [
+    0.0697,
+    0.0382,
+    0.0173
+   ],
+   "roughness": 0.85,
+   "metalness": 0,
+   "tile": 4,
+   "textures": {
+    "albedo": "../../common/materials/rock_wall_10/albedo_rough.ktx2",
+    "normal": "../../common/materials/rock_wall_10/normal.ktx2"
+   },
+   "set": "../../common/materials/rock_wall_10/material.json",
+   "source": [
+    "rock_wall_10"
+   ]
+  },
+  "rocky_trail": {
+   "color": [
+    0.12,
+    0.1,
+    0.08
+   ],
+   "roughness": 0.9,
+   "metalness": 0,
+   "tile": 3,
+   "textures": {
+    "albedo": "materials/rocky_trail/albedo_rough.ktx2",
+    "nh": "materials/rocky_trail/normal_height.ktx2"
+   },
+   "set": "materials/rocky_trail/material.json",
+   "source": [
+    "rocky_trail"
+   ]
+  },
+  "stone_wall": {
+   "color": [
+    0.14,
+    0.14,
+    0.11
+   ],
+   "roughness": 0.85,
+   "metalness": 0,
+   "tile": 3,
+   "textures": {
+    "albedo": "materials/mossy_stone_wall/albedo_rough.ktx2",
+    "normal": "materials/mossy_stone_wall/normal.ktx2"
+   },
+   "set": "materials/mossy_stone_wall/material.json",
+   "source": [
+    "mossy_stone_wall"
+   ]
+  },
+  "tea_leaf": {
+   "color": [
+    0.18,
+    0.31,
+    0.06
+   ],
+   "roughness": 0.45,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {
+    "albedo": "materials/LeafSet024/albedo_alpha.ktx2",
+    "normal": "materials/LeafSet024/normal_thickness.ktx2"
+   },
+   "set": "materials/LeafSet024/material.json",
+   "source": [
+    "LeafSet024"
+   ]
+  },
+  "tea_leaf_solid": {
+   "color": [
+    0.12,
+    0.22,
+    0.04
+   ],
+   "roughness": 0.5,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {
+    "albedo": "materials/LeafSet024/albedo_alpha.ktx2",
+    "normal": "materials/LeafSet024/normal_thickness.ktx2"
+   },
+   "set": "materials/LeafSet024/material.json",
+   "source": [
+    "LeafSet024"
+   ]
+  },
+  "tea_rows": {
+   "color": [
+    0.06,
+    0.12,
+    0.035
+   ],
+   "roughness": 0.82,
+   "metalness": 0,
+   "tile": 3.6,
+   "textures": {
+    "albedo": "tex/tea_rows/albedo.ktx2",
+    "nh": "tex/tea_rows/nh.ktx2"
+   },
+   "set": null,
+   "source": [
+    "LeafSet024",
+    "custom"
+   ]
+  },
+  "tea_trim": {
+   "color": [
+    0.16,
+    0.13,
+    0.07
+   ],
+   "roughness": 0.7,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {
+    "albedo": "tex/tea_trim/albedo.ktx2",
+    "normal": "tex/tea_trim/normal.ktx2",
+    "orm": "tex/tea_trim/orm.ktx2"
+   },
+   "set": null,
+   "source": [
+    "white_plaster_rough_01",
+    "corrugated_iron_02",
+    "mossy_stone_wall",
+    "rock_wall_10",
+    "weathered_planks",
+    "gravel_stones",
+    "cobblestone_floor_08",
+    "LeafSet024",
+    "rusty_metal_02",
+    "custom"
+   ]
+  },
+  "water": {
+   "color": [
+    0.05,
+    0.07,
+    0.06
+   ],
+   "roughness": 0.05,
+   "metalness": 0,
+   "tile": 4,
+   "textures": {},
+   "set": null,
+   "source": [
+    "custom"
+   ]
+  },
+  "window_glow": {
+   "color": [
+    0.9,
+    0.78,
+    0.55
+   ],
+   "roughness": 0.3,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {},
+   "set": null,
+   "source": [
+    "custom"
+   ],
+   "emissive": [
+    1,
+    0.72,
+    0.42
+   ],
+   "emissiveIntensity": 2.5
+  }
+ },
+ "species": [
+  {
+   "id": "grass_medium_02/grass_medium_02_d",
+   "species": "grass_medium_02",
+   "variant": "grass_medium_02_d",
+   "lods": [
+    {
+     "url": "../../common/species/grass_medium_02/grass_medium_02_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.19,
+   "height": 0.229,
+   "placeholder": false,
+   "speciesJson": "../../common/species/grass_medium_02/species.json",
+   "source": "grass_medium_02"
+  },
+  {
+   "id": "grass_medium_02/grass_medium_02_a",
+   "species": "grass_medium_02",
+   "variant": "grass_medium_02_a",
+   "lods": [
+    {
+     "url": "../../common/species/grass_medium_02/grass_medium_02_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.093,
+   "height": 0.155,
+   "placeholder": false,
+   "speciesJson": "../../common/species/grass_medium_02/species.json",
+   "source": "grass_medium_02"
+  },
+  {
+   "id": "grass_medium_02/grass_medium_02_b",
+   "species": "grass_medium_02",
+   "variant": "grass_medium_02_b",
+   "lods": [
+    {
+     "url": "../../common/species/grass_medium_02/grass_medium_02_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.119,
+   "height": 0.176,
+   "placeholder": false,
+   "speciesJson": "../../common/species/grass_medium_02/species.json",
+   "source": "grass_medium_02"
+  },
+  {
+   "id": "flower_gazania/flower_gazania_e",
+   "species": "flower_gazania",
+   "variant": "flower_gazania_e",
+   "lods": [
+    {
+     "url": "../city/species/flower_gazania/flower_gazania_lod0.glb",
+     "tris": 595
+    },
+    {
+     "url": "../city/species/flower_gazania/flower_gazania_lod1.glb",
+     "tris": 196
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.135,
+   "height": 0.107,
+   "placeholder": false,
+   "speciesJson": "../city/species/flower_gazania/species.json",
+   "source": "flower_gazania"
+  },
+  {
+   "id": "flower_gazania/flower_gazania_f",
+   "species": "flower_gazania",
+   "variant": "flower_gazania_f",
+   "lods": [
+    {
+     "url": "../city/species/flower_gazania/flower_gazania_lod0.glb",
+     "tris": 595
+    },
+    {
+     "url": "../city/species/flower_gazania/flower_gazania_lod1.glb",
+     "tris": 200
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.168,
+   "height": 0.109,
+   "placeholder": false,
+   "speciesJson": "../city/species/flower_gazania/species.json",
+   "source": "flower_gazania"
+  },
+  {
+   "id": "flower_gazania/flower_gazania_d",
+   "species": "flower_gazania",
+   "variant": "flower_gazania_d",
+   "lods": [
+    {
+     "url": "../city/species/flower_gazania/flower_gazania_lod0.glb",
+     "tris": 600
+    },
+    {
+     "url": "../city/species/flower_gazania/flower_gazania_lod1.glb",
+     "tris": 194
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.147,
+   "height": 0.1,
+   "placeholder": false,
+   "speciesJson": "../city/species/flower_gazania/species.json",
+   "source": "flower_gazania"
+  },
+  {
+   "id": "silver_oak",
+   "species": "silver_oak",
+   "variant": null,
+   "lods": [
+    {
+     "url": "models/silver_oak_lod0.glb",
+     "tris": 5928
+    },
+    {
+     "url": "models/silver_oak_lod1.glb",
+     "tris": 1490
+    }
+   ],
+   "impostorFrame": 0,
+   "wind": "tree",
+   "shadow": "layer2",
+   "radius": 8.055,
+   "height": 24.577,
+   "placeholder": false,
+   "speciesJson": null,
+   "source": "custom"
+  },
+  {
+   "id": "shrub_02/shrub_02_c",
+   "species": "shrub_02",
+   "variant": "shrub_02_c",
+   "lods": [
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod0.glb",
+     "tris": 5000
+    },
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod1.glb",
+     "tris": 1498
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 1.325,
+   "height": 1.315,
+   "placeholder": false,
+   "speciesJson": "../../common/species/shrub_02/species.json",
+   "source": "shrub_02"
+  },
+  {
+   "id": "shrub_02/shrub_02_b",
+   "species": "shrub_02",
+   "variant": "shrub_02_b",
+   "lods": [
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod0.glb",
+     "tris": 5000
+    },
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod1.glb",
+     "tris": 1500
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.867,
+   "height": 1.506,
+   "placeholder": false,
+   "speciesJson": "../../common/species/shrub_02/species.json",
+   "source": "shrub_02"
+  },
+  {
+   "id": "grass_medium_02/grass_medium_02_c",
+   "species": "grass_medium_02",
+   "variant": "grass_medium_02_c",
+   "lods": [
+    {
+     "url": "../../common/species/grass_medium_02/grass_medium_02_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.186,
+   "height": 0.23,
+   "placeholder": false,
+   "speciesJson": "../../common/species/grass_medium_02/species.json",
+   "source": "grass_medium_02"
+  },
+  {
+   "id": "eucalyptus",
+   "species": "eucalyptus",
+   "variant": null,
+   "lods": [
+    {
+     "url": "models/eucalyptus_lod0.glb",
+     "tris": 4992
+    },
+    {
+     "url": "models/eucalyptus_lod1.glb",
+     "tris": 1404
+    }
+   ],
+   "impostorFrame": 1,
+   "wind": "tree",
+   "shadow": "layer2",
+   "radius": 10.099,
+   "height": 27.503,
+   "placeholder": false,
+   "speciesJson": null,
+   "source": "custom"
+  },
+  {
+   "id": "fern_02/fern_02_c",
+   "species": "fern_02",
+   "variant": "fern_02_c",
+   "lods": [
+    {
+     "url": "../jungle/species/fern_02/fern_02_lod0.glb",
+     "tris": 1500
+    },
+    {
+     "url": "../jungle/species/fern_02/fern_02_lod1.glb",
+     "tris": 450
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.509,
+   "height": 0.349,
+   "placeholder": false,
+   "speciesJson": "../jungle/species/fern_02/species.json",
+   "source": "fern_02"
+  },
+  {
+   "id": "fern_02/fern_02_b",
+   "species": "fern_02",
+   "variant": "fern_02_b",
+   "lods": [
+    {
+     "url": "../jungle/species/fern_02/fern_02_lod0.glb",
+     "tris": 1500
+    },
+    {
+     "url": "../jungle/species/fern_02/fern_02_lod1.glb",
+     "tris": 450
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.656,
+   "height": 0.428,
+   "placeholder": false,
+   "speciesJson": "../jungle/species/fern_02/species.json",
+   "source": "fern_02"
+  },
+  {
+   "id": "fern_02/fern_02_a",
+   "species": "fern_02",
+   "variant": "fern_02_a",
+   "lods": [
+    {
+     "url": "../jungle/species/fern_02/fern_02_lod0.glb",
+     "tris": 784
+    },
+    {
+     "url": "../jungle/species/fern_02/fern_02_lod1.glb",
+     "tris": 450
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.369,
+   "height": 0.287,
+   "placeholder": false,
+   "speciesJson": "../jungle/species/fern_02/species.json",
+   "source": "fern_02"
+  },
+  {
+   "id": "fern_02/fern_02_d",
+   "species": "fern_02",
+   "variant": "fern_02_d",
+   "lods": [
+    {
+     "url": "../jungle/species/fern_02/fern_02_lod0.glb",
+     "tris": 816
+    },
+    {
+     "url": "../jungle/species/fern_02/fern_02_lod1.glb",
+     "tris": 450
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.355,
+   "height": 0.213,
+   "placeholder": false,
+   "speciesJson": "../jungle/species/fern_02/species.json",
+   "source": "fern_02"
+  },
+  {
+   "id": "weed_plant_02/weed_plant_02_c",
+   "species": "weed_plant_02",
+   "variant": "weed_plant_02_c",
+   "lods": [
+    {
+     "url": "../jungle/species/weed_plant_02/weed_plant_02_lod0.glb",
+     "tris": 599
+    },
+    {
+     "url": "../jungle/species/weed_plant_02/weed_plant_02_lod1.glb",
+     "tris": 200
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.102,
+   "height": 0.055,
+   "placeholder": false,
+   "speciesJson": "../jungle/species/weed_plant_02/species.json",
+   "source": "weed_plant_02"
+  },
+  {
+   "id": "weed_plant_02/weed_plant_02_b",
+   "species": "weed_plant_02",
+   "variant": "weed_plant_02_b",
+   "lods": [
+    {
+     "url": "../jungle/species/weed_plant_02/weed_plant_02_lod0.glb",
+     "tris": 599
+    },
+    {
+     "url": "../jungle/species/weed_plant_02/weed_plant_02_lod1.glb",
+     "tris": 200
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.119,
+   "height": 0.067,
+   "placeholder": false,
+   "speciesJson": "../jungle/species/weed_plant_02/species.json",
+   "source": "weed_plant_02"
+  },
+  {
+   "id": "weed_plant_02/weed_plant_02_a",
+   "species": "weed_plant_02",
+   "variant": "weed_plant_02_a",
+   "lods": [
+    {
+     "url": "../jungle/species/weed_plant_02/weed_plant_02_lod0.glb",
+     "tris": 600
+    },
+    {
+     "url": "../jungle/species/weed_plant_02/weed_plant_02_lod1.glb",
+     "tris": 200
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.171,
+   "height": 0.072,
+   "placeholder": false,
+   "speciesJson": "../jungle/species/weed_plant_02/species.json",
+   "source": "weed_plant_02"
+  },
+  {
+   "id": "grass_medium_02/grass_medium_02_e",
+   "species": "grass_medium_02",
+   "variant": "grass_medium_02_e",
+   "lods": [
+    {
+     "url": "../../common/species/grass_medium_02/grass_medium_02_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.233,
+   "height": 0.403,
+   "placeholder": false,
+   "speciesJson": "../../common/species/grass_medium_02/species.json",
+   "source": "grass_medium_02"
+  },
+  {
+   "id": "wicker_basket_01/wicker_basket_01",
+   "species": "wicker_basket_01",
+   "variant": "wicker_basket_01",
+   "lods": [
+    {
+     "url": "species/wicker_basket_01/wicker_basket_01_lod0.glb",
+     "tris": 1199
+    },
+    {
+     "url": "species/wicker_basket_01/wicker_basket_01_lod1.glb",
+     "tris": 582
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.237,
+   "height": 0.114,
+   "placeholder": false,
+   "speciesJson": "species/wicker_basket_01/species.json",
+   "source": "wicker_basket_01"
+  },
+  {
+   "id": "shrub_02/shrub_02_a",
+   "species": "shrub_02",
+   "variant": "shrub_02_a",
+   "lods": [
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod0.glb",
+     "tris": 4999
+    },
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod1.glb",
+     "tris": 1498
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.995,
+   "height": 1.689,
+   "placeholder": false,
+   "speciesJson": "../../common/species/shrub_02/species.json",
+   "source": "shrub_02"
+  },
+  {
+   "id": "rock_face_02/rock_face_02",
+   "species": "rock_face_02",
+   "variant": "rock_face_02",
+   "lods": [
+    {
+     "url": "../../common/species/rock_face_02/rock_face_02_lod0.glb",
+     "tris": 2991
+    },
+    {
+     "url": "../../common/species/rock_face_02/rock_face_02_lod1.glb",
+     "tris": 798
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 2.012,
+   "height": 2.472,
+   "placeholder": false,
+   "speciesJson": "../../common/species/rock_face_02/species.json",
+   "source": "rock_face_02"
+  },
+  {
+   "id": "tea_bush",
+   "species": "tea_bush",
+   "variant": null,
+   "lods": [
+    {
+     "url": "models/tea_bush_lod0.glb",
+     "tris": 1204
+    },
+    {
+     "url": "models/tea_bush_lod1.glb",
+     "tris": 300
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.944,
+   "height": 1.332,
+   "placeholder": false,
+   "speciesJson": null,
+   "source": "custom"
+  },
+  {
+   "id": "rock_face_01/rock_face_01",
+   "species": "rock_face_01",
+   "variant": "rock_face_01",
+   "lods": [
+    {
+     "url": "../../common/species/rock_face_01/rock_face_01_lod0.glb",
+     "tris": 2995
+    },
+    {
+     "url": "../../common/species/rock_face_01/rock_face_01_lod1.glb",
+     "tris": 800
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 3.259,
+   "height": 3.563,
+   "placeholder": false,
+   "speciesJson": "../../common/species/rock_face_01/species.json",
+   "source": "rock_face_01"
+  },
+  {
+   "id": "boulder_01/boulder_01",
+   "species": "boulder_01",
+   "variant": "boulder_01",
+   "lods": [
+    {
+     "url": "../../common/species/boulder_01/boulder_01_lod0.glb",
+     "tris": 2996
+    },
+    {
+     "url": "../../common/species/boulder_01/boulder_01_lod1.glb",
+     "tris": 800
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.99,
+   "height": 0.991,
+   "placeholder": false,
+   "speciesJson": "../../common/species/boulder_01/species.json",
+   "source": "boulder_01"
+  }
+ ],
+ "impostors": {
+  "albedo": "impostors/atlas_albedo.ktx2",
+  "normalDepth": "impostors/atlas_normal_depth.ktx2",
+  "meta": "impostors/atlas.json"
+ },
+ "farStrips": [
+  {
+   "id": "far0",
+   "glb": "far/far0.glb",
+   "scatter": "far/far0.scatter.bin",
+   "scatterCount": 32,
+   "length": 64,
+   "xInner": 40,
+   "xOuter": 160,
+   "tris": 1920
+  },
+  {
+   "id": "far1",
+   "glb": "far/far1.glb",
+   "scatter": "far/far1.scatter.bin",
+   "scatterCount": 32,
+   "length": 64,
+   "xInner": 40,
+   "xOuter": 160,
+   "tris": 1920
+  },
+  {
+   "id": "far2",
+   "glb": "far/far2.glb",
+   "scatter": "far/far2.scatter.bin",
+   "scatterCount": 32,
+   "length": 64,
+   "xInner": 40,
+   "xOuter": 160,
+   "tris": 1920
+  }
+ ],
+ "backdrop": {
+  "main": {
+   "layers": [
+    {
+     "url": "backdrop/main_0.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 700,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    },
+    {
+     "url": "backdrop/main_1.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 900,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    }
+   ]
+  },
+  "finale": {
+   "layers": [
+    {
+     "url": "backdrop/finale_0.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 700,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    },
+    {
+     "url": "backdrop/finale_1.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 900,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    }
+   ]
+  }
+ },
+ "landmarks": [
+  {
+   "id": "peak",
+   "url": "models/tea_peak.glb",
+   "distance": 720,
+   "azimuth": -24,
+   "height": 240,
+   "approach": 0.2
+  }
+ ],
+ "movers": [
+  {
+   "chunk": "t_s1_viaduct",
+   "asset": "tea_train",
+   "url": "models/tea_train.glb",
+   "path": [
+    [
+     22,
+     -2.07,
+     330
+    ],
+    [
+     22,
+     -2.07,
+     -378
+    ]
+   ],
+   "period": 40,
+   "phase": 0.15
+  }
+ ],
+ "water": [
+  {
+   "chunk": "t_s1_viaduct",
+   "tag": "river",
+   "outline": [
+    [
+     29.51,
+     -16.6,
+     -1.774
+    ],
+    [
+     27.503,
+     -16.6,
+     -24.114
+    ],
+    [
+     31.54,
+     -16.6,
+     -46.447
+    ],
+    [
+     36.46,
+     -16.6,
+     -45.553
+    ],
+    [
+     32.497,
+     -16.6,
+     -23.886
+    ],
+    [
+     34.49,
+     -16.6,
+     -2.226
+    ]
+   ],
+   "flow": [
+    0,
+    0,
+    -1
+   ],
+   "level": -16.6,
+   "params": {}
+  },
+  {
+   "chunk": "t_r5_stream",
+   "tag": "river",
+   "outline": [
+    [
+     6.2,
+     -1.9,
+     -25.1
+    ],
+    [
+     10,
+     -2.1,
+     -25.1
+    ],
+    [
+     14,
+     -2.3,
+     -25.1
+    ],
+    [
+     14,
+     -2.3,
+     -22.9
+    ],
+    [
+     10,
+     -2.1,
+     -22.9
+    ],
+    [
+     6.2,
+     -1.9,
+     -22.9
+    ]
+   ],
+   "flow": [
+    1,
+    0,
+    0
+   ],
+   "level": -2,
+   "params": {}
+  },
+  {
+   "chunk": "t_r5_stream",
+   "tag": "waterfall",
+   "outline": [
+    [
+     16,
+     -2.4,
+     -22.8
+    ],
+    [
+     16,
+     -2.4,
+     -25.2
+    ]
+   ],
+   "flow": [
+    1,
+    0,
+    0
+   ],
+   "level": null,
+   "params": {}
+  },
+  {
+   "chunk": "t_s3_waterfall",
+   "tag": "waterfall",
+   "outline": [
+    [
+     -9.8,
+     10.6,
+     -22.6
+    ],
+    [
+     -9.8,
+     10.6,
+     -25.4
+    ]
+   ],
+   "flow": [
+    1,
+    0,
+    0
+   ],
+   "level": null,
+   "params": {}
+  },
+  {
+   "chunk": "t_s3_waterfall",
+   "tag": "river",
+   "outline": [
+    [
+     -6,
+     -0.15,
+     -24
+    ],
+    [
+     -6.041,
+     -0.15,
+     -24.828
+    ],
+    [
+     -6.161,
+     -0.15,
+     -25.6
+    ],
+    [
+     -6.351,
+     -0.15,
+     -26.263
+    ],
+    [
+     -6.6,
+     -0.15,
+     -26.771
+    ],
+    [
+     -6.889,
+     -0.15,
+     -27.091
+    ],
+    [
+     -7.2,
+     -0.15,
+     -27.2
+    ],
+    [
+     -7.511,
+     -0.15,
+     -27.091
+    ],
+    [
+     -7.8,
+     -0.15,
+     -26.771
+    ],
+    [
+     -8.049,
+     -0.15,
+     -26.263
+    ],
+    [
+     -8.239,
+     -0.15,
+     -25.6
+    ],
+    [
+     -8.359,
+     -0.15,
+     -24.828
+    ],
+    [
+     -8.4,
+     -0.15,
+     -24
+    ],
+    [
+     -8.359,
+     -0.15,
+     -23.172
+    ],
+    [
+     -8.239,
+     -0.15,
+     -22.4
+    ],
+    [
+     -8.049,
+     -0.15,
+     -21.737
+    ],
+    [
+     -7.8,
+     -0.15,
+     -21.229
+    ],
+    [
+     -7.511,
+     -0.15,
+     -20.909
+    ],
+    [
+     -7.2,
+     -0.15,
+     -20.8
+    ],
+    [
+     -6.889,
+     -0.15,
+     -20.909
+    ],
+    [
+     -6.6,
+     -0.15,
+     -21.229
+    ],
+    [
+     -6.351,
+     -0.15,
+     -21.737
+    ],
+    [
+     -6.161,
+     -0.15,
+     -22.4
+    ],
+    [
+     -6.041,
+     -0.15,
+     -23.172
+    ]
+   ],
+   "flow": null,
+   "level": -0.15,
+   "params": {}
+  },
+  {
+   "chunk": "t_s3_waterfall",
+   "tag": "river",
+   "outline": [
+    [
+     6.2,
+     -1.9,
+     -25.1
+    ],
+    [
+     10,
+     -2.1,
+     -25.1
+    ],
+    [
+     14,
+     -2.3,
+     -25.1
+    ],
+    [
+     14,
+     -2.3,
+     -22.9
+    ],
+    [
+     10,
+     -2.1,
+     -22.9
+    ],
+    [
+     6.2,
+     -1.9,
+     -22.9
+    ]
+   ],
+   "flow": [
+    1,
+    0,
+    0
+   ],
+   "level": -2,
+   "params": {}
+  },
+  {
+   "chunk": "t_s3_waterfall",
+   "tag": "waterfall",
+   "outline": [
+    [
+     16,
+     -2.4,
+     -22.8
+    ],
+    [
+     16,
+     -2.4,
+     -25.2
+    ]
+   ],
+   "flow": [
+    1,
+    0,
+    0
+   ],
+   "level": null,
+   "params": {}
+  }
+ ],
+ "life": {
+  "note": "Opaque block for WP10 (DESIGN 10.4 Life). Paths never enter the camera-to-gate volume (|x| <= 5.2 m, up to 5.5 m) while a question is active. Valley mist sheets below the road are drawn by the tea-hills zone module.",
+  "mistBanks": {
+   "count": 6,
+   "side": "right",
+   "y": [
+    -7,
+    -4
+   ],
+   "x": [
+    26,
+    70
+   ],
+   "belowTrack": true
+  },
+  "mynaFlocks": {
+   "count": 2,
+   "size": 9,
+   "look": "brown mynas with yellow eye patches",
+   "height": [
+    6,
+    22
+   ]
+  },
+  "butterflies": {
+   "count": 10,
+   "chunks": [
+    "t_r6_bungalow",
+    "t_r3_pluckers",
+    "t_r1_terraces"
+   ]
+  },
+  "chimneySmoke": {
+   "chunk": "t_s2_factory",
+   "at": [
+    -27.4,
+    26.8,
+    10
+   ]
+  },
+  "clothesline": {
+   "chunk": "t_r6_bungalow",
+   "from": [
+    -22,
+    0,
+    16
+   ],
+   "to": [
+    -22,
+    0,
+    22
+   ],
+   "height": 2
+  },
+  "motes": 80,
+  "train": {
+   "mover": "tea_train",
+   "chunk": "t_s1_viaduct",
+   "periodSeconds": 40,
+   "line": "x = +22, y = -2.4 (lower railway, viaduct in S1)"
+  },
+  "lightShafts": {
+   "finale": "sunrise"
+  },
+  "mist": {
+   "waterfallSpray": [
+    "t_s3_waterfall",
+    "t_r5_stream"
+   ]
+  },
+  "glowStrength": 0.7
+ },
+ "windStrength": 0.4,
+ "grassPalette": {
+  "base": [
+   0.03,
+   0.08,
+   0.02
+  ],
+  "tip": [
+   0.16,
+   0.3,
+   0.06
+  ],
+  "dry": [
+   0.26,
+   0.24,
+   0.1
+  ]
+ },
+ "gateSkin": "mossy-stone-brass",
+ "obstacleSkin": "tea",
+ "lightmapLayout": {
+  "width": 1024,
+  "height": 1024,
+  "planar": {
+   "xMin": -14,
+   "xMax": 14,
+   "u0": 0,
+   "u1": 0.625
+  },
+  "islands": {
+   "u0": 0.625,
+   "u1": 1
+  },
+  "density": {
+   "planar": 22,
+   "terrain": 4,
+   "structures": 16
+  },
+  "marginPx": 4
+ },
+ "probeGrid": {
+  "width": 9,
+  "height": 96,
+  "x0": -8,
+  "dx": 2,
+  "d0": 0.25,
+  "dd": 0.5,
+  "y": 1.2
+ },
+ "maskGrid": {
+  "width": 64,
+  "height": 128,
+  "xMin": -24,
+  "xMax": 24
+ },
+ "lightmapOpenSky": {
+  "main": 1.2828,
+  "finale": 1.0761
+ },
+ "probeBounceScale": 0.25,
+ "probeLocalScale": 1,
+ "budgets": {
+  "limitBytes": 19922944,
+  "totalBytes": 15819267,
+  "items": {
+   "2 skies (band, panorama, IBL, fog sky, JSON)": 5032267,
+   "LUTs": 0,
+   "Lightmaps": 1774718,
+   "Probe strips, masks, scatter data": 88925,
+   "World-only materials": 3906257,
+   "Geometry": 4178592,
+   "Foliage and impostor atlases": 416485,
+   "Backdrop strips": 365449
+  }
+ },
+ "sources": [
+  "LeafSet024",
+  "LeafSet026",
+  "bark_bluegum",
+  "bark_willow_02",
+  "boulder_01",
+  "cobblestone_floor_08",
+  "corrugated_iron_02",
+  "custom",
+  "fern_02",
+  "flower_gazania",
+  "grass_medium_02",
+  "gravel_stones",
+  "kloofendal_28d_misty_puresky",
+  "kloppenheim_06_puresky",
+  "mossy_stone_wall",
+  "mountainside",
+  "red_laterite_soil_stones",
+  "rock_face_01",
+  "rock_face_02",
+  "rock_wall_10",
+  "rocky_trail",
+  "rusty_metal_02",
+  "shrub_02",
+  "weathered_planks",
+  "weed_plant_02",
+  "white_plaster_rough_01",
+  "wicker_basket_01"
+ ],
+ "generator": {
+  "script": "scripts/assets/pack-world.mjs",
+  "version": 1,
+  "date": "2026-12-01",
+  "neutral": false,
+  "lightmapQuality": 230,
+  "lightmapQualityFinale": 220,
+  "lightmapMax": 512
+ }
+}

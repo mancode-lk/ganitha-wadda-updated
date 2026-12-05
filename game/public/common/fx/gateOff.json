@@ -1,0 +1,71 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "gateOff",
+ "class": "feedback",
+ "durationS": 1.2,
+ "notes": "Gate power-down (§15): the gates that were not chosen dissolve into soft sparkles drifting up.",
+ "budget": 8,
+ "emitters": [
+  {
+   "name": "dissolve",
+   "blend": "add",
+   "cells": [
+    10,
+    10
+   ],
+   "frameMode": "fixed",
+   "billboard": "camera",
+   "anchor": "gate",
+   "count": [
+    8,
+    8
+   ],
+   "shape": {
+    "type": "box",
+    "size": [
+     0.8,
+     1.2,
+     0.05
+    ]
+   },
+   "offset": [
+    0,
+    1.4,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "lifeS": [
+    0.6,
+    1
+   ],
+   "speedMps": [
+    0.5,
+    1.3
+   ],
+   "drag": 1,
+   "sizeM": [
+    0.12,
+    0.22
+   ],
+   "sizeEnd": 0.2,
+   "colors": [
+    "#5AD7FF",
+    "#F5F7FF"
+   ],
+   "alpha": [
+    0.9,
+    0
+   ],
+   "intensity": 1.6,
+   "fade": [
+    0.1,
+    0.4
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "wooden_crate_01",
+ "kind": "prop",
+ "world": "common",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "wooden_crate_01",
+  "url": "https://polyhaven.com/a/wooden_crate_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/wooden_crate_01/wooden_crate_01_1k.gltf",
+   "polyhaven/wooden_crate_01/textures/wooden_crate_01_diff_1k.jpg",
+   "polyhaven/wooden_crate_01/textures/wooden_crate_01_nor_gl_1k.jpg",
+   "polyhaven/wooden_crate_01/wooden_crate_01.bin",
+   "polyhaven/wooden_crate_01/textures/wooden_crate_01_arm_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "wooden_crate_01_lod0.glb",
+   "bytes": 19056,
+   "tris": 1500,
+   "maxTrisPerVariant": 1500,
+   "target": 1500
+  },
+  {
+   "level": 1,
+   "file": "wooden_crate_01_lod1.glb",
+   "bytes": 10960,
+   "tris": 488,
+   "maxTrisPerVariant": 488,
+   "target": 500
+  }
+ ],
+ "variants": [
+  {
+   "name": "wooden_crate_01",
+   "bounds": {
+    "min": [
+     -0.41,
+     -0.008,
+     -0.196
+    ],
+    "max": [
+     0.41,
+     0.342,
+     0.212
+    ],
+    "center": [
+     0,
+     0.167,
+     0.008
+    ],
+    "radius": 0.436,
+    "radiusXZ": 0.416,
+    "height": 0.349
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "wooden_crate_01",
+    "tris": 1500,
+    "verts": 1453,
+    "target": 1500
+   },
+   "lod1": {
+    "mesh": "wooden_crate_01",
+    "tris": 488,
+    "verts": 713,
+    "target": 500
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "wooden_crate_01",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.705,
+   "textures": {
+    "albedo": "wooden_crate_01_albedo.ktx2",
+    "normal": "wooden_crate_01_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "wooden_crate_01_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.705 (material roughnessFactor)",
+   "bytes": 69511
+  },
+  {
+   "file": "wooden_crate_01_normal.ktx2",
+   "role": "normal",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 48736
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

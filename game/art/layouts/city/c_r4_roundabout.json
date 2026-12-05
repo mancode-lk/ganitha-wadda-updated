@@ -1,0 +1,368 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "c_r4_roundabout",
+  "theme": "R4 Roundabout edge: a side road leaves the main road on the left to a roundabout with a fountain island, where a three-wheeler circles (side-road traffic only, |x| >= 17); shophouses either side of the junction",
+  "length": 48,
+  "seed": 4104,
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 24,
+        "profile": [
+          [-60, 0.6],
+          [-40, 0.4],
+          [-25, 0.2],
+          [-17, 0.05],
+          [-9.4, 0],
+          [-6, 0],
+          [6, 0],
+          [9.4, 0],
+          [17, 0.06],
+          [24, 0.15],
+          [33, 0.3],
+          [35.5, 0.12],
+          [37, -0.4],
+          [42, -1.4],
+          [50, -2.4],
+          [60, -3]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.12,
+      "scale": 18,
+      "octaves": 2,
+      "fromX": 38,
+      "seed": 104
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [18.5, 23.5],
+        "side": "right",
+        "value": 1,
+        "feather": 0.6,
+        "noise": 0.15
+      },
+      {
+        "layer": 2,
+        "x": [29.5, 35],
+        "side": "right",
+        "value": 0.85,
+        "feather": 1.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [24, 40],
+        "side": "left",
+        "value": 0.6,
+        "feather": 3,
+        "noise": 0.6
+      },
+      {
+        "layer": 1,
+        "x": [-37.5, -14.5],
+        "d": [12.5, 35.5],
+        "value": 0.9,
+        "feather": 1,
+        "noise": 0.1
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "ct_road_jl",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [-6.7, 0.15, 4],
+      "rotY": 0,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [6.9, 0.15, 4],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [6.9, 0.15, 20],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [-6.7, 0.15, 36],
+      "rotY": 0,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [6.9, 0.15, 36],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_power_pole",
+      "pos": [-8, 0.15, 28],
+      "rotY": 90
+    },
+    {
+      "asset": "ct_wires",
+      "pos": [-8, 0.15, 0],
+      "castShadow": false
+    },
+    {
+      "asset": "ct_viaduct",
+      "pos": [27, 0, 0]
+    },
+    {
+      "asset": "ct_roundabout",
+      "pos": [0, 0, 0]
+    },
+    {
+      "asset": "cs_shop_a_blue",
+      "pos": [-9, 0, 11],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "cs_shop_d_blue",
+      "pos": [-9, 0, 44],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "cs_shop_b_stucco",
+      "pos": [9, 0, 1],
+      "rotY": 0,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "cs_shop_c_yellow",
+      "pos": [9, 0, 11.5],
+      "rotY": 0,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "cs_shop_a_yellow",
+      "pos": [9, 0, 24],
+      "rotY": 0,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "cs_shop_b_pink",
+      "pos": [9, 0, 36],
+      "rotY": 0,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_neon_board",
+      "pos": [9, 0, 5],
+      "rotY": 0
+    },
+    {
+      "asset": "ct_neon_fish",
+      "pos": [9, 0, 5],
+      "rotY": 0,
+      "material": "neon_amber",
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [-15.5, 0, 14.5],
+      "rotY": 45,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [-15.5, 0, 33.5],
+      "rotY": -45,
+      "emissiveGroup": "dusk_lights"
+    }
+  ],
+  "scatter": [
+    {
+      "species": "metal_trash_can",
+      "count": 3,
+      "band": "L1",
+      "minX": 5.8,
+      "maxX": 8.4,
+      "scale": [1.3, 1.3],
+      "spacing": 6,
+      "seed": 5
+    },
+    {
+      "species": "utility_box_01",
+      "count": 1,
+      "band": "L1",
+      "side": "right",
+      "minX": 8,
+      "maxX": 8.6,
+      "scale": [1.3, 1.3],
+      "seed": 6
+    },
+    {
+      "species": "utility_box_02",
+      "count": 1,
+      "band": "L1",
+      "side": "left",
+      "minX": 8,
+      "maxX": 8.6,
+      "scale": [1.3, 1.3],
+      "seed": 7
+    },
+    {
+      "species": "planter_box_02",
+      "count": 2,
+      "band": "L1",
+      "minX": 7.6,
+      "maxX": 8.4,
+      "scale": [1.3, 1.3],
+      "spacing": 8,
+      "seed": 8
+    },
+    {
+      "species": "flower_gazania",
+      "count": 6,
+      "band": "L1",
+      "minX": 7.8,
+      "maxX": 8.6,
+      "scale": [1.3, 1.6],
+      "cluster": 0.7,
+      "seed": 9
+    },
+    {
+      "species": "island_tree_02",
+      "count": 2,
+      "band": "L2",
+      "side": "left",
+      "minX": 18,
+      "maxX": 28,
+      "scale": [1.9, 2.4],
+      "seed": 10
+    },
+    {
+      "species": "shrub_04",
+      "count": 6,
+      "band": "L2",
+      "side": "left",
+      "minX": 17.5,
+      "maxX": 26,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "seed": 11
+    },
+    {
+      "species": "coconut_palm",
+      "count": 3,
+      "band": "L2",
+      "side": "right",
+      "minX": 29.5,
+      "maxX": 34,
+      "scale": [0.85, 1.05],
+      "seed": 12
+    },
+    {
+      "species": "boulder_01",
+      "count": 4,
+      "band": "L2",
+      "side": "right",
+      "minX": 33.5,
+      "maxX": 37,
+      "scale": [1.6, 2.4],
+      "cluster": 0.4,
+      "seed": 13
+    },
+    {
+      "species": "grass_medium_02",
+      "count": 12,
+      "band": "L2",
+      "side": "right",
+      "minX": 29.5,
+      "maxX": 34,
+      "scale": [1.6, 2.2],
+      "cluster": 0.6,
+      "seed": 14
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [29.5, 35],
+      "side": "right",
+      "value": 0.6,
+      "feather": 1.5,
+      "noise": 0.5
+    },
+    {
+      "channel": "debris",
+      "x": [5.4, 9],
+      "side": "both",
+      "value": 0.25,
+      "feather": 1,
+      "noise": 0.7
+    }
+  ],
+  "water": [
+    {
+      "tag": "puddle",
+      "shape": {
+        "type": "ellipse",
+        "center": [4.2, 40],
+        "radius": [0.8, 1.7],
+        "level": 0.008
+      }
+    }
+  ],
+  "movers": [
+    {
+      "asset": "city_tuktuk",
+      "path": [
+        [-17.5, 0, 24],
+        [-18.15, 0, 20.75],
+        [-19.99, 0, 17.99],
+        [-22.75, 0, 16.15],
+        [-26, 0, 15.5],
+        [-29.25, 0, 16.15],
+        [-32.01, 0, 17.99],
+        [-33.85, 0, 20.75],
+        [-34.5, 0, 24],
+        [-33.85, 0, 27.25],
+        [-32.01, 0, 30.01],
+        [-29.25, 0, 31.85],
+        [-26, 0, 32.5],
+        [-22.75, 0, 31.85],
+        [-19.99, 0, 30.01],
+        [-18.15, 0, 27.25],
+        [-17.5, 0, 24]
+      ],
+      "period": 12,
+      "phase": 0
+    },
+    {
+      "asset": "city_bus",
+      "path": [
+        [21, 0.05, 378],
+        [21, 0.05, -330]
+      ],
+      "period": 52,
+      "phase": 0.3
+    }
+  ],
+  "emissive": [{"group":"dusk_lights","color":[1,0.76,0.48],"intensity":3,"skies":["finale"]}],
+  "localLight": [1, 0.76, 0.48]
+}

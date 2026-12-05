@@ -1,0 +1,269 @@
+{
+ "id": "rock_moss_set_02",
+ "kind": "rock",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "rock_moss_set_02",
+  "url": "https://polyhaven.com/a/rock_moss_set_02",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/rock_moss_set_02/rock_moss_set_02_1k.gltf",
+   "polyhaven/rock_moss_set_02/textures/rock_moss_set_02_nor_gl_1k.jpg",
+   "polyhaven/rock_moss_set_02/textures/rock_moss_set_02_diff_1k.jpg",
+   "polyhaven/rock_moss_set_02/textures/rock_moss_set_02_rough_1k.jpg",
+   "polyhaven/rock_moss_set_02/rock_moss_set_02.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "rock_moss_set_02_lod0.glb",
+   "bytes": 81756,
+   "tris": 6493,
+   "maxTrisPerVariant": 1760,
+   "target": "per variant (0.8-3k by size)"
+  },
+  {
+   "level": 1,
+   "file": "rock_moss_set_02_lod1.glb",
+   "bytes": 32028,
+   "tris": 1627,
+   "maxTrisPerVariant": 441,
+   "target": "per variant (200-800 by size)"
+  }
+ ],
+ "variants": [
+  {
+   "name": "rock_moss_set_02_rock08",
+   "bounds": {
+    "min": [
+     -0.603,
+     -0.011,
+     -0.491
+    ],
+    "max": [
+     0.603,
+     0.514,
+     0.491
+    ],
+    "center": [
+     0,
+     0.252,
+     0
+    ],
+    "radius": 0.752,
+    "radiusXZ": 0.729,
+    "height": 0.525
+   },
+   "offsetApplied": [
+    0.8988,
+    0,
+    -0.7761
+   ],
+   "lod0": {
+    "mesh": "rock_moss_set_02_rock08",
+    "tris": 1236,
+    "verts": 1323,
+    "target": 1240
+   },
+   "lod1": {
+    "mesh": "rock_moss_set_02_rock08",
+    "tris": 310,
+    "verts": 350,
+    "target": 310
+   }
+  },
+  {
+   "name": "rock_moss_set_02_rock13",
+   "bounds": {
+    "min": [
+     -1.046,
+     -0.315,
+     -0.569
+    ],
+    "max": [
+     1.046,
+     0.941,
+     0.569
+    ],
+    "center": [
+     0,
+     0.313,
+     0
+    ],
+    "radius": 1.168,
+    "radiusXZ": 1.133,
+    "height": 1.256
+   },
+   "offsetApplied": [
+    -2.6265,
+    0,
+    1.1233
+   ],
+   "lod0": {
+    "mesh": "rock_moss_set_02_rock13",
+    "tris": 1741,
+    "verts": 1704,
+    "target": 1712
+   },
+   "lod1": {
+    "mesh": "rock_moss_set_02_rock13",
+    "tris": 436,
+    "verts": 567,
+    "target": 428
+   }
+  },
+  {
+   "name": "rock_moss_set_02_rock10",
+   "bounds": {
+    "min": [
+     -1.099,
+     -0.024,
+     -0.776
+    ],
+    "max": [
+     1.099,
+     0.741,
+     0.776
+    ],
+    "center": [
+     0,
+     0.358,
+     0
+    ],
+    "radius": 1.115,
+    "radiusXZ": 1.104,
+    "height": 0.765
+   },
+   "offsetApplied": [
+    -3.3676,
+    0,
+    -0.7201
+   ],
+   "lod0": {
+    "mesh": "rock_moss_set_02_rock10",
+    "tris": 1756,
+    "verts": 1737,
+    "target": 1761
+   },
+   "lod1": {
+    "mesh": "rock_moss_set_02_rock10",
+    "tris": 441,
+    "verts": 652,
+    "target": 440
+   }
+  },
+  {
+   "name": "rock_moss_set_02_rock11",
+   "bounds": {
+    "min": [
+     -0.977,
+     -0.257,
+     -0.762
+    ],
+    "max": [
+     0.977,
+     1.05,
+     0.762
+    ],
+    "center": [
+     0,
+     0.396,
+     0
+    ],
+    "radius": 1.117,
+    "radiusXZ": 1.088,
+    "height": 1.308
+   },
+   "offsetApplied": [
+    2.1334,
+    0,
+    1.1524
+   ],
+   "lod0": {
+    "mesh": "rock_moss_set_02_rock11",
+    "tris": 1760,
+    "verts": 1827,
+    "target": 1763
+   },
+   "lod1": {
+    "mesh": "rock_moss_set_02_rock11",
+    "tris": 440,
+    "verts": 553,
+    "target": 441
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "rock_moss_set_02",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.929,
+   "textures": {
+    "albedo": "rock_moss_set_02_albedo.ktx2",
+    "normal": "rock_moss_set_02_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "rock_moss_set_02_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.929 (material roughnessFactor)",
+   "bytes": 73500
+  },
+  {
+   "file": "rock_moss_set_02_normal.ktx2",
+   "role": "normal",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 101551
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

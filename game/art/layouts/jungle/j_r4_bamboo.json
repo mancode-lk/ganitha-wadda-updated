@@ -1,0 +1,52 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "j_r4_bamboo",
+  "theme": "R4 Bamboo grove on both sides, ferns and bamboo litter, a signal at the grove entrance",
+  "setPiece": false,
+  "length": 48,
+  "seed": 1505,
+  "terrain": {
+    "layers": ["forest_floor", "laterite", "leaf_litter"],
+    "sections": [
+      { "d": 0, "profile": "join" },
+      { "d": 16, "profile": [[-60, 3.6], [-42, 2.3], [-31, 0.6], [-23, 0.6], [-16, 0.8], [-10, 0.45], [-7.0, -0.2], [-5.2, 0], [5.2, 0], [7.0, -0.2], [10, 0.5], [16, 1.2], [28, 2.2], [42, 3.0], [60, 3.8]] },
+      { "d": 32, "profile": [[-60, 3.3], [-42, 2.1], [-31, 0.6], [-23, 0.6], [-16, 0.75], [-10, 0.4], [-7.0, -0.2], [-5.2, 0], [5.2, 0], [7.0, -0.2], [10, 0.45], [16, 1.1], [28, 2.0], [42, 2.9], [60, 3.5]] },
+      { "d": 48, "profile": "join" }
+    ],
+    "noise": { "amp": 1.1, "scale": 11, "octaves": 3, "fromX": 15, "seed": 51 },
+    "paint": [
+      { "layer": 1, "x": [5.0, 7.8], "side": "both", "value": 0.85, "feather": 1.2, "noise": 0.5 },
+      { "layer": 2, "x": [10, 18], "side": "both", "value": 0.25, "feather": 3, "noise": 0.7 }
+    ],
+    "wetness": [{ "x": [6.0, 7.2], "side": "both", "value": 0.45, "feather": 0.8, "noise": 0.3 }]
+  },
+  "kit": [
+    { "asset": "jt_track", "pos": [0, 0, 0], "mesh": "track" },
+    { "asset": "jt_wires", "pos": [6.6, 0, 0], "mesh": "track", "castShadow": false },
+    { "asset": "jt_far_track", "pos": [-27, 0.6, 0] },
+    { "asset": "jt_pole", "pos": [6.6, 0, 20] },
+    { "asset": "jt_signal", "pos": [-6.4, 0, 10], "rotY": 180 }
+  ],
+  "scatter": [
+    { "species": "weed_plant_02", "count": 14, "band": "L1", "minX": 0, "maxX": 4.5, "scale": [2.8, 3.8], "cluster": 0.5, "spacing": 0.7, "seed": 1 },
+    { "species": "moss_01", "count": 10, "band": "L1", "minX": 0.2, "maxX": 4.6, "scale": [5.5, 7.5], "cluster": 0.6, "spacing": 0.5, "seed": 2 },
+    { "species": "fern_02", "count": 24, "band": "L1", "minX": 5.6, "maxX": 11, "scale": [2.0, 2.8], "cluster": 0.45, "seed": 3 },
+    { "species": "calathea_orbifolia_01", "count": 4, "band": "L1", "minX": 5.4, "maxX": 10, "scale": [2.0, 2.6], "seed": 4 },
+    { "species": "rock_moss_set_02", "count": 6, "band": "L1", "minX": 5.6, "maxX": 12, "scale": [0.8, 1.2], "seed": 5 },
+    { "species": "rock_moss_set_01", "count": 2, "band": "L1", "minX": 7, "maxX": 12, "scale": [0.7, 1.0], "seed": 6 },
+    { "species": "bamboo_clump", "count": 6, "band": "L1", "minX": 8, "maxX": 12.5, "scale": [0.55, 0.75], "cluster": 0.3, "seed": 7 },
+    { "species": "dry_branches_medium_01", "count": 3, "band": "L1", "minX": 5.5, "maxX": 11, "seed": 8 },
+    { "species": "bamboo_clump", "count": 14, "band": "L2", "minX": 12.5, "maxX": 34, "scale": [0.85, 1.15], "cluster": 0.45, "seed": 21 },
+    { "species": "island_tree_02", "count": 4, "band": "L2", "minX": 18, "maxX": 40, "scale": [1.8, 2.4], "seed": 22 },
+    { "species": "pachira_aquatica_01", "count": 2, "band": "L2", "minX": 13, "maxX": 26, "scale": [2.6, 3.4], "seed": 23 },
+    { "species": "boulder_01", "count": 2, "band": "L2", "minX": 13, "maxX": 30, "scale": [1.5, 2.2], "seed": 24 },
+    { "species": "canopy_giant", "count": 1, "band": "L2", "side": "right", "minX": 22, "maxX": 40, "scale": [0.9, 1.1], "seed": 25 },
+    { "species": "areca_palm", "count": 2, "band": "L2", "minX": 30, "maxX": 40, "scale": [0.9, 1.1], "seed": 26 }
+  ],
+  "masks": [
+    { "channel": "debris", "x": [5.2, 14], "side": "both", "value": 0.7, "feather": 1.5, "noise": 0.5 },
+    { "channel": "grass", "x": [10, 20], "side": "both", "value": 0.2, "feather": 3, "noise": 0.7 }
+  ],
+  "water": [{ "tag": "puddle", "shape": { "type": "ellipse", "center": [-6.5, 30], "radius": [0.8, 1.7] } }]
+}

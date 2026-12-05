@@ -1,0 +1,34 @@
+{
+ "schema": "ganitha.sky-index/1",
+ "zone": "tea-hills",
+ "skies": {
+  "main": {
+   "levels": [
+    31,
+    37
+   ],
+   "json": "main/sky.json",
+   "source": "kloofendal_28d_misty_puresky",
+   "timeOfDay": {
+    "id": "misty-morning",
+    "label": "Misty morning"
+   },
+   "grade": "highland-mist",
+   "bytes": 2306012
+  },
+  "finale": {
+   "levels": [
+    38,
+    40
+   ],
+   "json": "finale/sky.json",
+   "source": "kloppenheim_06_puresky",
+   "timeOfDay": {
+    "id": "sunrise",
+    "label": "Sunrise"
+   },
+   "grade": "sunrise-rays",
+   "bytes": 2720438
+  }
+ }
+}

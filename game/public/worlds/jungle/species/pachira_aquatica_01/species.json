@@ -1,0 +1,217 @@
+{
+ "id": "pachira_aquatica_01",
+ "kind": "tree",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "pachira_aquatica_01",
+  "url": "https://polyhaven.com/a/pachira_aquatica_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/pachira_aquatica_01/pachira_aquatica_01_1k.gltf",
+   "polyhaven/pachira_aquatica_01/textures/pachira_aquatica_01_bark_nor_gl_1k.jpg",
+   "polyhaven/pachira_aquatica_01/textures/pachira_aquatica_01_leaves_nor_gl_1k.jpg",
+   "polyhaven/pachira_aquatica_01/textures/pachira_aquatica_01_leaves_diff_1k.jpg",
+   "polyhaven/pachira_aquatica_01/textures/pachira_aquatica_01_bark_arm_1k.jpg",
+   "polyhaven/pachira_aquatica_01/textures/pachira_aquatica_01_bark_diff_1k.jpg",
+   "polyhaven/pachira_aquatica_01/textures/pachira_aquatica_01_leaves_arm_1k.jpg",
+   "polyhaven/pachira_aquatica_01/pachira_aquatica_01.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.8
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "pachira_aquatica_01_lod0.glb",
+   "bytes": 74340,
+   "tris": 7999,
+   "maxTrisPerVariant": 7999,
+   "target": 8000
+  },
+  {
+   "level": 1,
+   "file": "pachira_aquatica_01_lod1.glb",
+   "bytes": 31564,
+   "tris": 2455,
+   "maxTrisPerVariant": 2455,
+   "target": 2500
+  }
+ ],
+ "variants": [
+  {
+   "name": "pachira_aquatica_01_a",
+   "bounds": {
+    "min": [
+     -0.326,
+     -0.018,
+     -0.272
+    ],
+    "max": [
+     0.418,
+     1.284,
+     0.375
+    ],
+    "center": [
+     0.046,
+     0.633,
+     0.051
+    ],
+    "radius": 0.673,
+    "radiusXZ": 0.433,
+    "height": 1.302
+   },
+   "offsetApplied": [
+    1.9832,
+    0,
+    0.0042
+   ],
+   "lod0": {
+    "mesh": "pachira_aquatica_01_a",
+    "tris": 7999,
+    "verts": 5307,
+    "target": 8000
+   },
+   "lod1": {
+    "mesh": "pachira_aquatica_01_a",
+    "tris": 2455,
+    "verts": 1924,
+    "target": 2500
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "pachira_aquatica_01_bark",
+   "family": "bark",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.677,
+   "textures": {
+    "albedo": "pachira_aquatica_01_bark_albedo.ktx2",
+    "normal": "pachira_aquatica_01_bark_normal.ktx2"
+   }
+  },
+  {
+   "name": "pachira_aquatica_01_leaves",
+   "family": "leaf",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "pachira_aquatica_01_leaves_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "pachira_aquatica_01_bark_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.677 (material roughnessFactor)",
+   "bytes": 72436
+  },
+  {
+   "file": "pachira_aquatica_01_bark_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 23079
+  },
+  {
+   "file": "pachira_aquatica_01_leaves_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), no alpha",
+   "bytes": 52384
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.156,
+  "flutterScale": 1,
+  "frondBend": false,
+  "worldStrength": 0.25,
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": {
+  "atlas": "../impostors/impostors.json",
+  "albedo": "../impostors/jungle_impostor_albedo.ktx2",
+  "normalDepth": "../impostors/jungle_impostor_normal_depth.ktx2",
+  "row": 3,
+  "rows": [
+   {
+    "row": 3,
+    "variant": "pachira_aquatica_01_a",
+    "bakedFrom": "pachira_aquatica_01_a",
+    "quad": {
+     "width": 0.8836,
+     "height": 1.3545,
+     "bottom": -0.0482
+    },
+    "radius": 0.6508
+   }
+  ],
+  "frames": 16,
+  "frameSize": [
+   128,
+   256
+  ],
+  "normalDepthFrameSize": [
+   64,
+   128
+  ],
+  "elevationDeg": 5,
+  "yawStepDeg": 22.5
+ },
+ "lodDistances": {
+  "lod0": [
+   0,
+   16
+  ],
+  "lod1": [
+   16,
+   45
+  ],
+  "impostor": [
+   45,
+   null
+  ],
+  "crossfade": 4
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

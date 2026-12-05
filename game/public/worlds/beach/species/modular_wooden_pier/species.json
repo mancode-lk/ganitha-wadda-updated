@@ -1,0 +1,442 @@
+{
+ "id": "modular_wooden_pier",
+ "kind": "kit",
+ "world": "beach",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "modular_wooden_pier",
+  "url": "https://polyhaven.com/a/modular_wooden_pier",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/modular_wooden_pier/textures/modular_wooden_pier_poles_arm_1k.jpg",
+   "polyhaven/modular_wooden_pier/modular_wooden_pier_1k.gltf",
+   "polyhaven/modular_wooden_pier/textures/modular_wooden_pier_poles_diff_1k.jpg",
+   "polyhaven/modular_wooden_pier/textures/modular_wooden_pier_poles_nor_gl_1k.jpg",
+   "polyhaven/modular_wooden_pier/textures/modular_wooden_pier_planks_nor_gl_1k.jpg",
+   "polyhaven/modular_wooden_pier/modular_wooden_pier.bin",
+   "polyhaven/modular_wooden_pier/textures/modular_wooden_pier_planks_arm_1k.jpg",
+   "polyhaven/modular_wooden_pier/textures/modular_wooden_pier_planks_diff_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "modular_wooden_pier_lod0.glb",
+   "bytes": 169592,
+   "tris": 16935,
+   "maxTrisPerVariant": 4648,
+   "target": null
+  },
+  {
+   "level": 1,
+   "file": "modular_wooden_pier_lod1.glb",
+   "bytes": 89468,
+   "tris": 5913,
+   "maxTrisPerVariant": 1626,
+   "target": null
+  }
+ ],
+ "variants": [
+  {
+   "name": "modular_wooden_pier_poles",
+   "bounds": {
+    "min": [
+     -0.189,
+     -0.708,
+     -0.085
+    ],
+    "max": [
+     2.02,
+     3.137,
+     2.994
+    ],
+    "center": [
+     0.915,
+     1.214,
+     1.454
+    ],
+    "radius": 2.645,
+    "radiusXZ": 3.563,
+    "height": 3.845
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_wooden_pier_poles",
+    "tris": 492,
+    "verts": 321,
+    "target": 492
+   },
+   "lod1": {
+    "mesh": "modular_wooden_pier_poles",
+    "tris": 172,
+    "verts": 137,
+    "target": 172
+   }
+  },
+  {
+   "name": "modular_wooden_pier_planks",
+   "bounds": {
+    "min": [
+     -0.285,
+     -0.011,
+     -0.091
+    ],
+    "max": [
+     2.234,
+     0.065,
+     2.111
+    ],
+    "center": [
+     0.975,
+     0.027,
+     1.01
+    ],
+    "radius": 1.641,
+    "radiusXZ": 2.896,
+    "height": 0.076
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_wooden_pier_planks",
+    "tris": 1102,
+    "verts": 965,
+    "target": 1102
+   },
+   "lod1": {
+    "mesh": "modular_wooden_pier_planks",
+    "tris": 386,
+    "verts": 460,
+    "target": 386
+   }
+  },
+  {
+   "name": "modular_wooden_pier_section_01",
+   "bounds": {
+    "min": [
+     -0.216,
+     -0.575,
+     -0.295
+    ],
+    "max": [
+     2.26,
+     3.687,
+     3.22
+    ],
+    "center": [
+     1.022,
+     1.556,
+     1.462
+    ],
+    "radius": 2.841,
+    "radiusXZ": 3.804,
+    "height": 4.262
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_wooden_pier_section_01",
+    "tris": 4648,
+    "verts": 3667,
+    "target": 4656
+   },
+   "lod1": {
+    "mesh": "modular_wooden_pier_section_01",
+    "tris": 1626,
+    "verts": 1713,
+    "target": 1630
+   }
+  },
+  {
+   "name": "modular_wooden_pier_section_02",
+   "bounds": {
+    "min": [
+     -0.279,
+     -0.942,
+     -0.325
+    ],
+    "max": [
+     2.218,
+     2.884,
+     3.067
+    ],
+    "center": [
+     0.969,
+     0.971,
+     1.371
+    ],
+    "radius": 2.621,
+    "radiusXZ": 3.462,
+    "height": 3.826
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_wooden_pier_section_02",
+    "tris": 2351,
+    "verts": 1912,
+    "target": 2352
+   },
+   "lod1": {
+    "mesh": "modular_wooden_pier_section_02",
+    "tris": 821,
+    "verts": 888,
+    "target": 823
+   }
+  },
+  {
+   "name": "modular_wooden_pier_section_03",
+   "bounds": {
+    "min": [
+     -0.279,
+     -0.679,
+     -0.347
+    ],
+    "max": [
+     2.228,
+     3.147,
+     3.041
+    ],
+    "center": [
+     0.974,
+     1.234,
+     1.347
+    ],
+    "radius": 2.596,
+    "radiusXZ": 3.529,
+    "height": 3.826
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_wooden_pier_section_03",
+    "tris": 2824,
+    "verts": 2351,
+    "target": 2832
+   },
+   "lod1": {
+    "mesh": "modular_wooden_pier_section_03",
+    "tris": 989,
+    "verts": 1100,
+    "target": 991
+   }
+  },
+  {
+   "name": "modular_wooden_pier_section_05",
+   "bounds": {
+    "min": [
+     -0.337,
+     -0.491,
+     -0.274
+    ],
+    "max": [
+     2.76,
+     6.504,
+     0.189
+    ],
+    "center": [
+     1.212,
+     3.006,
+     -0.042
+    ],
+    "radius": 3.708,
+    "radiusXZ": 2.766,
+    "height": 6.995
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_wooden_pier_section_05",
+    "tris": 2600,
+    "verts": 1740,
+    "target": 2602
+   },
+   "lod1": {
+    "mesh": "modular_wooden_pier_section_05",
+    "tris": 900,
+    "verts": 750,
+    "target": 911
+   }
+  },
+  {
+   "name": "modular_wooden_pier_section_04",
+   "bounds": {
+    "min": [
+     -0.3,
+     -1.006,
+     -2.987
+    ],
+    "max": [
+     2.157,
+     3.152,
+     0.17
+    ],
+    "center": [
+     0.928,
+     1.073,
+     -1.408
+    ],
+    "radius": 2.709,
+    "radiusXZ": 3.554,
+    "height": 4.158
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_wooden_pier_section_04",
+    "tris": 2918,
+    "verts": 2388,
+    "target": 2920
+   },
+   "lod1": {
+    "mesh": "modular_wooden_pier_section_04",
+    "tris": 1019,
+    "verts": 1097,
+    "target": 1022
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "modular_wooden_pier_poles",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.642,
+   "textures": {
+    "albedo": "modular_wooden_pier_poles_albedo.ktx2",
+    "normal": "modular_wooden_pier_poles_normal.ktx2"
+   }
+  },
+  {
+   "name": "modular_wooden_pier_planks",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.863,
+   "textures": {
+    "albedo": "modular_wooden_pier_planks_albedo.ktx2",
+    "normal": "modular_wooden_pier_planks_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "modular_wooden_pier_poles_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.642 (material roughnessFactor)",
+   "bytes": 72909
+  },
+  {
+   "file": "modular_wooden_pier_poles_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 25545
+  },
+  {
+   "file": "modular_wooden_pier_planks_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.863 (material roughnessFactor)",
+   "bytes": 69979
+  },
+  {
+   "file": "modular_wooden_pier_planks_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 25903
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   26.5
+  ],
+  "lod1": [
+   26.5,
+   92.6
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "kitTotals": {
+   "lod0": [
+    16935,
+    16956
+   ],
+   "lod1": [
+    5913,
+    5935
+   ]
+  },
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

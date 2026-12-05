@@ -1,0 +1,167 @@
+{
+ "id": "metal_trash_can",
+ "kind": "prop",
+ "world": "city",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "metal_trash_can",
+  "url": "https://polyhaven.com/a/metal_trash_can",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/metal_trash_can/metal_trash_can_1k.gltf",
+   "polyhaven/metal_trash_can/textures/metal_trash_can_diff_1k.jpg",
+   "polyhaven/metal_trash_can/textures/metal_trash_can_rust_diff_1k.jpg",
+   "polyhaven/metal_trash_can/textures/metal_trash_can_arm_1k.jpg",
+   "polyhaven/metal_trash_can/textures/metal_trash_can_rust_nor_gl_1k.jpg",
+   "polyhaven/metal_trash_can/textures/metal_trash_can_nor_gl_1k.jpg",
+   "polyhaven/metal_trash_can/textures/metal_trash_can_rust_arm_1k.jpg",
+   "polyhaven/metal_trash_can/metal_trash_can.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "metal_trash_can_lod0.glb",
+   "bytes": 16272,
+   "tris": 1499,
+   "maxTrisPerVariant": 1499,
+   "target": 1500
+  },
+  {
+   "level": 1,
+   "file": "metal_trash_can_lod1.glb",
+   "bytes": 9040,
+   "tris": 499,
+   "maxTrisPerVariant": 499,
+   "target": 500
+  }
+ ],
+ "variants": [
+  {
+   "name": "metal_trash_can_plain",
+   "bounds": {
+    "min": [
+     -0.188,
+     0,
+     -0.278
+    ],
+    "max": [
+     0.589,
+     0.906,
+     0.278
+    ],
+    "center": [
+     0.201,
+     0.453,
+     0
+    ],
+    "radius": 0.57,
+    "radiusXZ": 0.594,
+    "height": 0.906
+   },
+   "offsetApplied": [
+    -0.2353,
+    0,
+    -0.0006
+   ],
+   "lod0": {
+    "mesh": "metal_trash_can_plain",
+    "tris": 1499,
+    "verts": 1213,
+    "target": 1500
+   },
+   "lod1": {
+    "mesh": "metal_trash_can_plain",
+    "tris": 499,
+    "verts": 530,
+    "target": 500
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "metal_trash_can",
+   "family": "world-metal",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": "ORM green",
+   "textures": {
+    "albedo": "metal_trash_can_albedo.ktx2",
+    "normal": "metal_trash_can_normal.ktx2",
+    "orm": "metal_trash_can_orm.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "metal_trash_can_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), no alpha; roughness and metalness come from the ORM map",
+   "bytes": 65472
+  },
+  {
+   "file": "metal_trash_can_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 26145
+  },
+  {
+   "file": "metal_trash_can_orm.ktx2",
+   "role": "orm",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "R occlusion, G roughness, B metalness (glTF ORM)",
+   "bytes": 21427
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

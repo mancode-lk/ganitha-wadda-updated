@@ -1,0 +1,171 @@
+{
+  "schema": "ganitha.materials-index/1",
+  "generator": "scripts/assets/textures.mjs",
+  "built": "2026-11-29",
+  "pack": "beach",
+  "totalBytes": 2801622,
+  "gpuBytesASTCIfAllResident": {
+    "low": 5330816,
+    "medium": 6379392,
+    "high": 6379392,
+    "ultra": 6379392
+  },
+  "budgets": {
+    "beach": {
+      "budgetBytes": 3000000,
+      "bytes": 2801622
+    }
+  },
+  "materials": [
+    {
+      "id": "blue_painted_planks",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "blue_painted_planks/",
+      "bytes": 291185,
+      "maps": {
+        "albedoRough": "blue_painted_planks/albedo_rough.ktx2",
+        "normal": "blue_painted_planks/normal.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "coast_sand_01",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "coast_sand_01/",
+      "bytes": 419182,
+      "maps": {
+        "albedoRough": "coast_sand_01/albedo_rough.ktx2",
+        "normalHeight": "coast_sand_01/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "coast_sand_05",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "coast_sand_05/",
+      "bytes": 422985,
+      "maps": {
+        "albedoRough": "coast_sand_05/albedo_rough.ktx2",
+        "normalHeight": "coast_sand_05/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "coral_fort_wall_01",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "coral_fort_wall_01/",
+      "bytes": 195827,
+      "maps": {
+        "albedoRough": "coral_fort_wall_01/albedo_rough.ktx2",
+        "normal": "coral_fort_wall_01/normal.ktx2"
+      },
+      "tilingMetres": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Net002A",
+      "class": "cutout",
+      "family": "WorldMaterial",
+      "dir": "Net002A/",
+      "bytes": 257169,
+      "maps": {
+        "albedoAlpha": "Net002A/albedo_alpha.ktx2",
+        "normal": "Net002A/normal.ktx2"
+      },
+      "tilingMetres": [
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "id": "Rope001",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "Rope001/",
+      "bytes": 122922,
+      "maps": {
+        "albedoRough": "Rope001/albedo_rough.ktx2",
+        "normal": "Rope001/normal.ktx2"
+      },
+      "tilingMetres": [
+        1,
+        0.5
+      ]
+    },
+    {
+      "id": "sandstone_blocks_05",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "sandstone_blocks_05/",
+      "bytes": 186919,
+      "maps": {
+        "albedoRough": "sandstone_blocks_05/albedo_rough.ktx2",
+        "normal": "sandstone_blocks_05/normal.ktx2"
+      },
+      "tilingMetres": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "thatch_roof_angled",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "thatch_roof_angled/",
+      "bytes": 186086,
+      "maps": {
+        "albedoRough": "thatch_roof_angled/albedo_rough.ktx2",
+        "normal": "thatch_roof_angled/normal.ktx2"
+      },
+      "tilingMetres": [
+        2.6,
+        2.6
+      ]
+    },
+    {
+      "id": "white_sandstone_bricks",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "white_sandstone_bricks/",
+      "bytes": 187602,
+      "maps": {
+        "albedoRough": "white_sandstone_bricks/albedo_rough.ktx2",
+        "normal": "white_sandstone_bricks/normal.ktx2"
+      },
+      "tilingMetres": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "wood_floor_deck",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "wood_floor_deck/",
+      "bytes": 531745,
+      "maps": {
+        "albedoRough": "wood_floor_deck/albedo_rough.ktx2",
+        "normalHeight": "wood_floor_deck/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    }
+  ]
+}

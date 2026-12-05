@@ -1,0 +1,557 @@
+{
+ "schema": "ganitha.sky/1",
+ "zone": "jungle",
+ "slot": "main",
+ "levels": [
+  1,
+  7
+ ],
+ "timeOfDay": {
+  "id": "morning",
+  "label": "Morning"
+ },
+ "grade": {
+  "id": "lush-morning",
+  "name": "Lush morning"
+ },
+ "source": {
+  "kind": "polyhaven-hdri",
+  "id": "kloofendal_38d_partly_cloudy_puresky",
+  "license": "CC0 1.0 Universal (public domain)",
+  "page": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky",
+  "files": [
+   {
+    "path": "assets-src/cc0/polyhaven/kloofendal_38d_partly_cloudy_puresky/kloofendal_38d_partly_cloudy_puresky_1k.hdr",
+    "bytes": 1366191,
+    "md5": "48d6eb05802512ceb8a0ed76af646702",
+    "ledger": "match",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_38d_partly_cloudy_puresky_1k.hdr",
+    "page": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky",
+    "license": "CC0 1.0 Universal (public domain)"
+   },
+   {
+    "path": "assets-src/cc0/polyhaven/kloofendal_38d_partly_cloudy_puresky/kloofendal_38d_partly_cloudy_puresky.jpg",
+    "bytes": 19453266,
+    "md5": "b7be21c6ac8537a809ff991f910e5d9f",
+    "ledger": "match",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/kloofendal_38d_partly_cloudy_puresky.jpg",
+    "page": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky",
+    "license": "CC0 1.0 Universal (public domain)"
+   }
+  ],
+  "manifestUse": [
+   "Main sky, levels 1-7: lighting source for sky.mjs (sun, SH9, 512x256 ibl.hdr, fogsky.hdr)",
+   "Main sky, levels 1-7: full-resolution JPG for the 4096x1280 band and 3072x1024 panorama"
+  ]
+ },
+ "frame": "three.js world: +x right, +y up, -z = run direction. Azimuth from -z, + to the right. Rotation is baked into every file: scene.environmentRotation and backgroundRotation stay 0.",
+ "units": "Linear sRGB (Rec.709) radiance in calibrated units = source HDR x calibration.scale. three.js physically-correct lights: a DirectionalLight with color x intensity = irradiance.",
+ "sun": {
+  "dir": [
+   -0.682824,
+   0.615089,
+   -0.394229
+  ],
+  "azimuthDeg": -60,
+  "elevationDeg": 37.9584,
+  "target": {
+   "azimuthDeg": -60,
+   "elevation": 38
+  },
+  "color": [
+   1,
+   0.958128,
+   0.867223
+  ],
+  "intensity": 2.27101,
+  "irradiance": [
+   2.27101,
+   2.17592,
+   1.96947
+  ],
+  "disc": {
+   "visible": true,
+   "radiusDeg": 0.27,
+   "limbDarkeningU": 0.6,
+   "radianceMean": [
+    29693.4,
+    28450.1,
+    25750.8
+   ],
+   "note": "Mean radiance over the 0.27° disc so that disc + glow re-create the inpainted sun. With limb darkening I(mu) = 1 - 0.6(1 - mu), multiply the centre by 1/0.8."
+  },
+  "glow": {
+   "power": 512,
+   "intensity": 40.5693,
+   "fitRelErr": 0.8019,
+   "formula": "sky += sun.color * glow.intensity * pow(max(dot(V, sun.dir), 0), glow.power)"
+  },
+  "detection": {
+   "method": "top 0.01 % luminance cluster of the 1k HDR (connected, energy-weighted centroid)",
+   "sourceAzimuthDeg": 125.9498,
+   "sourceElevationDeg": 37.9584,
+   "rotationDeg": 174.0502,
+   "peakLuminanceRaw": 25752.5,
+   "p999LuminanceRaw": 7.25815,
+   "clusterPixels": 53,
+   "clusterSolidAngleSr": 0.00157101,
+   "clusterRadiusDeg": 1.2813,
+   "inpaintRadiusDeg": 2.5625,
+   "inpaintPixels1k": 207,
+   "discDetected": true,
+   "displayPixels": {
+    "band": {
+     "clipPixels": 1487,
+     "discPixels": 0
+    },
+    "pano": {
+     "3072x768": {
+      "clipPixels": 18382,
+      "discPixels": 1906
+     },
+     "2560x640": {
+      "clipPixels": 13125,
+      "discPixels": 1321
+     }
+    }
+   }
+  }
+ },
+ "exposure": {
+  "ev": 0,
+  "multiplier": 1,
+  "auto": false,
+  "use": "renderer.toneMappingExposure (Composer: the effect pass exposure) = multiplier, with NeutralToneMapping. Gate cards are never exposed.",
+  "tunnel": {
+   "deltaEV": -0.7,
+   "enterSeconds": 0.3,
+   "exitSeconds": 0.6,
+   "gateCardsAffected": false
+  }
+ },
+ "calibration": {
+  "scale": 0.825162,
+  "method": "card",
+  "reason": "sun is the key light (57 % of the card irradiance): design grey-card rule",
+  "rule": "18 % grey card facing the sun, lit by sun.irradiance + environment.intensity x IBL, maps to 0.46 sRGB (luminance) after Neutral tone mapping at EV 0 (DESIGN.md §6.2 step 1). exposure.ev is the per-sky artistic offset on top.",
+  "cardSrgbAtEV0": 0.46,
+  "cardSrgbAtSkyEV": 0.46,
+  "cardRGB8AtSkyEV": [
+   118,
+   117,
+   115
+  ],
+  "cardRuleScale": 0.825162,
+  "referenceScale": 1.01645,
+  "referenceOffsetEV": 0.3008,
+  "referenceNote": "EV the band would need to look as bright as Poly Haven's own tonemap (negative = Poly Haven shows it darker). Diagnostic only.",
+  "bandDisplayLum": 0.6538,
+  "referenceBandDisplayLum": 0.7101,
+  "sunFractionOfCard": 0.571,
+  "sunSky": {
+   "measuredRatio": 1.1979,
+   "maxRatio": 4,
+   "sunScale": 1,
+   "note": "sun irradiance / IBL irradiance on a sun-facing plane; above maxRatio the sun energy is scaled by sunScale (Poly Haven sun captures are not photometric)"
+  }
+ },
+ "environment": {
+  "file": "ibl.hdr",
+  "width": 512,
+  "height": 256,
+  "format": "Radiance RGBE (RLE), equirect, three.js equirectUv convention, top row = zenith; load with HDRLoader (HalfFloatType) and PMREMGenerator.fromEquirectangular",
+  "intensity": 0.9,
+  "pmremSize": {
+   "low": 128,
+   "medium": 128,
+   "high": 256,
+   "ultra": 256
+  },
+  "rotation": 0,
+  "sunRemoved": true,
+  "groundBelowDeg": -2,
+  "groundAlbedo": [
+   0.075,
+   0.095,
+   0.045
+  ],
+  "groundAlbedoName": "green-brown",
+  "groundRadiance": [
+   0.0601208,
+   0.0768174,
+   0.0369587
+  ]
+ },
+ "sh9": {
+  "convention": "three.js SphericalHarmonics3: order [L00, L1-1 (y), L10 (z), L11 (x), L2-2 (xy), L2-1 (yz), L20 (3z^2-1), L21 (xz), L22 (x^2-y^2)], radiance coefficients (not pre-convolved) in calibrated units, world frame. Evaluate with shGetIrradianceAt / getIrradianceAt. Multiply by environment.intensity like the PMREM.",
+  "coefficients": [
+   [
+    0.815882,
+    0.890193,
+    0.902479
+   ],
+   [
+    0.454955,
+    0.468669,
+    0.611797
+   ],
+   [
+    -0.267055,
+    -0.266664,
+    -0.26325
+   ],
+   [
+    -0.488553,
+    -0.478698,
+    -0.461315
+   ],
+   [
+    -0.538632,
+    -0.521917,
+    -0.504333
+   ],
+   [
+    -0.30228,
+    -0.293933,
+    -0.28636
+   ],
+   [
+    -0.0794856,
+    -0.0768446,
+    -0.0804808
+   ],
+   [
+    0.33829,
+    0.325508,
+    0.308928
+   ],
+   [
+    0.253131,
+    0.247129,
+    0.22699
+   ]
+  ]
+ },
+ "irradiance": {
+  "up": [
+   1.09971,
+   1.18152,
+   1.34842
+  ],
+  "upDirect": [
+   1.12145,
+   1.20191,
+   1.36879
+  ],
+  "horizonMean": [
+   0.317769,
+   0.343515,
+   0.362882
+  ]
+ },
+ "lightmapFallback": {
+  "encoding": "rgb = sqrt(E/2), E = 2 c^2 * uLmScale (uLmScale = 1); a = 1 (§5.2 neutral fallback)",
+  "E": [
+   1.09971,
+   1.18152,
+   1.34842
+  ],
+  "rgb": [
+   0.7415,
+   0.7686,
+   0.8211
+  ],
+  "rgb8": [
+   189,
+   196,
+   209
+  ],
+  "alpha": 1
+ },
+ "fog": {
+  "file": "fogsky.hdr",
+  "width": 64,
+  "height": 32,
+  "format": "Radiance RGBE (flat), equirect, three.js equirectUv convention, top row = zenith; HDRLoader (HalfFloatType), LinearFilter, sample with textureLod(uFogSky, equirectUv(V), 0.0)",
+  "blurSigmaDeg": 8,
+  "belowHorizon": "the horizon colour (+1° elevation) of each azimuth is carried down, so terrain below the horizon fogs to haze, not to ground",
+  "skyExposure": 1,
+  "start": 8,
+  "density": 0.0075,
+  "falloff": 0.06,
+  "baseY": 0,
+  "mieStrength": 0.35,
+  "miePower": 8,
+  "world": {
+   "scale": 1,
+   "clamp": 1
+  },
+  "gameplay": {
+   "scale": 0.55,
+   "clamp": 0.35
+  },
+  "cards": "no fog",
+  "horizonColor": [
+   0.337776,
+   0.36371,
+   0.385263
+  ],
+  "character": "Humid blue-green haze"
+ },
+ "band": {
+  "file": "band.ktx2",
+  "width": 2816,
+  "height": 896,
+  "azimuthDeg": [
+   -60,
+   60
+  ],
+  "elevationDeg": [
+   -6,
+   31.5
+  ],
+  "pxPerDeg": [
+   23.4667,
+   23.8933
+  ],
+  "sampling": "s = (az + 60) / 120 with az = atan(V.x, -V.z) in degrees; t = (31.5 - el) / 37.5 with el = asin(V.y). Top row = +31.5° (KTX2 orientation rd, flipY = false). Feather 3° at the edges into the panorama.",
+  "featherDeg": 3,
+  "skipLevels": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "ultra": 0
+  },
+  "skipNote": "Shipped at the source density (23.5 px/deg; the tonemapped JPG is 8192 px wide, so a 4096 band would only be an upsample). Medium reads level 0 (screen ≈ 17.7 px/deg), Low reads level 1 (≈ 11.7 px/deg).",
+  "gpuBytesASTC": {
+   "skip0": 3364181,
+   "skip1": 841045
+  },
+  "bytes": 1591046,
+  "codec": "UASTC+zstd RDO λ=1"
+ },
+ "pano": {
+  "file": "pano.ktx2",
+  "width": 2560,
+  "height": 640,
+  "elevationDeg": [
+   -10,
+   80
+  ],
+  "pxPerDeg": [
+   7.1111,
+   7.1111
+  ],
+  "sampling": "s = equirectUv(V).x = atan(V.z, V.x) / 2π + 0.5 (s = 0.25 is -z); t = (80 - el) / 90. Top row = +80° (flipY = false). Above +80° and below -10° use ibl.hdr (or clamp).",
+  "skipLevels": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "ultra": 0
+  },
+  "skipNote": "Medium can read level 0 for sharper cinematics at the cost of gpuBytesASTC.skip0 - skip1 more texture memory.",
+  "gpuBytesASTC": {
+   "skip0": 2184533,
+   "skip1": 546133
+  },
+  "sizeNote": "Design size 3072x1024 (8.5 x 11.4 px/deg). Shipped with square pixels at the largest size whose UASTC file keeps the sky within its 2.8 MB share; ETC1S (design cut 3) blocks the tone-mapped highlights.",
+  "bytes": 961567,
+  "codec": "UASTC+zstd RDO λ=2"
+ },
+ "encoding": {
+  "curve": "y = x / (1 + x)",
+  "x": "radiance * encoding.exposure",
+  "exposure": 1,
+  "decode": "x = y / (1 - y) / encoding.exposure, y clamped to <= 0.995 (x <= 199)",
+  "transfer": "KTX2 DFD transfer = sRGB: KTX2Loader sets SRGBColorSpace, so the GPU returns y (linear) after filtering. No RGBM.",
+  "ktx2": "Basis Universal via ktx2-encoder 0.6.0, mips generated, flipY not supported (rows are top-down)"
+ },
+ "validation": {
+  "curveFit": {
+   "method": "per-channel isotonic regression (PAV) on 1024 bins of the JPG value, JPG/HDR pair at 1k, solid-angle weights down-weighted by in-block code variance; sun region and blocks with a clipped (>= 250) JPG value excluded",
+   "displayMethod": "J = full-resolution JPG through the inverse curves; out = F x J / J_low, F = 1k HDR (sun inpainted) and J_low = J averaged on the 1k grid, both B-spline upsampled the same way (grids aligned < 0.25 px); luminance-only ratio for JPG codes 200..240; codes outside the fitted range take F",
+   "jpg": "8192x4096",
+   "excludedSunBlocks": 1911,
+   "excludedClipBlocks": [
+    37,
+    1,
+    1
+   ],
+   "usedBlocks": [
+    522340,
+    522376,
+    522376
+   ],
+   "channels": [
+    {
+     "populatedBins": 805,
+     "codeRange": [
+      46.38,
+      247.38
+     ],
+     "rmsLogWithinBins": 0.0405,
+     "rmsLogIsotonic": 0.0047
+    },
+    {
+     "populatedBins": 757,
+     "codeRange": [
+      56.13,
+      245.13
+     ],
+     "rmsLogWithinBins": 0.031,
+     "rmsLogIsotonic": 0.0031
+    },
+    {
+     "populatedBins": 687,
+     "codeRange": [
+      71.38,
+      243.13
+     ],
+     "rmsLogWithinBins": 0.0426,
+     "rmsLogIsotonic": 0.0046
+    }
+   ],
+   "lutSample": [
+    {
+     "code": 16,
+     "hdr": [
+      0.00622547,
+      0.00585077,
+      0.00534713
+     ]
+    },
+    {
+     "code": 64,
+     "hdr": [
+      0.054879,
+      0.0541274,
+      0.0529081
+     ]
+    },
+    {
+     "code": 128,
+     "hdr": [
+      0.193072,
+      0.186415,
+      0.175714
+     ]
+    },
+    {
+     "code": 192,
+     "hdr": [
+      0.621851,
+      0.607103,
+      0.574066
+     ]
+    },
+    {
+     "code": 240,
+     "hdr": [
+      2.85191,
+      2.91242,
+      2.81534
+     ]
+    },
+    {
+     "code": 255,
+     "hdr": [
+      5.06755,
+      7.18876,
+      7.71563
+     ]
+    }
+   ]
+  },
+  "band": {
+   "preEncode": {
+    "meanDE2000": 0.396,
+    "p95": 0.92,
+    "max": 4.1,
+    "pixels": 36040,
+    "pass": true
+   },
+   "ktx2": {
+    "codec": "UASTC+zstd RDO λ=1",
+    "bytes": 1591046,
+    "levels": 12,
+    "colorModel": "UASTC",
+    "transfer": "sRGB",
+    "supercompression": "zstd",
+    "vkFormat": 0,
+    "psnrVsPreEncode": 45.4,
+    "mip1": "1408x448",
+    "deltaE": {
+     "meanDE2000": 0.502,
+     "p95": 1.091,
+     "max": 4.125,
+     "pixels": 36040,
+     "pass": true
+    }
+   }
+  },
+  "pano": {
+   "preEncode": {
+    "meanDE2000": 0.378,
+    "p95": 0.927,
+    "max": 6.402,
+    "pixels": 195101,
+    "pass": true
+   },
+   "ktx2": {
+    "codec": "UASTC+zstd RDO λ=2",
+    "bytes": 961567,
+    "levels": 12,
+    "colorModel": "UASTC",
+    "transfer": "sRGB",
+    "supercompression": "zstd",
+    "vkFormat": 0,
+    "psnrVsPreEncode": 45.02,
+    "mip1": "1280x320",
+    "deltaE": {
+     "meanDE2000": 0.676,
+     "p95": 1.575,
+     "max": 7.643,
+     "pixels": 195101,
+     "pass": true
+    }
+   }
+  },
+  "iblRoundTripMaxRelErr": 0.010643,
+  "codecAttempts": [
+   {
+    "kind": "band",
+    "size": "2816x896",
+    "codec": "uastc",
+    "rdo": 1,
+    "bytes": 1591046
+   },
+   {
+    "kind": "pano",
+    "size": "3072x768",
+    "codec": "uastc",
+    "rdo": 2,
+    "bytes": 1349023
+   },
+   {
+    "kind": "pano",
+    "size": "2560x640",
+    "codec": "uastc",
+    "rdo": 2,
+    "bytes": 961567
+   }
+  ],
+  "notes": []
+ },
+ "files": {
+  "band.ktx2": 1591046,
+  "pano.ktx2": 961567,
+  "ibl.hdr": 189091,
+  "fogsky.hdr": 8313
+ },
+ "generator": {
+  "script": "mobile/scripts/assets/sky.mjs",
+  "version": 1,
+  "date": "2026-11-29T15:44:19.847Z",
+  "node": "v24.22.1"
+ }
+}

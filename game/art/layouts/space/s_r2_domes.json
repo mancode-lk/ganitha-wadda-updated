@@ -1,0 +1,277 @@
+{
+ "$schema": "../_schema.json",
+ "kind": "chunk",
+ "id": "s_r2_domes",
+ "theme": "R2 Dome village: habitat domes with warm windows on both sides, a power pylon",
+ "setPiece": false,
+ "length": 48,
+ "seed": 4201,
+ "terrain": {
+  "layers": [
+   "regolith",
+   "craters",
+   "rocks"
+  ],
+  "sections": [
+   {
+    "d": 0,
+    "profile": "join"
+   },
+   {
+    "d": 48,
+    "profile": "join"
+   }
+  ],
+  "noise": {
+   "amp": 1.4,
+   "scale": 14,
+   "octaves": 3,
+   "fromX": 16,
+   "seed": 4204
+  },
+  "paint": [
+   {
+    "layer": 1,
+    "x": [
+     16,
+     40
+    ],
+    "side": "both",
+    "value": 0.55,
+    "feather": 5,
+    "noise": 0.85
+   },
+   {
+    "layer": 2,
+    "x": [
+     5.2,
+     9
+    ],
+    "side": "both",
+    "value": 0.35,
+    "feather": 1.5,
+    "noise": 0.8
+   }
+  ]
+ },
+ "kit": [
+  {
+   "asset": "st_deck",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mesh": "track"
+  },
+  {
+   "asset": "st_struts",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "asset": "st_arch",
+   "pos": [
+    0,
+    0,
+    24
+   ]
+  },
+  {
+   "asset": "st_arch_holo",
+   "pos": [
+    0,
+    0,
+    24
+   ],
+   "castShadow": false
+  },
+  {
+   "asset": "st_dome",
+   "pos": [
+    -18,
+    0,
+    12
+   ]
+  },
+  {
+   "asset": "st_dome_small",
+   "pos": [
+    -14.5,
+    0,
+    36
+   ]
+  },
+  {
+   "asset": "st_dome",
+   "pos": [
+    19,
+    0,
+    34
+   ],
+   "rotY": 180
+  },
+  {
+   "asset": "st_dome_small",
+   "pos": [
+    14.5,
+    0,
+    10
+   ],
+   "rotY": 180
+  },
+  {
+   "asset": "st_pylon",
+   "pos": [
+    -9.5,
+    0,
+    44
+   ]
+  },
+  {
+   "asset": "st_cargo",
+   "pos": [
+    24,
+    0,
+    12
+   ],
+   "rotY": 90
+  }
+ ],
+ "scatter": [
+  {
+   "species": "moon_rock_02",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 31
+  },
+  {
+   "species": "moon_rock_04",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 32
+  },
+  {
+   "species": "moon_rock_06",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 33
+  },
+  {
+   "species": "moon_rock_07",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 34
+  },
+  {
+   "species": "moon_rock_02",
+   "count": 2,
+   "band": "L2",
+   "minX": 28,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 51
+  },
+  {
+   "species": "moon_rock_04",
+   "count": 2,
+   "band": "L2",
+   "minX": 28,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 52
+  },
+  {
+   "species": "moon_rock_06",
+   "count": 2,
+   "band": "L2",
+   "minX": 28,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 53
+  },
+  {
+   "species": "moon_rock_07",
+   "count": 2,
+   "band": "L2",
+   "minX": 28,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 54
+  }
+ ],
+ "masks": [
+  {
+   "channel": "debris",
+   "x": [
+    5.2,
+    12
+   ],
+   "side": "both",
+   "value": 0.5,
+   "feather": 1,
+   "noise": 0.6
+  }
+ ],
+ "overhead": [
+  {
+   "d": [
+    23.1,
+    24.9
+   ],
+   "kind": "arch"
+  }
+ ],
+ "localLight": [
+  0.5,
+  0.38,
+  0.25
+ ]
+}

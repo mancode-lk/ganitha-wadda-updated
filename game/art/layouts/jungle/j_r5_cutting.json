@@ -1,0 +1,56 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "j_r5_cutting",
+  "theme": "R5 Rock cutting on both sides: red laterite walls with rock faces, ferns on the ledges, trees on the ridge; the far line runs in its own cutting",
+  "setPiece": false,
+  "length": 48,
+  "seed": 1606,
+  "terrain": {
+    "layers": ["forest_floor", "laterite", "leaf_litter"],
+    "sections": [
+      { "d": 0, "profile": "join" },
+      { "d": 8, "profile": [[-60, 8.0], [-44, 8.5], [-35, 6.5], [-31, 0.6], [-23, 0.6], [-20, 5.5], [-14, 8.6], [-9.5, 6.4], [-7.4, 2.2], [-6.4, 0.2], [-5.6, -0.1], [-5.2, 0], [5.2, 0], [5.6, -0.1], [6.4, 0.2], [7.4, 2.2], [9.5, 6.4], [14, 8.8], [22, 9.8], [40, 9.0], [60, 8.0]] },
+      { "d": 40, "profile": [[-60, 7.6], [-44, 8.2], [-35, 6.2], [-31, 0.6], [-23, 0.6], [-20, 5.2], [-14, 8.3], [-9.5, 6.1], [-7.4, 2.0], [-6.4, 0.2], [-5.6, -0.1], [-5.2, 0], [5.2, 0], [5.6, -0.1], [6.4, 0.2], [7.4, 2.0], [9.5, 6.2], [14, 8.5], [22, 9.4], [40, 8.6], [60, 7.8]] },
+      { "d": 48, "profile": "join" }
+    ],
+    "noise": { "amp": 1.5, "scale": 9, "octaves": 3, "fromX": 15, "seed": 61 },
+    "paint": [
+      { "layer": 1, "x": [5.0, 14], "side": "both", "value": 0.85, "feather": 1.5, "noise": 0.5 },
+      { "layer": 2, "x": [14, 40], "side": "both", "value": 0.45, "feather": 3, "noise": 0.6 }
+    ],
+    "wetness": [{ "x": [5.5, 6.4], "side": "both", "value": 0.5, "feather": 0.6, "noise": 0.3 }]
+  },
+  "kit": [
+    { "asset": "jt_track", "pos": [0, 0, 0], "mesh": "track" },
+    { "asset": "jt_wires", "pos": [6.6, 0, 0], "mesh": "track", "castShadow": false },
+    { "asset": "jt_far_track", "pos": [-27, 0.6, 0] },
+    { "asset": "jt_pole", "pos": [6.6, 0, 20] },
+    { "asset": "jt_rock_wall", "pos": [-6.9, 0, 12], "rotY": 90 },
+    { "asset": "jt_rock_wall", "pos": [-6.9, 0, 24], "rotY": 90, "scale": [1, 1.1, 1] },
+    { "asset": "jt_rock_wall", "pos": [-6.9, 0, 36], "rotY": 90 },
+    { "asset": "jt_rock_wall", "pos": [6.95, 0, 12], "rotY": -90, "scale": [1, 1.05, 1] },
+    { "asset": "jt_rock_wall", "pos": [6.95, 0, 24], "rotY": -90 },
+    { "asset": "jt_rock_wall", "pos": [6.95, 0, 36], "rotY": -90, "scale": [1, 1.1, 1] },
+    { "asset": "jt_km_post", "pos": [-5.5, 0, 44] }
+  ],
+  "scatter": [
+    { "species": "weed_plant_02", "count": 12, "band": "L1", "minX": 0, "maxX": 4.5, "scale": [2.8, 3.8], "cluster": 0.5, "spacing": 0.7, "seed": 1 },
+    { "species": "moss_01", "count": 10, "band": "L1", "minX": 0.2, "maxX": 4.6, "scale": [5.5, 7.5], "cluster": 0.6, "spacing": 0.5, "seed": 2 },
+    { "species": "rock_face_01", "count": 4, "band": "L1", "minX": 9, "maxX": 14, "scale": [1.3, 2.0], "seed": 3 },
+    { "species": "rock_face_02", "count": 4, "band": "L1", "minX": 9, "maxX": 14, "scale": [1.4, 2.2], "seed": 4 },
+    { "species": "fern_02", "count": 14, "band": "L1", "minX": 9.5, "maxX": 15, "scale": [1.8, 2.6], "cluster": 0.5, "seed": 5 },
+    { "species": "shrub_02", "count": 4, "band": "L1", "minX": 12, "maxX": 16, "scale": [1.3, 1.7], "seed": 6 },
+    { "species": "weed_plant_02", "count": 8, "band": "L1", "minX": 5.4, "maxX": 6.3, "scale": [2.5, 3.5], "seed": 7 },
+    { "species": "island_tree_02", "count": 9, "band": "L2", "minX": 15, "maxX": 40, "scale": [1.6, 2.4], "cluster": 0.3, "seed": 21 },
+    { "species": "coconut_palm", "count": 2, "band": "L2", "side": "right", "minX": 16, "maxX": 36, "scale": [0.85, 1.1], "seed": 22 },
+    { "species": "areca_palm", "count": 2, "band": "L2", "side": "right", "minX": 16, "maxX": 36, "scale": [0.85, 1.1], "seed": 23 },
+    { "species": "boulder_01", "count": 3, "band": "L2", "minX": 15, "maxX": 34, "scale": [1.6, 2.5], "seed": 24 },
+    { "species": "canopy_giant", "count": 1, "band": "L2", "side": "right", "minX": 24, "maxX": 42, "scale": [0.9, 1.1], "seed": 25 },
+    { "species": "pachira_aquatica_01", "count": 2, "band": "L2", "minX": 15, "maxX": 30, "scale": [2.6, 3.2], "seed": 26 }
+  ],
+  "masks": [
+    { "channel": "debris", "x": [5.2, 6.5], "side": "both", "value": 0.6, "feather": 0.6, "noise": 0.5 },
+    { "channel": "grass", "x": [14, 24], "side": "both", "value": 0.4, "feather": 3, "noise": 0.6 }
+  ]
+}

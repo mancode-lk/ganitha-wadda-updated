@@ -1,0 +1,831 @@
+{
+ "$schema": "../_schema.json",
+ "kind": "chunk",
+ "id": "t_r5_stream",
+ "theme": "R5 Stream crossing: a stone culvert under the road, the stream cascades down to the valley on the right",
+ "setPiece": false,
+ "length": 48,
+ "seed": 3601,
+ "terrain": {
+  "layers": [
+   "tea_rows",
+   "laterite",
+   "rocky_trail"
+  ],
+  "sections": [
+   {
+    "d": 0,
+    "profile": "join"
+   },
+   {
+    "d": 18,
+    "profile": "join"
+   },
+   {
+    "d": 24,
+    "profile": [
+     [
+      -60,
+      22
+     ],
+     [
+      -58,
+      22
+     ],
+     [
+      -56,
+      19.27
+     ],
+     [
+      -54,
+      19.27
+     ],
+     [
+      -52,
+      16.68
+     ],
+     [
+      -50,
+      16.68
+     ],
+     [
+      -48,
+      14.24
+     ],
+     [
+      -46,
+      14.24
+     ],
+     [
+      -44,
+      11.95
+     ],
+     [
+      -42,
+      11.95
+     ],
+     [
+      -40,
+      9.8
+     ],
+     [
+      -38,
+      9.8
+     ],
+     [
+      -36,
+      7.8
+     ],
+     [
+      -34,
+      7.8
+     ],
+     [
+      -32,
+      5.95
+     ],
+     [
+      -30,
+      5.95
+     ],
+     [
+      -28,
+      4.24
+     ],
+     [
+      -26,
+      4.24
+     ],
+     [
+      -24,
+      2.68
+     ],
+     [
+      -22,
+      2.68
+     ],
+     [
+      -20,
+      1.27
+     ],
+     [
+      -18,
+      1.27
+     ],
+     [
+      -16,
+      0
+     ],
+     [
+      -14,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15.5,
+      -0.8
+     ],
+     [
+      17.5,
+      -2.4
+     ],
+     [
+      24.5,
+      -3.4
+     ],
+     [
+      27,
+      -4.8
+     ],
+     [
+      30,
+      -6
+     ],
+     [
+      34,
+      -7.6
+     ],
+     [
+      38,
+      -8.4
+     ],
+     [
+      42,
+      -8.6
+     ],
+     [
+      48,
+      -7.8
+     ],
+     [
+      54,
+      -6
+     ],
+     [
+      60,
+      -4
+     ]
+    ]
+   },
+   {
+    "d": 30,
+    "profile": "join"
+   },
+   {
+    "d": 48,
+    "profile": "join"
+   }
+  ],
+  "noise": {
+   "amp": 0.5,
+   "scale": 9,
+   "octaves": 2,
+   "fromX": 17,
+   "seed": 3604
+  },
+  "paint": [
+   {
+    "layer": 1,
+    "x": [
+     14.2,
+     15.6
+    ],
+    "side": "left",
+    "value": 0.85,
+    "feather": 0.6,
+    "noise": 0.4
+   },
+   {
+    "layer": 2,
+    "x": [
+     24,
+     60
+    ],
+    "side": "right",
+    "value": 0.25,
+    "feather": 6,
+    "noise": 0.8
+   }
+  ],
+  "wetness": [
+   {
+    "x": [
+     5.9,
+     16
+    ],
+    "d": [
+     21,
+     27
+    ],
+    "side": "right",
+    "value": 0.7,
+    "feather": 1,
+    "noise": 0.4
+   }
+  ]
+ },
+ "kit": [
+  {
+   "asset": "tt_track",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mesh": "track"
+  },
+  {
+   "asset": "tt_far_line",
+   "pos": [
+    22,
+    -2.4,
+    0
+   ]
+  },
+  {
+   "asset": "tt_pole",
+   "pos": [
+    -14.5,
+    0,
+    20
+   ]
+  },
+  {
+   "asset": "tt_wires",
+   "pos": [
+    -14.5,
+    0,
+    0
+   ],
+   "castShadow": false
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -6.4,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -6.4,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -6.4,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -6.4,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -8.2,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -8.2,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -8.2,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -8.2,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -10,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -10,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -10,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -10,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -11.8,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -11.8,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -11.8,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -11.8,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -13.6,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -13.6,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -13.6,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -13.6,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    6.4,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    6.4,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    8.2,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    8.2,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    10,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    10,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    11.8,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    11.8,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    11.8,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    11.8,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    13.6,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    13.6,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    13.6,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    13.6,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_culvert",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "asset": "tt_marker",
+   "pos": [
+    5.45,
+    0,
+    17
+   ]
+  },
+  {
+   "asset": "tt_marker",
+   "pos": [
+    5.45,
+    0,
+    31
+   ]
+  }
+ ],
+ "scatter": [
+  {
+   "species": "weed_plant_02",
+   "count": 10,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    2.6,
+    3.4
+   ],
+   "cluster": 0.4,
+   "seed": 111
+  },
+  {
+   "species": "grass_medium_02",
+   "count": 16,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    1.2,
+    1.6
+   ],
+   "cluster": 0.5,
+   "seed": 112
+  },
+  {
+   "species": "flower_gazania",
+   "count": 10,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    1.2,
+    1.5
+   ],
+   "cluster": 0.6,
+   "seed": 113
+  },
+  {
+   "species": "silver_oak",
+   "count": 5,
+   "band": "L2",
+   "side": "left",
+   "minX": 16,
+   "maxX": 40,
+   "scale": [
+    0.85,
+    1.15
+   ],
+   "cluster": 0.1,
+   "spacing": 7,
+   "seed": 121
+  },
+  {
+   "species": "fern_02",
+   "count": 22,
+   "band": "L1",
+   "minX": 6,
+   "maxX": 14,
+   "d": [
+    18,
+    30
+   ],
+   "scale": [
+    1.4,
+    2
+   ],
+   "cluster": 0.5,
+   "seed": 122
+  },
+  {
+   "species": "rock_face_02",
+   "count": 3,
+   "band": "L1",
+   "side": "right",
+   "minX": 8,
+   "maxX": 13,
+   "d": [
+    19,
+    29
+   ],
+   "scale": [
+    0.6,
+    0.9
+   ],
+   "seed": 123
+  }
+ ],
+ "masks": [
+  {
+   "channel": "grass",
+   "x": [
+    5.1,
+    6
+   ],
+   "side": "both",
+   "value": 0.6,
+   "feather": 0.4,
+   "noise": 0.5
+  },
+  {
+   "channel": "flowers",
+   "x": [
+    5.1,
+    6
+   ],
+   "side": "both",
+   "value": 0.35,
+   "feather": 0.4,
+   "noise": 0.6
+  },
+  {
+   "channel": "debris",
+   "x": [
+    14,
+    16
+   ],
+   "side": "both",
+   "value": 0.3,
+   "feather": 1,
+   "noise": 0.6
+  }
+ ],
+ "water": [
+  {
+   "tag": "river",
+   "shape": {
+    "type": "ribbon",
+    "points": [
+     [
+      6.2,
+      -1.9,
+      24
+     ],
+     [
+      10,
+      -2.1,
+      24
+     ],
+     [
+      14,
+      -2.3,
+      24
+     ]
+    ],
+    "width": 2.2,
+    "level": -2,
+    "flow": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "tag": "waterfall",
+   "shape": {
+    "type": "lip",
+    "points": [
+     [
+      16,
+      -2.4,
+      22.8
+     ],
+     [
+      16,
+      -2.4,
+      25.2
+     ]
+    ],
+    "drop": 4.5,
+    "flow": [
+     1,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

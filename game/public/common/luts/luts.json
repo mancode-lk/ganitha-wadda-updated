@@ -1,0 +1,743 @@
+{
+  "schema": "ganitha.luts/1",
+  "generator": "scripts/assets/luts.mjs",
+  "built": "2026-11-29",
+  "size": 32,
+  "file": {
+    "format": "PNG, 8-bit RGB, no colour chunks",
+    "width": 1024,
+    "height": 32,
+    "layout": "x = b * 32 + r, y = g (row 0 is green 0); three LUTImageLoader with flip = false"
+  },
+  "domain": "display-referred sRGB codes in and out: input is the colour after Neutral tone mapping and the sRGB transfer",
+  "sampling": "Data3DTexture, LinearFilter, ClampToEdge, colorSpace NoColorSpace; uvw = c * (31/32) + 0.5/32",
+  "reservedColours": {
+    "cyanGate": "#5AD7FF",
+    "mintCorrect": "#3EE6A0",
+    "coralWrong": "#FF6B5A",
+    "coinGold": "#FFC94A",
+    "amberChevron": "#FFB020"
+  },
+  "moods": [
+    {
+      "id": "neutral",
+      "label": "Neutral",
+      "world": "all",
+      "levels": "menus, loading card, tests",
+      "sky": null,
+      "brief": "Identity.",
+      "file": "neutral.png",
+      "bytes": 297,
+      "params": {
+        "protect": 0
+      },
+      "checks": {
+        "reserved": {
+          "cyanGate": {
+            "in": "#5AD7FF",
+            "out": "#5ad7ff",
+            "deltaE2000": 0.06,
+            "hueShiftDeg": 0.17
+          },
+          "mintCorrect": {
+            "in": "#3EE6A0",
+            "out": "#3ee6a0",
+            "deltaE2000": 0.09,
+            "hueShiftDeg": 0.07
+          },
+          "coralWrong": {
+            "in": "#FF6B5A",
+            "out": "#ff6b5a",
+            "deltaE2000": 0.14,
+            "hueShiftDeg": 0.21
+          },
+          "coinGold": {
+            "in": "#FFC94A",
+            "out": "#ffc94a",
+            "deltaE2000": 0.03,
+            "hueShiftDeg": 0.04
+          },
+          "amberChevron": {
+            "in": "#FFB020",
+            "out": "#ffb020",
+            "deltaE2000": 0.06,
+            "hueShiftDeg": 0.06
+          }
+        },
+        "identityMaxErrorCodes": 0.484,
+        "greyMonotonic": true,
+        "blackLuma": 0,
+        "whiteLuma": 1,
+        "midGrey": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "clippedFraction": 0.0625
+      }
+    },
+    {
+      "id": "lush-morning",
+      "label": "Lush morning",
+      "world": "jungle",
+      "levels": "1-7",
+      "sky": "kloofendal_38d_partly_cloudy_puresky",
+      "brief": "Greens +8 % saturation, warm highlights, cyan-green shadows, contrast 1.1.",
+      "file": "lush-morning.png",
+      "bytes": 9782,
+      "params": {
+        "temperature": 0.05,
+        "contrast": 1.1,
+        "shadows": {
+          "hue": 170,
+          "strength": 0.045
+        },
+        "highlights": {
+          "hue": 40,
+          "strength": 0.045
+        },
+        "saturation": 1.02,
+        "selective": [
+          {
+            "hue": 100,
+            "width": 70,
+            "sat": 1.08
+          }
+        ],
+        "protect": 0.85
+      },
+      "checks": {
+        "reserved": {
+          "cyanGate": {
+            "in": "#5AD7FF",
+            "out": "#57dcfd",
+            "deltaE2000": 2.66,
+            "hueShiftDeg": 7.13
+          },
+          "mintCorrect": {
+            "in": "#3EE6A0",
+            "out": "#38eba2",
+            "deltaE2000": 1.11,
+            "hueShiftDeg": 0.16
+          },
+          "coralWrong": {
+            "in": "#FF6B5A",
+            "out": "#ff6a56",
+            "deltaE2000": 0.78,
+            "hueShiftDeg": 1.06
+          },
+          "coinGold": {
+            "in": "#FFC94A",
+            "out": "#ffcd42",
+            "deltaE2000": 2.17,
+            "hueShiftDeg": 2.44
+          },
+          "amberChevron": {
+            "in": "#FFB020",
+            "out": "#ffb418",
+            "deltaE2000": 1.83,
+            "hueShiftDeg": 2.02
+          }
+        },
+        "greyMonotonic": true,
+        "blackLuma": 0.0087,
+        "whiteLuma": 0.9975,
+        "midGrey": [
+          0.507,
+          0.504,
+          0.504
+        ],
+        "clippedFraction": 0.0578
+      }
+    },
+    {
+      "id": "golden-shafts",
+      "label": "Golden shafts",
+      "world": "jungle",
+      "levels": "8-10",
+      "sky": "table_mountain_2_puresky",
+      "brief": "Backlit golden finale: warm white balance, gold highlights, teal-green shadows, a touch of lift.",
+      "file": "golden-shafts.png",
+      "bytes": 11658,
+      "params": {
+        "temperature": 0.16,
+        "contrast": 1.08,
+        "blackLift": 0.012,
+        "liftTint": {
+          "hue": 40,
+          "amount": 0.4
+        },
+        "shadows": {
+          "hue": 165,
+          "strength": 0.04
+        },
+        "highlights": {
+          "hue": 42,
+          "strength": 0.07
+        },
+        "saturation": 1.05,
+        "selective": [
+          {
+            "hue": 100,
+            "width": 70,
+            "sat": 1.05
+          }
+        ],
+        "protect": 0.85
+      },
+      "checks": {
+        "reserved": {
+          "cyanGate": {
+            "in": "#5AD7FF",
+            "out": "#56dcfc",
+            "deltaE2000": 3.01,
+            "hueShiftDeg": 8.19
+          },
+          "mintCorrect": {
+            "in": "#3EE6A0",
+            "out": "#36eca0",
+            "deltaE2000": 1.53,
+            "hueShiftDeg": 0.94
+          },
+          "coralWrong": {
+            "in": "#FF6B5A",
+            "out": "#ff6a55",
+            "deltaE2000": 1.04,
+            "hueShiftDeg": 1.44
+          },
+          "coinGold": {
+            "in": "#FFC94A",
+            "out": "#ffcd3e",
+            "deltaE2000": 2.3,
+            "hueShiftDeg": 2.42
+          },
+          "amberChevron": {
+            "in": "#FFB020",
+            "out": "#ffb415",
+            "deltaE2000": 1.74,
+            "hueShiftDeg": 1.91
+          }
+        },
+        "greyMonotonic": true,
+        "blackLuma": 0.0146,
+        "whiteLuma": 0.9958,
+        "midGrey": [
+          0.516,
+          0.508,
+          0.502
+        ],
+        "clippedFraction": 0.0718
+      }
+    },
+    {
+      "id": "golden-postcard",
+      "label": "Golden postcard",
+      "world": "beach",
+      "levels": "11-17",
+      "sky": "qwantani_late_afternoon_puresky",
+      "brief": "Teal-orange, saturation 1.12.",
+      "file": "golden-postcard.png",
+      "bytes": 14256,
+      "params": {
+        "temperature": 0.08,
+        "contrast": 1.06,
+        "shadows": {
+          "hue": 188,
+          "strength": 0.065
+        },
+        "highlights": {
+          "hue": 32,
+          "strength": 0.06
+        },
+        "saturation": 1.12,
+        "vibrance": 0.05,
+        "protect": 0.85
+      },
+      "checks": {
+        "reserved": {
+          "cyanGate": {
+            "in": "#5AD7FF",
+            "out": "#50dcff",
+            "deltaE2000": 2.42,
+            "hueShiftDeg": 6.26
+          },
+          "mintCorrect": {
+            "in": "#3EE6A0",
+            "out": "#33ec9f",
+            "deltaE2000": 1.64,
+            "hueShiftDeg": 1.13
+          },
+          "coralWrong": {
+            "in": "#FF6B5A",
+            "out": "#ff6753",
+            "deltaE2000": 1.2,
+            "hueShiftDeg": 1.18
+          },
+          "coinGold": {
+            "in": "#FFC94A",
+            "out": "#ffcb3c",
+            "deltaE2000": 2.01,
+            "hueShiftDeg": 1.92
+          },
+          "amberChevron": {
+            "in": "#FFB020",
+            "out": "#ffb214",
+            "deltaE2000": 1.31,
+            "hueShiftDeg": 1.4
+          }
+        },
+        "greyMonotonic": true,
+        "blackLuma": 0.0098,
+        "whiteLuma": 0.9938,
+        "midGrey": [
+          0.504,
+          0.502,
+          0.5
+        ],
+        "clippedFraction": 0.083
+      }
+    },
+    {
+      "id": "sunset-glitter",
+      "label": "Sunset glitter",
+      "world": "beach",
+      "levels": "18-20",
+      "sky": "qwantani_sunset_puresky",
+      "brief": "Orange-pink highlights, violet-blue shadows, rich but clean.",
+      "file": "sunset-glitter.png",
+      "bytes": 12138,
+      "params": {
+        "temperature": 0.18,
+        "tint": 0.05,
+        "contrast": 1.06,
+        "blackLift": 0.01,
+        "liftTint": {
+          "hue": 240,
+          "amount": 0.5
+        },
+        "shadows": {
+          "hue": 235,
+          "strength": 0.065
+        },
+        "midtones": {
+          "hue": 15,
+          "strength": 0.025
+        },
+        "highlights": {
+          "hue": 24,
+          "strength": 0.08
+        },
+        "saturation": 1.08,
+        "protect": 0.85
+      },
+      "checks": {
+        "reserved": {
+          "cyanGate": {
+            "in": "#5AD7FF",
+            "out": "#57dafd",
+            "deltaE2000": 1.98,
+            "hueShiftDeg": 5.42
+          },
+          "mintCorrect": {
+            "in": "#3EE6A0",
+            "out": "#37eb9f",
+            "deltaE2000": 1.39,
+            "hueShiftDeg": 1.11
+          },
+          "coralWrong": {
+            "in": "#FF6B5A",
+            "out": "#ff6955",
+            "deltaE2000": 1.13,
+            "hueShiftDeg": 1.44
+          },
+          "coinGold": {
+            "in": "#FFC94A",
+            "out": "#ffcb3e",
+            "deltaE2000": 1.82,
+            "hueShiftDeg": 1.8
+          },
+          "amberChevron": {
+            "in": "#FFB020",
+            "out": "#ffb215",
+            "deltaE2000": 1.27,
+            "hueShiftDeg": 1.36
+          }
+        },
+        "greyMonotonic": true,
+        "blackLuma": 0.011,
+        "whiteLuma": 0.9907,
+        "midGrey": [
+          0.529,
+          0.503,
+          0.494
+        ],
+        "clippedFraction": 0.0739
+      }
+    },
+    {
+      "id": "warm-morning",
+      "label": "Warm morning",
+      "world": "city",
+      "levels": "21-27",
+      "sky": "syferfontein_18d_clear_puresky",
+      "brief": "Amber highlights, teal shadows.",
+      "file": "warm-morning.png",
+      "bytes": 10520,
+      "params": {
+        "temperature": 0.08,
+        "contrast": 1.06,
+        "shadows": {
+          "hue": 190,
+          "strength": 0.055
+        },
+        "highlights": {
+          "hue": 38,
+          "strength": 0.06
+        },
+        "saturation": 1.05,
+        "protect": 0.85
+      },
+      "checks": {
+        "reserved": {
+          "cyanGate": {
+            "in": "#5AD7FF",
+            "out": "#55dbfd",
+            "deltaE2000": 2.36,
+            "hueShiftDeg": 6.42
+          },
+          "mintCorrect": {
+            "in": "#3EE6A0",
+            "out": "#36eb9f",
+            "deltaE2000": 1.3,
+            "hueShiftDeg": 0.79
+          },
+          "coralWrong": {
+            "in": "#FF6B5A",
+            "out": "#ff6956",
+            "deltaE2000": 0.88,
+            "hueShiftDeg": 1.06
+          },
+          "coinGold": {
+            "in": "#FFC94A",
+            "out": "#ffcb3f",
+            "deltaE2000": 1.74,
+            "hueShiftDeg": 1.75
+          },
+          "amberChevron": {
+            "in": "#FFB020",
+            "out": "#ffb215",
+            "deltaE2000": 1.27,
+            "hueShiftDeg": 1.36
+          }
+        },
+        "greyMonotonic": true,
+        "blackLuma": 0.007,
+        "whiteLuma": 0.9938,
+        "midGrey": [
+          0.504,
+          0.503,
+          0.5
+        ],
+        "clippedFraction": 0.0744
+      }
+    },
+    {
+      "id": "neon-dusk",
+      "label": "Neon dusk",
+      "world": "city",
+      "levels": "28-30",
+      "sky": "evening_road_01_puresky",
+      "brief": "Magenta and amber highlights, blue shadows.",
+      "file": "neon-dusk.png",
+      "bytes": 12834,
+      "params": {
+        "temperature": -0.04,
+        "tint": 0.07,
+        "contrast": 1.12,
+        "blackLift": 0.012,
+        "liftTint": {
+          "hue": 225,
+          "amount": 0.6
+        },
+        "shadows": {
+          "hue": 225,
+          "strength": 0.085
+        },
+        "midtones": {
+          "hue": 32,
+          "strength": 0.03
+        },
+        "highlights": {
+          "hue": 345,
+          "strength": 0.055
+        },
+        "saturation": 1.1,
+        "protect": 0.85
+      },
+      "checks": {
+        "reserved": {
+          "cyanGate": {
+            "in": "#5AD7FF",
+            "out": "#55ddff",
+            "deltaE2000": 2.63,
+            "hueShiftDeg": 6.71
+          },
+          "mintCorrect": {
+            "in": "#3EE6A0",
+            "out": "#34eda2",
+            "deltaE2000": 1.58,
+            "hueShiftDeg": 0.24
+          },
+          "coralWrong": {
+            "in": "#FF6B5A",
+            "out": "#ff6853",
+            "deltaE2000": 1.5,
+            "hueShiftDeg": 1.87
+          },
+          "coinGold": {
+            "in": "#FFC94A",
+            "out": "#ffcd3f",
+            "deltaE2000": 2.41,
+            "hueShiftDeg": 2.6
+          },
+          "amberChevron": {
+            "in": "#FFB020",
+            "out": "#ffb413",
+            "deltaE2000": 2,
+            "hueShiftDeg": 2.19
+          }
+        },
+        "greyMonotonic": true,
+        "blackLuma": 0.0146,
+        "whiteLuma": 0.9916,
+        "midGrey": [
+          0.524,
+          0.509,
+          0.498
+        ],
+        "clippedFraction": 0.0813
+      }
+    },
+    {
+      "id": "highland-mist",
+      "label": "Highland mist",
+      "world": "tea-hills",
+      "levels": "31-37",
+      "sky": "kloofendal_28d_misty_puresky",
+      "brief": "Cool greens, lifted blacks, contrast 0.95.",
+      "file": "highland-mist.png",
+      "bytes": 13016,
+      "params": {
+        "temperature": -0.06,
+        "contrast": 0.95,
+        "blackLift": 0.035,
+        "liftTint": {
+          "hue": 200,
+          "amount": 0.35
+        },
+        "highlights": {
+          "hue": 200,
+          "strength": 0.015
+        },
+        "saturation": 0.97,
+        "selective": [
+          {
+            "hue": 100,
+            "width": 60,
+            "sat": 1,
+            "hueShift": 8
+          }
+        ],
+        "protect": 0.85
+      },
+      "checks": {
+        "reserved": {
+          "cyanGate": {
+            "in": "#5AD7FF",
+            "out": "#60d5fd",
+            "deltaE2000": 0.69,
+            "hueShiftDeg": 1.26
+          },
+          "mintCorrect": {
+            "in": "#3EE6A0",
+            "out": "#45e3a0",
+            "deltaE2000": 0.95,
+            "hueShiftDeg": 0.44
+          },
+          "coralWrong": {
+            "in": "#FF6B5A",
+            "out": "#fb6f61",
+            "deltaE2000": 1.34,
+            "hueShiftDeg": 1.16
+          },
+          "coinGold": {
+            "in": "#FFC94A",
+            "out": "#fdc752",
+            "deltaE2000": 1.12,
+            "hueShiftDeg": 0.66
+          },
+          "amberChevron": {
+            "in": "#FFB020",
+            "out": "#fcae28",
+            "deltaE2000": 0.9,
+            "hueShiftDeg": 0.54
+          }
+        },
+        "greyMonotonic": true,
+        "blackLuma": 0.0339,
+        "whiteLuma": 0.9975,
+        "midGrey": [
+          0.511,
+          0.516,
+          0.52
+        ],
+        "clippedFraction": 0.0015
+      }
+    },
+    {
+      "id": "sunrise-rays",
+      "label": "Sunrise rays",
+      "world": "tea-hills",
+      "levels": "38-40",
+      "sky": "kloppenheim_06_puresky",
+      "brief": "Pink-gold highlights, cool blue shadows, soft lift.",
+      "file": "sunrise-rays.png",
+      "bytes": 11300,
+      "params": {
+        "temperature": 0.12,
+        "tint": 0.03,
+        "blackLift": 0.02,
+        "liftTint": {
+          "hue": 215,
+          "amount": 0.4
+        },
+        "shadows": {
+          "hue": 215,
+          "strength": 0.055
+        },
+        "highlights": {
+          "hue": 35,
+          "strength": 0.07
+        },
+        "saturation": 1.04,
+        "protect": 0.85
+      },
+      "checks": {
+        "reserved": {
+          "cyanGate": {
+            "in": "#5AD7FF",
+            "out": "#5ad8fc",
+            "deltaE2000": 1.27,
+            "hueShiftDeg": 3.59
+          },
+          "mintCorrect": {
+            "in": "#3EE6A0",
+            "out": "#3be89e",
+            "deltaE2000": 0.75,
+            "hueShiftDeg": 0.93
+          },
+          "coralWrong": {
+            "in": "#FF6B5A",
+            "out": "#ff6b5a",
+            "deltaE2000": 0.11,
+            "hueShiftDeg": 0.16
+          },
+          "coinGold": {
+            "in": "#FFC94A",
+            "out": "#ffc944",
+            "deltaE2000": 0.65,
+            "hueShiftDeg": 0.4
+          },
+          "amberChevron": {
+            "in": "#FFB020",
+            "out": "#ffb01a",
+            "deltaE2000": 0.4,
+            "hueShiftDeg": 0.36
+          }
+        },
+        "greyMonotonic": true,
+        "blackLuma": 0.0214,
+        "whiteLuma": 0.9935,
+        "midGrey": [
+          0.512,
+          0.51,
+          0.509
+        ],
+        "clippedFraction": 0.0475
+      }
+    },
+    {
+      "id": "deep-space",
+      "label": "Deep space",
+      "world": "space",
+      "levels": "41-50",
+      "sky": null,
+      "brief": "Violet and magenta, high contrast.",
+      "file": "deep-space.png",
+      "bytes": 14449,
+      "params": {
+        "temperature": -0.1,
+        "tint": 0.06,
+        "contrast": 1.2,
+        "pivot": 0.42,
+        "shadows": {
+          "hue": 265,
+          "strength": 0.08
+        },
+        "midtones": {
+          "hue": 290,
+          "strength": 0.025
+        },
+        "highlights": {
+          "hue": 320,
+          "strength": 0.035
+        },
+        "saturation": 1.08,
+        "protect": 0.85
+      },
+      "checks": {
+        "reserved": {
+          "cyanGate": {
+            "in": "#5AD7FF",
+            "out": "#53dfff",
+            "deltaE2000": 3.49,
+            "hueShiftDeg": 8.87
+          },
+          "mintCorrect": {
+            "in": "#3EE6A0",
+            "out": "#34eda5",
+            "deltaE2000": 1.53,
+            "hueShiftDeg": 0.88
+          },
+          "coralWrong": {
+            "in": "#FF6B5A",
+            "out": "#ff6857",
+            "deltaE2000": 0.56,
+            "hueShiftDeg": 0.01
+          },
+          "coinGold": {
+            "in": "#FFC94A",
+            "out": "#ffcf40",
+            "deltaE2000": 2.79,
+            "hueShiftDeg": 3.13
+          },
+          "amberChevron": {
+            "in": "#FFB020",
+            "out": "#ffb514",
+            "deltaE2000": 2.13,
+            "hueShiftDeg": 2.34
+          }
+        },
+        "greyMonotonic": true,
+        "blackLuma": 0.0093,
+        "whiteLuma": 0.9944,
+        "midGrey": [
+          0.528,
+          0.508,
+          0.54
+        ],
+        "clippedFraction": 0.0834
+      }
+    }
+  ]
+}

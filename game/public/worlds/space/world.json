@@ -1,0 +1,1444 @@
+{
+ "version": 1,
+ "zone": "space",
+ "skies": {
+  "main": "sky/main/sky.json",
+  "finale": "sky/main/sky.json"
+ },
+ "lut": {
+  "main": "../../common/luts/deep-space.png",
+  "finale": "../../common/luts/deep-space.png"
+ },
+ "loop": [
+  "s_r1_craters",
+  "s_r2_domes",
+  "s_r3_crystals",
+  "s_s1_dock",
+  "s_r4_solar",
+  "s_r5_canyon_edge",
+  "s_s2_canyon",
+  "s_r6_cargo",
+  "s_r7_antenna",
+  "s_r8_dust",
+  "s_s3_rocket"
+ ],
+ "chunkLength": 48,
+ "chunks": {
+  "s_r1_craters": {
+   "id": "s_r1_craters",
+   "theme": "R1 Open deck over craters: the deck runs on its struts across a crater floor",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/s_r1_craters.glb",
+   "scatter": "chunks/s_r1_craters.scatter.bin",
+   "scatterCount": 28,
+   "mask": "chunks/s_r1_craters.mask.png",
+   "probes": {
+    "main": "lm/main/s_r1_craters.probes.png",
+    "finale": "lm/main/s_r1_craters.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_r1_craters.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 2.8125,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_r1_craters.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 2.8125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 23.1,
+     "d1": 24.9,
+     "minHeight": 5.85,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 9312,
+    "lod1": 1180
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 9,
+    "lod1": 9
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -9,
+    "yMax": 9.15
+   }
+  },
+  "s_r2_domes": {
+   "id": "s_r2_domes",
+   "theme": "R2 Dome village: habitat domes with warm windows on both sides, a power pylon",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/s_r2_domes.glb",
+   "scatter": "chunks/s_r2_domes.scatter.bin",
+   "scatterCount": 20,
+   "mask": "chunks/s_r2_domes.mask.png",
+   "probes": {
+    "main": "lm/main/s_r2_domes.probes.png",
+    "finale": "lm/main/s_r2_domes.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_r2_domes.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 1.96875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_r2_domes.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 1.96875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 23.1,
+     "d1": 24.9,
+     "minHeight": 5.85,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    0.5,
+    0.38,
+    0.25
+   ],
+   "tris": {
+    "lod0": 11510,
+    "lod1": 2057
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 10,
+    "lod1": 10
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -9,
+    "yMax": 14.5
+   }
+  },
+  "s_r3_crystals": {
+   "id": "s_r3_crystals",
+   "theme": "R3 Crystal field: violet crystal clusters glowing on the regolith",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/s_r3_crystals.glb",
+   "scatter": "chunks/s_r3_crystals.scatter.bin",
+   "scatterCount": 20,
+   "mask": "chunks/s_r3_crystals.mask.png",
+   "probes": {
+    "main": "lm/main/s_r3_crystals.probes.png",
+    "finale": "lm/main/s_r3_crystals.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_r3_crystals.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 5.71875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_r3_crystals.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 5.71875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 23.1,
+     "d1": 24.9,
+     "minHeight": 5.85,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    0.35,
+    0.22,
+    0.6
+   ],
+   "tris": {
+    "lod0": 10544,
+    "lod1": 2412
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 10,
+    "lod1": 10
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -9,
+    "yMax": 10.88
+   }
+  },
+  "s_s1_dock": {
+   "id": "s_s1_dock",
+   "theme": "S1 Docking-ring arch: two great rings stand across the expressway, joined by a lit spine",
+   "setPiece": true,
+   "length": 48,
+   "glb": "chunks/s_s1_dock.glb",
+   "scatter": "chunks/s_s1_dock.scatter.bin",
+   "scatterCount": 20,
+   "mask": "chunks/s_s1_dock.mask.png",
+   "probes": {
+    "main": "lm/main/s_s1_dock.probes.png",
+    "finale": "lm/main/s_s1_dock.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_s1_dock.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 1.59375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_s1_dock.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 1.59375,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 2048,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 15.9,
+     "d1": 32.1,
+     "minHeight": 19.563,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    0.3,
+    0.2,
+    0.5
+   ],
+   "tris": {
+    "lod0": 11696,
+    "lod1": 1908
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 8,
+    "lod1": 8
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -9,
+    "yMax": 23
+   }
+  },
+  "s_r4_solar": {
+   "id": "s_r4_solar",
+   "theme": "R4 Solar farm: rows of tilted solar arrays on both sides",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/s_r4_solar.glb",
+   "scatter": "chunks/s_r4_solar.scatter.bin",
+   "scatterCount": 8,
+   "mask": "chunks/s_r4_solar.mask.png",
+   "probes": {
+    "main": "lm/main/s_r4_solar.probes.png",
+    "finale": "lm/main/s_r4_solar.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_r4_solar.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 1.96875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_r4_solar.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 1.96875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 23.1,
+     "d1": 24.9,
+     "minHeight": 5.85,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 12296,
+    "lod1": 3346
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 9,
+    "lod1": 9
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -9,
+    "yMax": 14.5
+   }
+  },
+  "s_r5_canyon_edge": {
+   "id": "s_r5_canyon_edge",
+   "theme": "R5 Canyon edge: the regolith falls away into a deep canyon on the right",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/s_r5_canyon_edge.glb",
+   "scatter": "chunks/s_r5_canyon_edge.scatter.bin",
+   "scatterCount": 20,
+   "mask": "chunks/s_r5_canyon_edge.mask.png",
+   "probes": {
+    "main": "lm/main/s_r5_canyon_edge.probes.png",
+    "finale": "lm/main/s_r5_canyon_edge.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_r5_canyon_edge.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 4.5,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_r5_canyon_edge.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 4.5,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 23.1,
+     "d1": 24.9,
+     "minHeight": 5.85,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 9824,
+    "lod1": 1459
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 10,
+    "lod1": 10
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -27.378,
+    "yMax": 9.316
+   }
+  },
+  "s_s2_canyon": {
+   "id": "s_s2_canyon",
+   "theme": "S2 Crystal canyon: rock walls close in, two rock arches span the deck, crystals glow at the wall feet",
+   "setPiece": true,
+   "length": 48,
+   "glb": "chunks/s_s2_canyon.glb",
+   "scatter": "chunks/s_s2_canyon.scatter.bin",
+   "scatterCount": 5,
+   "mask": "chunks/s_s2_canyon.mask.png",
+   "probes": {
+    "main": "lm/main/s_s2_canyon.probes.png",
+    "finale": "lm/main/s_s2_canyon.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_s2_canyon.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 5.46875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_s2_canyon.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 5.46875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 2048,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 12.3,
+     "d1": 15.7,
+     "minHeight": 10.79,
+     "kind": "arch",
+     "dipExposure": false
+    },
+    {
+     "d0": 32.3,
+     "d1": 35.7,
+     "minHeight": 11.39,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    0.35,
+    0.22,
+    0.6
+   ],
+   "tris": {
+    "lod0": 10932,
+    "lod1": 1799
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 10,
+    "lod1": 8
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -9,
+    "yMax": 26.444
+   }
+  },
+  "s_r6_cargo": {
+   "id": "s_r6_cargo",
+   "theme": "R6 Cargo yard: capsule pods, containers and pylons beside the deck",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/s_r6_cargo.glb",
+   "scatter": "chunks/s_r6_cargo.scatter.bin",
+   "scatterCount": 16,
+   "mask": "chunks/s_r6_cargo.mask.png",
+   "probes": {
+    "main": "lm/main/s_r6_cargo.probes.png",
+    "finale": "lm/main/s_r6_cargo.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_r6_cargo.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 1.96875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_r6_cargo.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 1.96875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 23.1,
+     "d1": 24.9,
+     "minHeight": 5.85,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 11428,
+    "lod1": 2250
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 10,
+    "lod1": 10
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -9,
+    "yMax": 14.5
+   }
+  },
+  "s_r7_antenna": {
+   "id": "s_r7_antenna",
+   "theme": "R7 Antenna ridge: dish antennas on the rising ground, a beacon pylon",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/s_r7_antenna.glb",
+   "scatter": "chunks/s_r7_antenna.scatter.bin",
+   "scatterCount": 20,
+   "mask": "chunks/s_r7_antenna.mask.png",
+   "probes": {
+    "main": "lm/main/s_r7_antenna.probes.png",
+    "finale": "lm/main/s_r7_antenna.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_r7_antenna.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 1.96875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_r7_antenna.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 1.96875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 23.1,
+     "d1": 24.9,
+     "minHeight": 5.85,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 11284,
+    "lod1": 1868
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 9,
+    "lod1": 9
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -9,
+    "yMax": 14.706
+   }
+  },
+  "s_r8_dust": {
+   "id": "s_r8_dust",
+   "theme": "R8 Low-gravity dust plain: open regolith, scattered boulders and a few crystals",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/s_r8_dust.glb",
+   "scatter": "chunks/s_r8_dust.scatter.bin",
+   "scatterCount": 32,
+   "mask": "chunks/s_r8_dust.mask.png",
+   "probes": {
+    "main": "lm/main/s_r8_dust.probes.png",
+    "finale": "lm/main/s_r8_dust.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_r8_dust.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 5.6875,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_r8_dust.ktx2",
+     "width": 512,
+     "height": 512,
+     "scale": 5.6875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 23.1,
+     "d1": 24.9,
+     "minHeight": 5.85,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 9620,
+    "lod1": 1488
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 10,
+    "lod1": 10
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -9,
+    "yMax": 9.15
+   }
+  },
+  "s_s3_rocket": {
+   "id": "s_s3_rocket",
+   "theme": "S3 Rocket on its pad: a friendly rocket and gantry on the right; it launches with smoke and a contrail",
+   "setPiece": true,
+   "length": 48,
+   "glb": "chunks/s_s3_rocket.glb",
+   "scatter": "chunks/s_s3_rocket.scatter.bin",
+   "scatterCount": 20,
+   "mask": "chunks/s_s3_rocket.mask.png",
+   "probes": {
+    "main": "lm/main/s_s3_rocket.probes.png",
+    "finale": "lm/main/s_s3_rocket.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/s_s3_rocket.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 2.15625,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/main/s_s3_rocket.ktx2",
+     "width": 512,
+     "height": 256,
+     "scale": 2.15625,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 2048,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 23.1,
+     "d1": 24.9,
+     "minHeight": 5.85,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 10952,
+    "lod1": 1752
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 10,
+    "lod1": 10
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -9,
+    "yMax": 36.2
+   }
+  }
+ },
+ "materials": {
+  "canyon_rock": {
+   "color": [
+    0.22,
+    0.21,
+    0.2
+   ],
+   "roughness": 0.9,
+   "metalness": 0,
+   "tile": 6,
+   "textures": {
+    "albedo": "materials/aerial_rocks_02/albedo_rough.ktx2",
+    "nh": "materials/aerial_rocks_02/normal_height.ktx2"
+   },
+   "set": "materials/aerial_rocks_02/material.json",
+   "source": [
+    "aerial_rocks_02"
+   ]
+  },
+  "craters": {
+   "color": [
+    0.16,
+    0.15,
+    0.14
+   ],
+   "roughness": 0.95,
+   "metalness": 0,
+   "tile": 6,
+   "textures": {
+    "albedo": "materials/moon_meteor_01/albedo_rough.ktx2",
+    "nh": "materials/moon_meteor_01/normal_height.ktx2"
+   },
+   "set": "materials/moon_meteor_01/material.json",
+   "source": [
+    "moon_meteor_01"
+   ]
+  },
+  "crystal": {
+   "color": [
+    0.3,
+    0.16,
+    0.55
+   ],
+   "roughness": 0.08,
+   "metalness": 0.2,
+   "tile": 1,
+   "textures": {},
+   "set": null,
+   "source": [
+    "custom"
+   ],
+   "emissive": [
+    0.42,
+    0.22,
+    0.85
+   ],
+   "emissiveIntensity": 0.6
+  },
+  "deck": {
+   "color": [
+    0.2,
+    0.2,
+    0.22
+   ],
+   "roughness": 0.45,
+   "metalness": 0.6,
+   "tile": 2,
+   "textures": {
+    "albedo": "materials/metal_plate_02/albedo_rough.ktx2",
+    "nh": "materials/metal_plate_02/normal_height.ktx2",
+    "orm": "materials/metal_plate_02/orm.ktx2"
+   },
+   "set": "materials/metal_plate_02/material.json",
+   "source": [
+    "metal_plate_02"
+   ]
+  },
+  "glow_violet": {
+   "color": [
+    0.6,
+    0.45,
+    1
+   ],
+   "roughness": 0.3,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {},
+   "set": null,
+   "source": [
+    "custom"
+   ],
+   "emissive": [
+    0.66,
+    0.44,
+    1
+   ],
+   "emissiveIntensity": 3
+  },
+  "glow_warm": {
+   "color": [
+    0.95,
+    0.8,
+    0.6
+   ],
+   "roughness": 0.3,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {},
+   "set": null,
+   "source": [
+    "custom"
+   ],
+   "emissive": [
+    1,
+    0.76,
+    0.5
+   ],
+   "emissiveIntensity": 2.2
+  },
+  "holo": {
+   "color": [
+    0.2,
+    0.1,
+    0.4
+   ],
+   "roughness": 0.4,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {},
+   "set": null,
+   "source": [
+    "custom"
+   ],
+   "emissive": [
+    0.62,
+    0.38,
+    1
+   ],
+   "emissiveIntensity": 2
+  },
+  "lane_strip": {
+   "color": [
+    0.08,
+    0.06,
+    0.12
+   ],
+   "roughness": 0.35,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {},
+   "set": null,
+   "source": [
+    "custom"
+   ],
+   "emissive": [
+    0.54,
+    0.36,
+    1
+   ],
+   "emissiveIntensity": 3
+  },
+  "rail_glass": {
+   "color": [
+    0.06,
+    0.05,
+    0.1
+   ],
+   "roughness": 0.05,
+   "metalness": 0.3,
+   "tile": 1,
+   "textures": {},
+   "set": null,
+   "source": [
+    "custom"
+   ]
+  },
+  "regolith": {
+   "color": [
+    0.18,
+    0.17,
+    0.16
+   ],
+   "roughness": 0.95,
+   "metalness": 0,
+   "tile": 4,
+   "textures": {
+    "albedo": "materials/moon_01/albedo_rough.ktx2",
+    "nh": "materials/moon_01/normal_height.ktx2"
+   },
+   "set": "materials/moon_01/material.json",
+   "source": [
+    "moon_01"
+   ]
+  },
+  "regolith_far": {
+   "color": [
+    0.18,
+    0.17,
+    0.16
+   ],
+   "roughness": 0.95,
+   "metalness": 0,
+   "tile": 14,
+   "textures": {
+    "albedo": "materials/moon_01/albedo_rough.ktx2",
+    "nh": "materials/moon_01/normal_height.ktx2"
+   },
+   "set": "materials/moon_01/material.json",
+   "source": [
+    "moon_01"
+   ]
+  },
+  "rocks": {
+   "color": [
+    0.2,
+    0.19,
+    0.18
+   ],
+   "roughness": 0.9,
+   "metalness": 0,
+   "tile": 3,
+   "textures": {
+    "albedo": "materials/aerial_rocks_02/albedo_rough.ktx2",
+    "nh": "materials/aerial_rocks_02/normal_height.ktx2"
+   },
+   "set": "materials/aerial_rocks_02/material.json",
+   "source": [
+    "aerial_rocks_02"
+   ]
+  },
+  "space_trim": {
+   "color": [
+    0.18,
+    0.16,
+    0.21
+   ],
+   "roughness": 0.5,
+   "metalness": 0.2,
+   "tile": 1,
+   "textures": {
+    "albedo": "tex/space_trim/albedo.ktx2",
+    "normal": "tex/space_trim/normal.ktx2",
+    "orm": "tex/space_trim/orm.ktx2"
+   },
+   "set": null,
+   "source": [
+    "metal_plate_02",
+    "MetalPlates017A",
+    "moon_01",
+    "aerial_rocks_02",
+    "custom"
+   ]
+  }
+ },
+ "species": [
+  {
+   "id": "moon_rock_02/moon_rock_02",
+   "species": "moon_rock_02",
+   "variant": "moon_rock_02",
+   "lods": [
+    {
+     "url": "species/moon_rock_02/moon_rock_02_lod0.glb",
+     "tris": 2000
+    },
+    {
+     "url": "species/moon_rock_02/moon_rock_02_lod1.glb",
+     "tris": 500
+    }
+   ],
+   "impostorFrame": 0,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.164,
+   "height": 0.202,
+   "placeholder": false,
+   "speciesJson": "species/moon_rock_02/species.json",
+   "source": "moon_rock_02"
+  },
+  {
+   "id": "moon_rock_04/moon_rock_04",
+   "species": "moon_rock_04",
+   "variant": "moon_rock_04",
+   "lods": [
+    {
+     "url": "species/moon_rock_04/moon_rock_04_lod0.glb",
+     "tris": 1999
+    },
+    {
+     "url": "species/moon_rock_04/moon_rock_04_lod1.glb",
+     "tris": 512
+    }
+   ],
+   "impostorFrame": 1,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.098,
+   "height": 0.054,
+   "placeholder": false,
+   "speciesJson": "species/moon_rock_04/species.json",
+   "source": "moon_rock_04"
+  },
+  {
+   "id": "moon_rock_06/moon_rock_06",
+   "species": "moon_rock_06",
+   "variant": "moon_rock_06",
+   "lods": [
+    {
+     "url": "species/moon_rock_06/moon_rock_06_lod0.glb",
+     "tris": 1995
+    },
+    {
+     "url": "species/moon_rock_06/moon_rock_06_lod1.glb",
+     "tris": 498
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.055,
+   "height": 0.055,
+   "placeholder": false,
+   "speciesJson": "species/moon_rock_06/species.json",
+   "source": "moon_rock_06"
+  },
+  {
+   "id": "moon_rock_07/moon_rock_07",
+   "species": "moon_rock_07",
+   "variant": "moon_rock_07",
+   "lods": [
+    {
+     "url": "species/moon_rock_07/moon_rock_07_lod0.glb",
+     "tris": 1998
+    },
+    {
+     "url": "species/moon_rock_07/moon_rock_07_lod1.glb",
+     "tris": 500
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.055,
+   "height": 0.06,
+   "placeholder": false,
+   "speciesJson": "species/moon_rock_07/species.json",
+   "source": "moon_rock_07"
+  }
+ ],
+ "impostors": {
+  "albedo": "impostors/atlas_albedo.ktx2",
+  "normalDepth": "impostors/atlas_normal_depth.ktx2",
+  "meta": "impostors/atlas.json"
+ },
+ "farStrips": [
+  {
+   "id": "far0",
+   "glb": "far/far0.glb",
+   "scatter": "far/far0.scatter.bin",
+   "scatterCount": 11,
+   "length": 64,
+   "xInner": 40,
+   "xOuter": 160,
+   "tris": 1920
+  },
+  {
+   "id": "far1",
+   "glb": "far/far1.glb",
+   "scatter": "far/far1.scatter.bin",
+   "scatterCount": 11,
+   "length": 64,
+   "xInner": 40,
+   "xOuter": 160,
+   "tris": 1920
+  },
+  {
+   "id": "far2",
+   "glb": "far/far2.glb",
+   "scatter": "far/far2.scatter.bin",
+   "scatterCount": 11,
+   "length": 64,
+   "xInner": 40,
+   "xOuter": 160,
+   "tris": 1920
+  }
+ ],
+ "backdrop": {
+  "main": {
+   "layers": [
+    {
+     "url": "backdrop/main_0.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 700,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    },
+    {
+     "url": "backdrop/main_1.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 900,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    }
+   ]
+  },
+  "finale": {
+   "layers": [
+    {
+     "url": "backdrop/main_0.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 700,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    },
+    {
+     "url": "backdrop/main_1.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 900,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    }
+   ]
+  }
+ },
+ "landmarks": [
+  {
+   "id": "station",
+   "url": "models/space_station.glb",
+   "distance": 950,
+   "azimuth": 32,
+   "height": 380,
+   "approach": 0.15
+  }
+ ],
+ "movers": [
+  {
+   "chunk": "s_s3_rocket",
+   "asset": "space_rocket",
+   "url": "models/space_rocket.glb",
+   "path": [
+    [
+     28,
+     0.4,
+     -24
+    ],
+    [
+     28,
+     0.42,
+     -24
+    ]
+   ],
+   "period": 6,
+   "phase": 0
+  }
+ ],
+ "water": [],
+ "life": {
+  "note": "Opaque block for WP10 (DESIGN 10.5 Life). Never inside the camera-to-gate volume while a question is active.",
+  "comets": {
+   "everySeconds": 20
+  },
+  "shootingStars": {
+   "perMinute": 6
+  },
+  "aurora": {
+   "ribbons": 3,
+   "colours": [
+    "violet",
+    "magenta"
+   ]
+  },
+  "drones": {
+   "count": 3,
+   "blink": "violet",
+   "height": [
+    7,
+    14
+   ]
+  },
+  "beacons": "pylon tops (glow_violet)",
+  "warpStreaks": {
+   "aboveSpeed": 16,
+   "screenEdgesOnly": true
+  },
+  "rocket": {
+   "mover": "space_rocket",
+   "chunk": "s_s3_rocket",
+   "launch": "zone module: lifts off as the runner approaches, smoke and contrail"
+  },
+  "glowStrength": 1.2
+ },
+ "windStrength": 0,
+ "grassPalette": {
+  "base": [
+   0.1,
+   0.1,
+   0.1
+  ],
+  "tip": [
+   0.2,
+   0.2,
+   0.2
+  ],
+  "dry": [
+   0.2,
+   0.2,
+   0.2
+  ]
+ },
+ "gateSkin": "chrome-hologram",
+ "obstacleSkin": "space",
+ "lightmapLayout": {
+  "width": 1024,
+  "height": 1024,
+  "planar": {
+   "xMin": -14,
+   "xMax": 14,
+   "u0": 0,
+   "u1": 0.625
+  },
+  "islands": {
+   "u0": 0.625,
+   "u1": 1
+  },
+  "density": {
+   "planar": 22,
+   "terrain": 4,
+   "structures": 16
+  },
+  "marginPx": 4
+ },
+ "probeGrid": {
+  "width": 9,
+  "height": 96,
+  "x0": -8,
+  "dx": 2,
+  "d0": 0.25,
+  "dd": 0.5,
+  "y": 1.2
+ },
+ "maskGrid": {
+  "width": 64,
+  "height": 128,
+  "xMin": -24,
+  "xMax": 24
+ },
+ "lightmapOpenSky": {
+  "main": 0.0412,
+  "finale": 0.0412
+ },
+ "probeBounceScale": 0.25,
+ "probeLocalScale": 1,
+ "budgets": {
+  "limitBytes": 10485760,
+  "totalBytes": 8310367,
+  "items": {
+   "2 skies (band, panorama, IBL, fog sky, JSON)": 2674636,
+   "LUTs": 0,
+   "Lightmaps": 792552,
+   "Probe strips, masks, scatter data": 63567,
+   "World-only materials": 1561807,
+   "Geometry": 1984148,
+   "Foliage and impostor atlases": 1051566,
+   "Backdrop strips": 146424
+  }
+ },
+ "sources": [
+  "MetalPlates017A",
+  "aerial_rocks_02",
+  "custom",
+  "metal_plate_02",
+  "moon_01",
+  "moon_meteor_01",
+  "moon_rock_02",
+  "moon_rock_04",
+  "moon_rock_06",
+  "moon_rock_07"
+ ],
+ "generator": {
+  "script": "scripts/assets/pack-world.mjs",
+  "version": 1,
+  "date": "2026-12-01",
+  "neutral": false,
+  "lightmapQuality": 230,
+  "lightmapQualityFinale": 230,
+  "lightmapMax": 512
+ }
+}

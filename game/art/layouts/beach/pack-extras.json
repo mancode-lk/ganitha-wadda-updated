@@ -1,0 +1,12 @@
+{
+  "notes": "The finishing script finds the waterline in the LOD0 terrain beyond x = 14 m. The ocean grid follows that contour and overlaps the beach by 9 m. The near water surface is 0.05 m high, rising to 0.55 m offshore. shoreX supplies a fallback for readers without the cross-sections.",
+  "ocean": {
+    "shoreX": 24,
+    "side": 1,
+    "level": [
+      0.05,
+      0.55
+    ],
+    "searchFrom": 14
+  }
+}

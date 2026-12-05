@@ -1,0 +1,871 @@
+{
+ "$schema": "../_schema.json",
+ "kind": "chunk",
+ "id": "t_s1_viaduct",
+ "theme": "S1 Nine-arch-inspired stone viaduct of the lower railway across a ravine on the right; the blue train crosses",
+ "setPiece": true,
+ "length": 48,
+ "seed": 3401,
+ "atlas": [
+  2048,
+  1024
+ ],
+ "terrain": {
+  "layers": [
+   "tea_rows",
+   "laterite",
+   "rocky_trail"
+  ],
+  "sections": [
+   {
+    "d": 0,
+    "profile": "join"
+   },
+   {
+    "d": 9,
+    "profile": [
+     [
+      -60,
+      22
+     ],
+     [
+      -58,
+      22
+     ],
+     [
+      -56,
+      19.27
+     ],
+     [
+      -54,
+      19.27
+     ],
+     [
+      -52,
+      16.68
+     ],
+     [
+      -50,
+      16.68
+     ],
+     [
+      -48,
+      14.24
+     ],
+     [
+      -46,
+      14.24
+     ],
+     [
+      -44,
+      11.95
+     ],
+     [
+      -42,
+      11.95
+     ],
+     [
+      -40,
+      9.8
+     ],
+     [
+      -38,
+      9.8
+     ],
+     [
+      -36,
+      7.8
+     ],
+     [
+      -34,
+      7.8
+     ],
+     [
+      -32,
+      5.95
+     ],
+     [
+      -30,
+      5.95
+     ],
+     [
+      -28,
+      4.24
+     ],
+     [
+      -26,
+      4.24
+     ],
+     [
+      -24,
+      2.68
+     ],
+     [
+      -22,
+      2.68
+     ],
+     [
+      -20,
+      1.27
+     ],
+     [
+      -18,
+      1.27
+     ],
+     [
+      -16,
+      0
+     ],
+     [
+      -14,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15.5,
+      -0.6
+     ],
+     [
+      17.5,
+      -3
+     ],
+     [
+      20,
+      -9
+     ],
+     [
+      24,
+      -15
+     ],
+     [
+      30,
+      -17
+     ],
+     [
+      38,
+      -15
+     ],
+     [
+      46,
+      -11
+     ],
+     [
+      54,
+      -7
+     ],
+     [
+      60,
+      -4
+     ]
+    ]
+   },
+   {
+    "d": 39,
+    "profile": [
+     [
+      -60,
+      22
+     ],
+     [
+      -58,
+      22
+     ],
+     [
+      -56,
+      19.27
+     ],
+     [
+      -54,
+      19.27
+     ],
+     [
+      -52,
+      16.68
+     ],
+     [
+      -50,
+      16.68
+     ],
+     [
+      -48,
+      14.24
+     ],
+     [
+      -46,
+      14.24
+     ],
+     [
+      -44,
+      11.95
+     ],
+     [
+      -42,
+      11.95
+     ],
+     [
+      -40,
+      9.8
+     ],
+     [
+      -38,
+      9.8
+     ],
+     [
+      -36,
+      7.8
+     ],
+     [
+      -34,
+      7.8
+     ],
+     [
+      -32,
+      5.95
+     ],
+     [
+      -30,
+      5.95
+     ],
+     [
+      -28,
+      4.24
+     ],
+     [
+      -26,
+      4.24
+     ],
+     [
+      -24,
+      2.68
+     ],
+     [
+      -22,
+      2.68
+     ],
+     [
+      -20,
+      1.27
+     ],
+     [
+      -18,
+      1.27
+     ],
+     [
+      -16,
+      0
+     ],
+     [
+      -14,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15.5,
+      -0.6
+     ],
+     [
+      17.5,
+      -3
+     ],
+     [
+      20,
+      -9
+     ],
+     [
+      24,
+      -15
+     ],
+     [
+      30,
+      -17
+     ],
+     [
+      38,
+      -15
+     ],
+     [
+      46,
+      -11
+     ],
+     [
+      54,
+      -7
+     ],
+     [
+      60,
+      -4
+     ]
+    ]
+   },
+   {
+    "d": 48,
+    "profile": "join"
+   }
+  ],
+  "noise": {
+   "amp": 0.5,
+   "scale": 9,
+   "octaves": 2,
+   "fromX": 17,
+   "seed": 3404
+  },
+  "paint": [
+   {
+    "layer": 1,
+    "x": [
+     14.2,
+     15.6
+    ],
+    "side": "left",
+    "value": 0.85,
+    "feather": 0.6,
+    "noise": 0.4
+   },
+   {
+    "layer": 2,
+    "x": [
+     24,
+     60
+    ],
+    "side": "right",
+    "value": 0.25,
+    "feather": 6,
+    "noise": 0.8
+   }
+  ]
+ },
+ "kit": [
+  {
+   "asset": "tt_track",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mesh": "track"
+  },
+  {
+   "asset": "tt_viaduct",
+   "pos": [
+    22,
+    -2.4,
+    0
+   ]
+  },
+  {
+   "asset": "tt_far_line",
+   "pos": [
+    22,
+    -2.4,
+    0
+   ]
+  },
+  {
+   "asset": "tt_pole",
+   "pos": [
+    -14.5,
+    0,
+    20
+   ]
+  },
+  {
+   "asset": "tt_wires",
+   "pos": [
+    -14.5,
+    0,
+    0
+   ],
+   "castShadow": false
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -6.4,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -6.4,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -6.4,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -6.4,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -8.2,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -8.2,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -8.2,
+    0,
+    18
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -8.2,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -8.2,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -10,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -10,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -10,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -10,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -11.8,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -11.8,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -11.8,
+    0,
+    18
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -11.8,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -11.8,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -13.6,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -13.6,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -13.6,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -13.6,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    8.2,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    18
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    8.2,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  }
+ ],
+ "scatter": [
+  {
+   "species": "weed_plant_02",
+   "count": 10,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    2.6,
+    3.4
+   ],
+   "cluster": 0.4,
+   "seed": 71
+  },
+  {
+   "species": "grass_medium_02",
+   "count": 16,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    1.2,
+    1.6
+   ],
+   "cluster": 0.5,
+   "seed": 72
+  },
+  {
+   "species": "flower_gazania",
+   "count": 10,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    1.2,
+    1.5
+   ],
+   "cluster": 0.6,
+   "seed": 73
+  },
+  {
+   "species": "silver_oak",
+   "count": 6,
+   "band": "L2",
+   "side": "left",
+   "minX": 16,
+   "maxX": 40,
+   "scale": [
+    0.85,
+    1.15
+   ],
+   "cluster": 0.1,
+   "spacing": 7,
+   "seed": 81
+  },
+  {
+   "species": "fern_02",
+   "count": 14,
+   "band": "L1",
+   "side": "right",
+   "minX": 11.5,
+   "maxX": 14,
+   "scale": [
+    1.3,
+    1.8
+   ],
+   "seed": 82
+  },
+  {
+   "species": "eucalyptus",
+   "count": 3,
+   "band": "L2",
+   "side": "right",
+   "minX": 30,
+   "maxX": 44,
+   "scale": [
+    0.9,
+    1.1
+   ],
+   "seed": 83
+  }
+ ],
+ "masks": [
+  {
+   "channel": "grass",
+   "x": [
+    5.1,
+    6
+   ],
+   "side": "both",
+   "value": 0.6,
+   "feather": 0.4,
+   "noise": 0.5
+  },
+  {
+   "channel": "flowers",
+   "x": [
+    5.1,
+    6
+   ],
+   "side": "both",
+   "value": 0.35,
+   "feather": 0.4,
+   "noise": 0.6
+  },
+  {
+   "channel": "debris",
+   "x": [
+    14,
+    16
+   ],
+   "side": "both",
+   "value": 0.3,
+   "feather": 1,
+   "noise": 0.6
+  }
+ ],
+ "water": [
+  {
+   "tag": "river",
+   "shape": {
+    "type": "ribbon",
+    "points": [
+     [
+      32,
+      -16.6,
+      2
+     ],
+     [
+      30,
+      -16.6,
+      24
+     ],
+     [
+      34,
+      -16.6,
+      46
+     ]
+    ],
+    "width": 5,
+    "level": -16.6,
+    "flow": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "movers": [
+  {
+   "asset": "tea_train",
+   "path": [
+    [
+     22,
+     -2.07,
+     -330
+    ],
+    [
+     22,
+     -2.07,
+     378
+    ]
+   ],
+   "period": 40,
+   "phase": 0.15
+  }
+ ],
+ "notes": "The lower line is at x = +22 on every chunk; the train runs on it (mover anchored to this chunk) and crosses the viaduct."
+}

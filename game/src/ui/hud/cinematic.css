@@ -1,0 +1,9 @@
+/* All animated values come from the simulation; no independent CSS animation clock. */
+.hud .cinematic-glass { z-index:1; }
+.hud .hud-top,.hud .question-area { z-index:2; }
+.turbo-wind { position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0; }
+.turbo-badge { display:flex;align-items:center;gap:8px;padding:4px 12px;border-radius:18px;background:#241d14;color:#fff1bc;border:1px solid #d7b36e;font-size:13px;font-weight:800;letter-spacing:.08em;line-height:1.25; }
+.turbo-badge strong { color:#ffffff;font-variant-numeric:tabular-nums; }
+.turbo-badge .perfect { padding-left:8px;border-left:1px solid #ad8c50;font-size:12px;letter-spacing:0;color:#ffe6a6; }
+.hud.reduce-motion .combo { animation:none; }
+.hud.reduce-motion .question-area,.hud.reduce-motion .hud-top { transition:none; }

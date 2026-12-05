@@ -1,0 +1,685 @@
+{
+ "$schema": "../_schema.json",
+ "kind": "chunk",
+ "id": "t_s2_factory",
+ "theme": "S2 Tea factory: four white storeys with glowing windows, red roof, withering lofts and the chimney",
+ "setPiece": true,
+ "length": 48,
+ "seed": 3701,
+ "atlas": [
+  2048,
+  1024
+ ],
+ "terrain": {
+  "layers": [
+   "tea_rows",
+   "laterite",
+   "rocky_trail"
+  ],
+  "sections": [
+   {
+    "d": 0,
+    "profile": "join"
+   },
+   {
+    "d": 8,
+    "profile": [
+     [
+      -60,
+      18
+     ],
+     [
+      -48,
+      13
+     ],
+     [
+      -38,
+      6
+     ],
+     [
+      -32,
+      1.2
+     ],
+     [
+      -30,
+      0
+     ],
+     [
+      -14,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15.5,
+      -0.5
+     ],
+     [
+      17.5,
+      -1.6
+     ],
+     [
+      19.5,
+      -2.4
+     ],
+     [
+      24.5,
+      -2.4
+     ],
+     [
+      27,
+      -3.5
+     ],
+     [
+      30,
+      -5.2
+     ],
+     [
+      34,
+      -7.2
+     ],
+     [
+      38,
+      -8.2
+     ],
+     [
+      42,
+      -8.4
+     ],
+     [
+      48,
+      -7.6
+     ],
+     [
+      54,
+      -6
+     ],
+     [
+      60,
+      -4
+     ]
+    ]
+   },
+   {
+    "d": 40,
+    "profile": [
+     [
+      -60,
+      18
+     ],
+     [
+      -48,
+      13
+     ],
+     [
+      -38,
+      6
+     ],
+     [
+      -32,
+      1.2
+     ],
+     [
+      -30,
+      0
+     ],
+     [
+      -14,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15.5,
+      -0.5
+     ],
+     [
+      17.5,
+      -1.6
+     ],
+     [
+      19.5,
+      -2.4
+     ],
+     [
+      24.5,
+      -2.4
+     ],
+     [
+      27,
+      -3.5
+     ],
+     [
+      30,
+      -5.2
+     ],
+     [
+      34,
+      -7.2
+     ],
+     [
+      38,
+      -8.2
+     ],
+     [
+      42,
+      -8.4
+     ],
+     [
+      48,
+      -7.6
+     ],
+     [
+      54,
+      -6
+     ],
+     [
+      60,
+      -4
+     ]
+    ]
+   },
+   {
+    "d": 48,
+    "profile": "join"
+   }
+  ],
+  "noise": {
+   "amp": 0.5,
+   "scale": 9,
+   "octaves": 2,
+   "fromX": 17,
+   "seed": 3704
+  },
+  "paint": [
+   {
+    "layer": 1,
+    "x": [
+     -30,
+     -5.2
+    ],
+    "d": [
+     6,
+     42
+    ],
+    "value": 0.75,
+    "feather": 1.2,
+    "noise": 0.5
+   },
+   {
+    "layer": 1,
+    "x": [
+     14.2,
+     15.6
+    ],
+    "side": "left",
+    "value": 0.85,
+    "feather": 0.6,
+    "noise": 0.4
+   },
+   {
+    "layer": 2,
+    "x": [
+     24,
+     60
+    ],
+    "side": "right",
+    "value": 0.25,
+    "feather": 6,
+    "noise": 0.8
+   }
+  ]
+ },
+ "kit": [
+  {
+   "asset": "tt_track",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mesh": "track"
+  },
+  {
+   "asset": "tt_far_line",
+   "pos": [
+    22,
+    -2.4,
+    0
+   ]
+  },
+  {
+   "asset": "tt_pole",
+   "pos": [
+    -14.5,
+    0,
+    20
+   ]
+  },
+  {
+   "asset": "tt_wires",
+   "pos": [
+    -14.5,
+    0,
+    0
+   ],
+   "castShadow": false
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    8.2,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    18
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    8.2,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    11.8,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    11.8,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    11.8,
+    0,
+    18
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    11.8,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    11.8,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    13.6,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    13.6,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    13.6,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    13.6,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_factory",
+   "pos": [
+    -18.2,
+    0,
+    24
+   ]
+  },
+  {
+   "asset": "tt_chests",
+   "pos": [
+    -7.2,
+    0,
+    15
+   ]
+  },
+  {
+   "asset": "tt_chests",
+   "pos": [
+    -7,
+    0,
+    33
+   ],
+   "rotY": 90
+  },
+  {
+   "asset": "tt_basket_post",
+   "pos": [
+    -7.8,
+    0,
+    38
+   ],
+   "rotY": 90
+  }
+ ],
+ "scatter": [
+  {
+   "species": "weed_plant_02",
+   "count": 10,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    2.6,
+    3.4
+   ],
+   "cluster": 0.4,
+   "seed": 131
+  },
+  {
+   "species": "grass_medium_02",
+   "count": 16,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    1.2,
+    1.6
+   ],
+   "cluster": 0.5,
+   "seed": 132
+  },
+  {
+   "species": "flower_gazania",
+   "count": 10,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    1.2,
+    1.5
+   ],
+   "cluster": 0.6,
+   "seed": 133
+  },
+  {
+   "species": "silver_oak",
+   "count": 3,
+   "band": "L2",
+   "side": "left",
+   "minX": 33,
+   "maxX": 44,
+   "scale": [
+    0.85,
+    1.15
+   ],
+   "cluster": 0.1,
+   "spacing": 7,
+   "seed": 141
+  },
+  {
+   "species": "silver_oak",
+   "count": 3,
+   "band": "L2",
+   "side": "right",
+   "minX": 26,
+   "maxX": 40,
+   "scale": [
+    0.85,
+    1.15
+   ],
+   "cluster": 0.1,
+   "spacing": 7,
+   "seed": 142
+  },
+  {
+   "species": "wicker_basket_01",
+   "count": 3,
+   "band": "L1",
+   "side": "left",
+   "minX": 6.6,
+   "maxX": 8.4,
+   "d": [
+    36,
+    41
+   ],
+   "scale": [
+    2.6,
+    3
+   ],
+   "spacing": 0.8,
+   "seed": 143
+  },
+  {
+   "species": "tea_bush",
+   "count": 6,
+   "band": "L1",
+   "side": "left",
+   "minX": 6.2,
+   "maxX": 9,
+   "d": [
+    2,
+    8
+   ],
+   "scale": [
+    0.9,
+    1.1
+   ],
+   "spacing": 1.4,
+   "seed": 144
+  },
+  {
+   "species": "tea_bush",
+   "count": 6,
+   "band": "L1",
+   "side": "left",
+   "minX": 6.2,
+   "maxX": 9,
+   "d": [
+    41,
+    47
+   ],
+   "scale": [
+    0.9,
+    1.1
+   ],
+   "spacing": 1.4,
+   "seed": 145
+  }
+ ],
+ "masks": [
+  {
+   "channel": "grass",
+   "x": [
+    5.1,
+    6
+   ],
+   "side": "both",
+   "value": 0.6,
+   "feather": 0.4,
+   "noise": 0.5
+  },
+  {
+   "channel": "flowers",
+   "x": [
+    5.1,
+    6
+   ],
+   "side": "both",
+   "value": 0.35,
+   "feather": 0.4,
+   "noise": 0.6
+  },
+  {
+   "channel": "debris",
+   "x": [
+    14,
+    16
+   ],
+   "side": "both",
+   "value": 0.3,
+   "feather": 1,
+   "noise": 0.6
+  }
+ ],
+ "emissive": [
+  {
+   "group": "factory",
+   "color": [
+    1,
+    0.72,
+    0.42
+   ],
+   "intensity": 2.5,
+   "skies": [
+    "main",
+    "finale"
+   ]
+  }
+ ],
+ "localLight": [
+  0.6,
+  0.45,
+  0.28
+ ]
+}

@@ -1,0 +1,996 @@
+{
+ "id": "modular_fort_01",
+ "kind": "kit",
+ "world": "beach",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "modular_fort_01",
+  "url": "https://polyhaven.com/a/modular_fort_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/modular_fort_01/modular_fort_01.bin",
+   "polyhaven/modular_fort_01/modular_fort_01_1k.gltf",
+   "polyhaven/modular_fort_01/textures/modular_fort_01_trim_nor_gl_1k.jpg",
+   "polyhaven/modular_fort_01/textures/modular_fort_01_plaster_nor_gl_1k.jpg",
+   "polyhaven/modular_fort_01/textures/modular_fort_01_wall_arm_1k.jpg",
+   "polyhaven/modular_fort_01/textures/modular_fort_01_trim_diff_1k.jpg",
+   "polyhaven/modular_fort_01/textures/modular_fort_01_plaster_diff_1k.jpg",
+   "polyhaven/modular_fort_01/textures/modular_fort_01_trim_arm_1k.jpg",
+   "polyhaven/modular_fort_01/textures/modular_fort_01_wall_nor_gl_1k.jpg",
+   "polyhaven/modular_fort_01/textures/modular_fort_01_plaster_arm_1k.jpg",
+   "polyhaven/modular_fort_01/textures/modular_fort_01_wall_diff_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "modular_fort_01_lod0.glb",
+   "bytes": 216556,
+   "tris": 9976,
+   "maxTrisPerVariant": 2098,
+   "target": null
+  },
+  {
+   "level": 1,
+   "file": "modular_fort_01_lod1.glb",
+   "bytes": 137508,
+   "tris": 3612,
+   "maxTrisPerVariant": 719,
+   "target": null
+  }
+ ],
+ "variants": [
+  {
+   "name": "modular_fort_01_wall_thick_corner_02",
+   "bounds": {
+    "min": [
+     0.001,
+     0,
+     -0.001
+    ],
+    "max": [
+     7.073,
+     8.526,
+     5.719
+    ],
+    "center": [
+     3.537,
+     4.263,
+     2.859
+    ],
+    "radius": 6.222,
+    "radiusXZ": 8.373,
+    "height": 8.526
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thick_corner_02",
+    "tris": 291,
+    "verts": 320,
+    "target": 293
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thick_corner_02",
+    "tris": 104,
+    "verts": 137,
+    "target": 100
+   }
+  },
+  {
+   "name": "modular_fort_01_tower_round",
+   "bounds": {
+    "min": [
+     -7.92,
+     0,
+     -7.919
+    ],
+    "max": [
+     7.919,
+     13.408,
+     7.92
+    ],
+    "center": [
+     0,
+     6.704,
+     0.001
+    ],
+    "radius": 10.379,
+    "radiusXZ": 7.925,
+    "height": 13.408
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_tower_round",
+    "tris": 1669,
+    "verts": 1873,
+    "target": 1670
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_tower_round",
+    "tris": 584,
+    "verts": 755,
+    "target": 573
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thick_straight_01",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     4.172,
+     8.526,
+     14.563
+    ],
+    "center": [
+     2.086,
+     4.263,
+     7.281
+    ],
+    "radius": 8.683,
+    "radiusXZ": 15.139,
+    "height": 8.526
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thick_straight_01",
+    "tris": 817,
+    "verts": 949,
+    "target": 819
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thick_straight_01",
+    "tris": 279,
+    "verts": 386,
+    "target": 281
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thick_end_02",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     4.172,
+     8.526,
+     4.849
+    ],
+    "center": [
+     2.086,
+     4.263,
+     2.425
+    ],
+    "radius": 5.32,
+    "radiusXZ": 6.382,
+    "height": 8.526
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thick_end_02",
+    "tris": 223,
+    "verts": 246,
+    "target": 225
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thick_end_02",
+    "tris": 76,
+    "verts": 113,
+    "target": 77
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thick_corner_01",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     5.838,
+     8.526,
+     5.838
+    ],
+    "center": [
+     2.919,
+     4.263,
+     2.919
+    ],
+    "radius": 5.923,
+    "radiusXZ": 8.241,
+    "height": 8.526
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thick_corner_01",
+    "tris": 284,
+    "verts": 312,
+    "target": 286
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thick_corner_01",
+    "tris": 102,
+    "verts": 158,
+    "target": 98
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thick_thin_transition_01",
+   "bounds": {
+    "min": [
+     0.011,
+     0,
+     0
+    ],
+    "max": [
+     4.172,
+     8.567,
+     3.557
+    ],
+    "center": [
+     2.091,
+     4.284,
+     1.778
+    ],
+    "radius": 5.08,
+    "radiusXZ": 4.361,
+    "height": 8.567
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thick_thin_transition_01",
+    "tris": 150,
+    "verts": 177,
+    "target": 152
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thick_thin_transition_01",
+    "tris": 53,
+    "verts": 97,
+    "target": 52
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thin_straight_01",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     -0.001
+    ],
+    "max": [
+     2.55,
+     8.606,
+     14.819
+    ],
+    "center": [
+     1.275,
+     4.303,
+     7.409
+    ],
+    "radius": 8.658,
+    "radiusXZ": 15.031,
+    "height": 8.606
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thin_straight_01",
+    "tris": 376,
+    "verts": 390,
+    "target": 377
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thin_straight_01",
+    "tris": 128,
+    "verts": 187,
+    "target": 129
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thin_corner_01",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     -2.55
+    ],
+    "max": [
+     4.563,
+     8.605,
+     2.008
+    ],
+    "center": [
+     2.282,
+     4.303,
+     -0.271
+    ],
+    "radius": 5.368,
+    "radiusXZ": 4.995,
+    "height": 8.605
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thin_corner_01",
+    "tris": 228,
+    "verts": 266,
+    "target": 229
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thin_corner_01",
+    "tris": 86,
+    "verts": 144,
+    "target": 78
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thin_corner_02",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     -0.001
+    ],
+    "max": [
+     5.335,
+     8.606,
+     5.335
+    ],
+    "center": [
+     2.668,
+     4.303,
+     2.667
+    ],
+    "radius": 5.713,
+    "radiusXZ": 7.53,
+    "height": 8.606
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thin_corner_02",
+    "tris": 246,
+    "verts": 287,
+    "target": 248
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thin_corner_02",
+    "tris": 88,
+    "verts": 143,
+    "target": 85
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thin_straight_02",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     2.55,
+     8.608,
+     14.819
+    ],
+    "center": [
+     1.275,
+     4.304,
+     7.41
+    ],
+    "radius": 8.66,
+    "radiusXZ": 15.033,
+    "height": 8.608
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thin_straight_02",
+    "tris": 835,
+    "verts": 835,
+    "target": 832
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thin_straight_02",
+    "tris": 284,
+    "verts": 400,
+    "target": 285
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thin_straight_04",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     2.55,
+     8.606,
+     7.41
+    ],
+    "center": [
+     1.275,
+     4.303,
+     3.705
+    ],
+    "radius": 5.812,
+    "radiusXZ": 7.824,
+    "height": 8.606
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thin_straight_04",
+    "tris": 218,
+    "verts": 226,
+    "target": 218
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thin_straight_04",
+    "tris": 84,
+    "verts": 122,
+    "target": 75
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thick_end_01",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     4.172,
+     7.783,
+     4.849
+    ],
+    "center": [
+     2.086,
+     3.891,
+     2.425
+    ],
+    "radius": 5.028,
+    "radiusXZ": 6.382,
+    "height": 7.783
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thick_end_01",
+    "tris": 154,
+    "verts": 174,
+    "target": 155
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thick_end_01",
+    "tris": 52,
+    "verts": 76,
+    "target": 53
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thin_gate_01",
+   "bounds": {
+    "min": [
+     -0.122,
+     -0.011,
+     -0.001
+    ],
+    "max": [
+     2.55,
+     8.606,
+     7.41
+    ],
+    "center": [
+     1.214,
+     4.297,
+     3.705
+    ],
+    "radius": 5.821,
+    "radiusXZ": 7.824,
+    "height": 8.616
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thin_gate_01",
+    "tris": 479,
+    "verts": 479,
+    "target": 479
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thin_gate_01",
+    "tris": 166,
+    "verts": 224,
+    "target": 164
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thin_corner_03",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     -4.99
+    ],
+    "max": [
+     6.456,
+     8.606,
+     0
+    ],
+    "center": [
+     3.228,
+     4.303,
+     -2.495
+    ],
+    "radius": 5.919,
+    "radiusXZ": 7.543,
+    "height": 8.606
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thin_corner_03",
+    "tris": 171,
+    "verts": 201,
+    "target": 173
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thin_corner_03",
+    "tris": 61,
+    "verts": 102,
+    "target": 59
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thin_straight_03",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     -0.001
+    ],
+    "max": [
+     2.55,
+     7.794,
+     7.41
+    ],
+    "center": [
+     1.275,
+     3.897,
+     3.705
+    ],
+    "radius": 5.518,
+    "radiusXZ": 7.824,
+    "height": 7.794
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thin_straight_03",
+    "tris": 142,
+    "verts": 151,
+    "target": 142
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thin_straight_03",
+    "tris": 72,
+    "verts": 88,
+    "target": 49
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_walkway_straight_01",
+   "bounds": {
+    "min": [
+     0,
+     -0.169,
+     0
+    ],
+    "max": [
+     3.366,
+     7.533,
+     14.563
+    ],
+    "center": [
+     1.683,
+     3.682,
+     7.281
+    ],
+    "radius": 8.353,
+    "radiusXZ": 14.893,
+    "height": 7.702
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_walkway_straight_01",
+    "tris": 940,
+    "verts": 1277,
+    "target": 929
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_walkway_straight_01",
+    "tris": 317,
+    "verts": 453,
+    "target": 318
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_walkway_corner_01",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     -3.12
+    ],
+    "max": [
+     7.683,
+     7.533,
+     4.557
+    ],
+    "center": [
+     3.842,
+     3.766,
+     0.719
+    ],
+    "radius": 6.609,
+    "radiusXZ": 8.933,
+    "height": 7.533
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_walkway_corner_01",
+    "tris": 46,
+    "verts": 67,
+    "target": 49
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_walkway_corner_01",
+    "tris": 33,
+    "verts": 55,
+    "target": 17
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_stairs_straight_01",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     3.539,
+     7.533,
+     14.819
+    ],
+    "center": [
+     1.769,
+     3.766,
+     7.41
+    ],
+    "radius": 8.498,
+    "radiusXZ": 15.231,
+    "height": 7.533
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_stairs_straight_01",
+    "tris": 419,
+    "verts": 508,
+    "target": 419
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_stairs_straight_01",
+    "tris": 142,
+    "verts": 247,
+    "target": 144
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_walkway_corner_02",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     2.785,
+     7.085,
+     2.785
+    ],
+    "center": [
+     1.393,
+     3.542,
+     1.393
+    ],
+    "radius": 4.046,
+    "radiusXZ": 3.924,
+    "height": 7.085
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_walkway_corner_02",
+    "tris": 38,
+    "verts": 38,
+    "target": 33
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_walkway_corner_02",
+    "tris": 30,
+    "verts": 30,
+    "target": 11
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_thick_straight_02",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     4.228,
+     8.521,
+     14.563
+    ],
+    "center": [
+     2.114,
+     4.261,
+     7.281
+    ],
+    "radius": 8.688,
+    "radiusXZ": 15.139,
+    "height": 8.521
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_thick_straight_02",
+    "tris": 2098,
+    "verts": 2093,
+    "target": 2099
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_thick_straight_02",
+    "tris": 719,
+    "verts": 999,
+    "target": 720
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_walkway_straight_02",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     3.12,
+     7.533,
+     14.563
+    ],
+    "center": [
+     1.56,
+     3.766,
+     7.281
+    ],
+    "radius": 8.345,
+    "radiusXZ": 14.893,
+    "height": 7.533
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_walkway_straight_02",
+    "tris": 76,
+    "verts": 102,
+    "target": 27
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_walkway_straight_02",
+    "tris": 76,
+    "verts": 102,
+    "target": 9
+   }
+  },
+  {
+   "name": "modular_fort_01_wall_walkway_end_01",
+   "bounds": {
+    "min": [
+     0,
+     0,
+     0
+    ],
+    "max": [
+     3.12,
+     7.533,
+     4.849
+    ],
+    "center": [
+     1.56,
+     3.766,
+     2.425
+    ],
+    "radius": 4.743,
+    "radiusXZ": 5.766,
+    "height": 7.533
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "modular_fort_01_wall_walkway_end_01",
+    "tris": 76,
+    "verts": 100,
+    "target": 27
+   },
+   "lod1": {
+    "mesh": "modular_fort_01_wall_walkway_end_01",
+    "tris": 76,
+    "verts": 100,
+    "target": 9
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "modular_fort_01_wall_1",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 1,
+   "textures": {},
+   "retexture": "coral_fort_wall_01"
+  },
+  {
+   "name": "modular_fort_01_trim_1",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 1,
+   "textures": {},
+   "retexture": "sandstone_blocks_05"
+  },
+  {
+   "name": "modular_fort_01_plaster_1",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 1,
+   "textures": {},
+   "retexture": "white_plaster_rough_01"
+  }
+ ],
+ "textures": [],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   62.2
+  ],
+  "lod1": [
+   62.2,
+   217.8
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "kitTotals": {
+   "lod0": [
+    9976,
+    9881
+   ],
+   "lod1": [
+    3612,
+    3386
+   ]
+  },
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "L3 ramparts. Geometry only: re-textured at runtime with the world materials named in species.json."
+ ]
+}

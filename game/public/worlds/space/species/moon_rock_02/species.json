@@ -1,0 +1,149 @@
+{
+ "id": "moon_rock_02",
+ "kind": "rock",
+ "world": "space",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "moon_rock_02",
+  "url": "https://polyhaven.com/a/moon_rock_02",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/moon_rock_02/textures/moon_rock_02_diff_1k.jpg",
+   "polyhaven/moon_rock_02/moon_rock_02_1k.gltf",
+   "polyhaven/moon_rock_02/textures/moon_rock_02_arm_1k.jpg",
+   "polyhaven/moon_rock_02/moon_rock_02.bin",
+   "polyhaven/moon_rock_02/textures/moon_rock_02_nor_gl_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  10,
+  60
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "moon_rock_02_lod0.glb",
+   "bytes": 21040,
+   "tris": 2000,
+   "maxTrisPerVariant": 2000,
+   "target": 2000
+  },
+  {
+   "level": 1,
+   "file": "moon_rock_02_lod1.glb",
+   "bytes": 8696,
+   "tris": 500,
+   "maxTrisPerVariant": 500,
+   "target": 500
+  }
+ ],
+ "variants": [
+  {
+   "name": "moon_rock_02",
+   "bounds": {
+    "min": [
+     -0.125,
+     -0.006,
+     -0.125
+    ],
+    "max": [
+     0.122,
+     0.196,
+     0.126
+    ],
+    "center": [
+     -0.001,
+     0.095,
+     0.001
+    ],
+    "radius": 0.164,
+    "radiusXZ": 0.14,
+    "height": 0.202
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "moon_rock_02",
+    "tris": 2000,
+    "verts": 1559,
+    "target": 2000
+   },
+   "lod1": {
+    "mesh": "moon_rock_02",
+    "tris": 500,
+    "verts": 488,
+    "target": 500
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "moon_rock_02",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.963,
+   "textures": {
+    "albedo": "moon_rock_02_albedo.ktx2",
+    "normal": "moon_rock_02_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "moon_rock_02_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    1024,
+    1024
+   ],
+   "mips": 11,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.963 (material roughnessFactor)",
+   "bytes": 112648
+  },
+  {
+   "file": "moon_rock_02_normal.ktx2",
+   "role": "normal",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 73700
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

@@ -1,0 +1,120 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "coin",
+ "class": "feedback",
+ "durationS": 0.6,
+ "notes": "Coin pickup (§15): 8-12 gold sparkles and a ring flash; the ring flash is rate-limited to 3 Hz (R4), sparkles are not flashes.",
+ "budget": 13,
+ "emitters": [
+  {
+   "name": "sparkles",
+   "blend": "add",
+   "cells": [
+    8,
+    11
+   ],
+   "frameMode": "random",
+   "billboard": "camera",
+   "anchor": "runner",
+   "count": [
+    8,
+    12
+   ],
+   "shape": {
+    "type": "sphere",
+    "radius": 0.25
+   },
+   "offset": [
+    0,
+    0.2,
+    -0.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "lifeS": [
+    0.3,
+    0.55
+   ],
+   "speedMps": [
+    1,
+    2.8
+   ],
+   "drag": 3.5,
+   "gravity": -1,
+   "sizeM": [
+    0.12,
+    0.22
+   ],
+   "sizeEnd": 0.3,
+   "rotationDeg": [
+    0,
+    90
+   ],
+   "colors": [
+    "#FFC94A",
+    "#FFE7A0"
+   ],
+   "alpha": [
+    1,
+    0.4
+   ],
+   "intensity": 2.4,
+   "fade": [
+    0.05,
+    0.4
+   ]
+  },
+  {
+   "name": "ring",
+   "blend": "add",
+   "cells": [
+    12,
+    12
+   ],
+   "frameMode": "fixed",
+   "billboard": "camera",
+   "anchor": "runner",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "offset": [
+    0,
+    0.2,
+    -0.3
+   ],
+   "lifeS": [
+    0.22,
+    0.22
+   ],
+   "speedMps": [
+    0,
+    0
+   ],
+   "sizeM": [
+    0.3,
+    0.3
+   ],
+   "sizeEnd": 3,
+   "colors": [
+    "#FFE7A0"
+   ],
+   "alpha": [
+    0.9,
+    0
+   ],
+   "intensity": 1.8,
+   "fade": [
+    0,
+    0.2
+   ]
+  }
+ ]
+}

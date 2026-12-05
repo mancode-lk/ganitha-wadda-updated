@@ -1,0 +1,49 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "tb_a",
+  "theme": "Forest edge with telegraph poles, a hut and a grassy clearing on the left",
+  "setPiece": false,
+  "length": 48,
+  "seed": 101,
+  "terrain": {
+    "sections": [
+      { "d": 0, "profile": "join" },
+      { "d": 16, "profile": [[-60, 5.0], [-34, 2.4], [-22, 0.5], [-14, 0], [14, 0], [21, 0.5], [36, 3.0], [60, 6.5]] },
+      { "d": 34, "profile": [[-60, 3.2], [-30, 1.1], [-14, 0], [14, 0], [26, 1.2], [60, 4.0]] },
+      { "d": 48, "profile": "join" }
+    ],
+    "noise": { "amp": 0.9, "scale": 11, "octaves": 3, "fromX": 15, "seed": 11 },
+    "paint": [
+      { "layer": 1, "x": [6, 60], "side": "both", "value": 0.85, "feather": 3, "noise": 0.5 },
+      { "layer": 2, "x": [-42, -18], "d": [6, 40], "value": 0.75, "feather": 4, "noise": 0.4 }
+    ],
+    "wetness": [{ "x": [5.4, 7.5], "side": "right", "d": [30, 36], "value": 0.6, "feather": 1.5 }]
+  },
+  "kit": [
+    { "asset": "track_4", "pos": [0, 0, 0], "mesh": "track" },
+    { "asset": "pole", "pos": [6.3, 0, 6], "array": { "count": 2, "step": [0, 0, 40] } },
+    { "asset": "signal", "pos": [-5.9, 0, 40], "rotY": 180 },
+    { "asset": "km_marker", "pos": [5.7, 0, 27] },
+    { "asset": "sleeper_stack", "pos": [7.4, 0, 19], "rotY": 8 },
+    { "asset": "hut", "pos": [-17, 0, 25], "rotY": 90, "emissiveGroup": "lamps" },
+    { "asset": "bench", "pos": [-9.5, 0, 33], "rotY": 90 },
+    { "asset": "rock_block", "pos": [13, 0, 12], "scale": [2.4, 1.6, 3.2], "rotY": 20 }
+  ],
+  "scatter": [
+    { "species": "fern_02", "fallback": "ph_fern", "count": 30, "band": "L1", "minX": 5.4, "maxX": 12, "cluster": 0.45, "seed": 1 },
+    { "species": "shrub_02", "fallback": "ph_bush", "count": 16, "band": "L1", "minX": 6.5, "maxX": 12, "cluster": 0.3, "seed": 2 },
+    { "species": "rock_moss_set_01", "fallback": "ph_rock", "count": 12, "band": "L1", "minX": 5.6, "maxX": 12, "cluster": 0.2, "seed": 3 },
+    { "species": "dead_tree_trunk", "fallback": "ph_log", "count": 3, "band": "L1", "minX": 7.5, "maxX": 12, "seed": 4 },
+    { "species": "island_tree_02", "fallback": "ph_tree", "count": 10, "band": "L2", "minX": 14, "maxX": 40, "cluster": 0.25, "scale": [1.6, 2.4], "seed": 5 },
+    { "species": "pachira_aquatica_01", "fallback": "ph_palm", "count": 8, "band": "L2", "minX": 13, "maxX": 36, "cluster": 0.2, "seed": 6 }
+  ],
+  "masks": [
+    { "channel": "grass", "x": [-24, -7], "d": [8, 30], "value": 1, "feather": 3, "noise": 0.4 },
+    { "channel": "grass", "x": [6, 12], "side": "right", "value": 0.35, "feather": 2, "noise": 0.6 },
+    { "channel": "flowers", "x": [-18, -9], "d": [12, 24], "value": 0.6, "feather": 2, "noise": 0.5 },
+    { "channel": "debris", "x": [5.4, 9], "side": "both", "value": 0.5, "feather": 1, "noise": 0.5 }
+  ],
+  "emissive": [{ "group": "lamps", "color": [1, 0.75, 0.45], "intensity": 3, "skies": [] }],
+  "localLight": [1, 0.8, 0.6]
+}

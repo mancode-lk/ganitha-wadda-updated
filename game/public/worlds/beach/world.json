@@ -1,0 +1,3207 @@
+{
+ "version": 1,
+ "zone": "beach",
+ "skies": {
+  "main": "sky/main/sky.json",
+  "finale": "sky/finale/sky.json"
+ },
+ "lut": {
+  "main": "../../common/luts/golden-postcard.png",
+  "finale": "../../common/luts/sunset-glitter.png"
+ },
+ "loop": [
+  "b_r1_open",
+  "b_r2_dunes",
+  "b_r3_cove",
+  "b_s1_pier",
+  "b_r4_village",
+  "b_r5_cabanas",
+  "b_s2_fort",
+  "b_r6_grove",
+  "b_r7_lifeguard",
+  "b_r8_seawall",
+  "b_s3_lagoon"
+ ],
+ "chunkLength": 48,
+ "chunks": {
+  "b_r1_open": {
+   "id": "b_r1_open",
+   "theme": "R1 Open beach: the sandy boardwalk, wide dry sand to the sea on the right, dune grass and leaning palms on the left, driftwood, a lifebuoy post; the two offshore boats are anchored to this chunk",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/b_r1_open.glb",
+   "scatter": "chunks/b_r1_open.scatter.bin",
+   "scatterCount": 87,
+   "mask": "chunks/b_r1_open.mask.png",
+   "probes": {
+    "main": "lm/main/b_r1_open.probes.png",
+    "finale": "lm/finale/b_r1_open.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_r1_open.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.34375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_r1_open.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.6875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 11494,
+    "lod1": 1434
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 3,
+    "lod1": 3
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -3.318,
+    "yMax": 3.374
+   }
+  },
+  "b_r2_dunes": {
+   "id": "b_r2_dunes",
+   "theme": "R2 Dunes and palms: grassy dunes rising on the left with a leaning palm grove, two palms leaning over the sand toward the sea on the right",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/b_r2_dunes.glb",
+   "scatter": "chunks/b_r2_dunes.scatter.bin",
+   "scatterCount": 108,
+   "mask": "chunks/b_r2_dunes.mask.png",
+   "probes": {
+    "main": "lm/main/b_r2_dunes.probes.png",
+    "finale": "lm/finale/b_r2_dunes.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_r2_dunes.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.34375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_r2_dunes.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.6875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 11406,
+    "lod1": 1346
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 3,
+    "lod1": 3
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -3.276,
+    "yMax": 5.238
+   }
+  },
+  "b_r3_cove": {
+   "id": "b_r3_cove",
+   "theme": "R3 Rocky cove: granite boulders spilling from the sand into the surf on the right (spray at the rocks), a lateral sea marker, palms and dune grass on the left",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/b_r3_cove.glb",
+   "scatter": "chunks/b_r3_cove.scatter.bin",
+   "scatterCount": 75,
+   "mask": "chunks/b_r3_cove.mask.png",
+   "probes": {
+    "main": "lm/main/b_r3_cove.probes.png",
+    "finale": "lm/finale/b_r3_cove.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_r3_cove.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.3125,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_r3_cove.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.65625,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 11344,
+    "lod1": 1284
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 3,
+    "lod1": 3
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -3.31,
+    "yMax": 3.593
+   }
+  },
+  "b_s1_pier": {
+   "id": "b_s1_pier",
+   "theme": "S1 Wooden pier reaching 60 m out to sea on the right (x 6-66, d 18-22) with a thatched shelter on its T-head, stilt fishermen on their poles in the shallows beyond it (x >= 42), a fishermen's hut and a beached oruwa",
+   "setPiece": true,
+   "length": 48,
+   "glb": "chunks/b_s1_pier.glb",
+   "scatter": "chunks/b_s1_pier.scatter.bin",
+   "scatterCount": 61,
+   "mask": "chunks/b_s1_pier.mask.png",
+   "probes": {
+    "main": "lm/main/b_s1_pier.probes.png",
+    "finale": "lm/finale/b_s1_pier.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_s1_pier.ktx2",
+     "width": 1024,
+     "height": 512,
+     "scale": 0.375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_s1_pier.ktx2",
+     "width": 1024,
+     "height": 512,
+     "scale": 0.8125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 2048,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 14786,
+    "lod1": 2545
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 3,
+    "lod1": 3
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 66.1,
+    "yMin": -3.283,
+    "yMax": 5.1
+   }
+  },
+  "b_r4_village": {
+   "id": "b_r4_village",
+   "theme": "R4 Fishing-village edge: two beached oruwa outrigger canoes and nets drying on poles on the right, fishermen's huts with barrels and crates under the palms on the left",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/b_r4_village.glb",
+   "scatter": "chunks/b_r4_village.scatter.bin",
+   "scatterCount": 57,
+   "mask": "chunks/b_r4_village.mask.png",
+   "probes": {
+    "main": "lm/main/b_r4_village.probes.png",
+    "finale": "lm/finale/b_r4_village.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_r4_village.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_r4_village.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.75,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 12788,
+    "lod1": 1821
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 3,
+    "lod1": 3
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -3.256,
+    "yMax": 3.82
+   }
+  },
+  "b_r5_cabanas": {
+   "id": "b_r5_cabanas",
+   "theme": "R5 Cabanas and umbrellas: three thatched cabanas and a king-coconut stall on the left, thatched umbrellas on the sand to the right",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/b_r5_cabanas.glb",
+   "scatter": "chunks/b_r5_cabanas.scatter.bin",
+   "scatterCount": 71,
+   "mask": "chunks/b_r5_cabanas.mask.png",
+   "probes": {
+    "main": "lm/main/b_r5_cabanas.probes.png",
+    "finale": "lm/finale/b_r5_cabanas.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_r5_cabanas.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.34375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_r5_cabanas.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.8125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 12244,
+    "lod1": 1955
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 3,
+    "lod1": 3
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -3.261,
+    "yMax": 4.6
+   }
+  },
+  "b_s2_fort": {
+   "id": "b_s2_fort",
+   "theme": "S2 Fort-wall promenade: a coral-stone rampart with merlons along the left, a Galle-inspired gatehouse whose elliptical arch spans the boardwalk (piers at |x| >= 5.4 m, intrados >= 6.0 m), a short wall and round bastion on the beach side, an old round tower behind the rampart; no cannons",
+   "setPiece": true,
+   "length": 48,
+   "glb": "chunks/b_s2_fort.glb",
+   "scatter": "chunks/b_s2_fort.scatter.bin",
+   "scatterCount": 48,
+   "mask": "chunks/b_s2_fort.mask.png",
+   "probes": {
+    "main": "lm/main/b_s2_fort.probes.png",
+    "finale": "lm/finale/b_s2_fort.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_s2_fort.ktx2",
+     "width": 1024,
+     "height": 512,
+     "scale": 0.375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_s2_fort.ktx2",
+     "width": 1024,
+     "height": 512,
+     "scale": 0.8125,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 2048,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [
+    {
+     "d0": 21.5,
+     "d1": 27.5,
+     "minHeight": 5.6,
+     "kind": "arch",
+     "dipExposure": false
+    }
+   ],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 12238,
+    "lod1": 1568
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 3,
+    "lod1": 3
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -3.277,
+    "yMax": 10.9
+   }
+  },
+  "b_r6_grove": {
+   "id": "b_r6_grove",
+   "theme": "R6 Palm grove: a dense coconut grove on the left with shrubs and dune grass, a few palms leaning out over the sand on the right",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/b_r6_grove.glb",
+   "scatter": "chunks/b_r6_grove.scatter.bin",
+   "scatterCount": 104,
+   "mask": "chunks/b_r6_grove.mask.png",
+   "probes": {
+    "main": "lm/main/b_r6_grove.probes.png",
+    "finale": "lm/finale/b_r6_grove.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_r6_grove.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.28125,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_r6_grove.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.625,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 11300,
+    "lod1": 1240
+   },
+   "meshes": 2,
+   "draws": {
+    "lod0": 2,
+    "lod1": 2
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -3.249,
+    "yMax": 3.798
+   }
+  },
+  "b_r7_lifeguard": {
+   "id": "b_r7_lifeguard",
+   "theme": "R7 Lifeguard tower: a red-and-white lifeguard tower on the sand to the right facing the sea, lifebuoy posts beside the boardwalk, an umbrella, palms on the left",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/b_r7_lifeguard.glb",
+   "scatter": "chunks/b_r7_lifeguard.scatter.bin",
+   "scatterCount": 63,
+   "mask": "chunks/b_r7_lifeguard.mask.png",
+   "probes": {
+    "main": "lm/main/b_r7_lifeguard.probes.png",
+    "finale": "lm/finale/b_r7_lifeguard.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_r7_lifeguard.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_r7_lifeguard.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.75,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 11962,
+    "lod1": 1655
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 3,
+    "lod1": 3
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -3.275,
+    "yMax": 7.77
+   }
+  },
+  "b_r8_seawall": {
+   "id": "b_r8_seawall",
+   "theme": "R8 Sea-wall promenade: a coral-stone sea wall with sandstone coping along the right (x 9.6), a stone apron and rock armour down to the beach and the surf (spray), palms and grass on the left",
+   "setPiece": false,
+   "length": 48,
+   "glb": "chunks/b_r8_seawall.glb",
+   "scatter": "chunks/b_r8_seawall.scatter.bin",
+   "scatterCount": 62,
+   "mask": "chunks/b_r8_seawall.mask.png",
+   "probes": {
+    "main": "lm/main/b_r8_seawall.probes.png",
+    "finale": "lm/finale/b_r8_seawall.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_r8_seawall.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.34375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_r8_seawall.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.6875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 11598,
+    "lod1": 1538
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 3,
+    "lod1": 3
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -3.292,
+    "yMax": 3.29
+   }
+  },
+  "b_s3_lagoon": {
+   "id": "b_s3_lagoon",
+   "theme": "S3 Lagoon crossing: the boardwalk becomes a low timber bridge (pilings, cross beams, handrails at |x| 5.05, 0.95 m) over a calm lagoon that opens toward the sea behind a sand bar; an oruwa moored in the lagoon, palms on the higher ground",
+   "setPiece": true,
+   "length": 48,
+   "glb": "chunks/b_s3_lagoon.glb",
+   "scatter": "chunks/b_s3_lagoon.scatter.bin",
+   "scatterCount": 52,
+   "mask": "chunks/b_s3_lagoon.mask.png",
+   "probes": {
+    "main": "lm/main/b_s3_lagoon.probes.png",
+    "finale": "lm/finale/b_s3_lagoon.probes.png"
+   },
+   "lightmaps": {
+    "main": {
+     "url": "lm/main/b_s3_lagoon.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.34375,
+     "neutral": false,
+     "codec": "etc1s"
+    },
+    "finale": {
+     "url": "lm/finale/b_s3_lagoon.ktx2",
+     "width": 1024,
+     "height": 1024,
+     "scale": 0.6875,
+     "neutral": false,
+     "codec": "etc1s"
+    }
+   },
+   "atlas": {
+    "width": 1024,
+    "height": 1024,
+    "planar": {
+     "xMin": -14,
+     "xMax": 14,
+     "u0": 0,
+     "u1": 0.625
+    }
+   },
+   "overhead": [],
+   "emissive": [],
+   "water": [
+    0
+   ],
+   "localLight": [
+    1,
+    0.85,
+    0.65
+   ],
+   "tris": {
+    "lod0": 10257,
+    "lod1": 1619
+   },
+   "meshes": 3,
+   "draws": {
+    "lod0": 4,
+    "lod1": 3
+   },
+   "bounds": {
+    "xMin": -60,
+    "xMax": 60,
+    "yMin": -3.301,
+    "yMax": 3.407
+   }
+  }
+ },
+ "materials": {
+  "beach_sand": {
+   "color": [
+    0.43,
+    0.36,
+    0.26
+   ],
+   "roughness": 0.95,
+   "metalness": 0,
+   "tile": 3,
+   "textures": {
+    "albedo": "materials/coast_sand_01/albedo_rough.ktx2",
+    "nh": "materials/coast_sand_01/normal_height.ktx2"
+   },
+   "set": "materials/coast_sand_01/material.json",
+   "source": [
+    "coast_sand_01"
+   ]
+  },
+  "beach_trim": {
+   "color": [
+    0.32,
+    0.26,
+    0.2
+   ],
+   "roughness": 0.75,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {
+    "albedo": "tex/beach_trim/albedo.ktx2",
+    "normal": "tex/beach_trim/normal.ktx2",
+    "orm": "tex/beach_trim/orm.ktx2"
+   },
+   "set": null,
+   "source": [
+    "wood_floor_deck",
+    "coast_sand_01",
+    "weathered_planks",
+    "blue_painted_planks",
+    "thatch_roof_angled",
+    "white_sandstone_bricks",
+    "white_plaster_rough_01",
+    "coral_fort_wall_01",
+    "sandstone_blocks_05",
+    "Rope001",
+    "Net002A",
+    "custom"
+   ]
+  },
+  "dune_grass": {
+   "color": [
+    0.2,
+    0.19,
+    0.1
+   ],
+   "roughness": 0.92,
+   "metalness": 0,
+   "tile": 6,
+   "textures": {
+    "albedo": "tex/dune_grass/albedo.ktx2",
+    "normal": "tex/dune_grass/normal.ktx2"
+   },
+   "set": null,
+   "source": [
+    "aerial_grass_rock"
+   ]
+  },
+  "lamp": {
+   "color": [
+    0.95,
+    0.88,
+    0.62
+   ],
+   "roughness": 0.3,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {},
+   "set": null,
+   "source": [
+    "custom"
+   ],
+   "emissive": [
+    1,
+    0.86,
+    0.55
+   ],
+   "emissiveIntensity": 3
+  },
+  "palm_bark": {
+   "color": [
+    0.0935,
+    0.072,
+    0.0564
+   ],
+   "roughness": 0.85,
+   "metalness": 0,
+   "tile": 1.1,
+   "textures": {
+    "albedo": "../../common/materials/palm_bark/albedo_rough.ktx2",
+    "normal": "../../common/materials/palm_bark/normal.ktx2"
+   },
+   "set": "../../common/materials/palm_bark/material.json",
+   "source": [
+    "palm_bark"
+   ]
+  },
+  "palm_frond": {
+   "color": [
+    0.1,
+    0.17,
+    0.03
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "tile": 1,
+   "textures": {
+    "albedo": "tex/palm_frond/albedo.ktx2"
+   },
+   "set": null,
+   "source": [
+    "custom"
+   ]
+  },
+  "rock_wall": {
+   "color": [
+    0.12,
+    0.1,
+    0.08
+   ],
+   "roughness": 0.85,
+   "metalness": 0,
+   "tile": 8,
+   "textures": {
+    "albedo": "../../common/materials/rock_wall_10/albedo_rough.ktx2",
+    "normal": "../../common/materials/rock_wall_10/normal.ktx2"
+   },
+   "set": "../../common/materials/rock_wall_10/material.json",
+   "source": [
+    "rock_wall_10"
+   ]
+  },
+  "water": {
+   "color": [
+    0.05,
+    0.07,
+    0.06
+   ],
+   "roughness": 0.05,
+   "metalness": 0,
+   "tile": 4,
+   "textures": {},
+   "set": null,
+   "source": [
+    "custom"
+   ]
+  },
+  "wet_sand": {
+   "color": [
+    0.24,
+    0.2,
+    0.15
+   ],
+   "roughness": 0.55,
+   "metalness": 0,
+   "tile": 3,
+   "textures": {
+    "albedo": "materials/coast_sand_05/albedo_rough.ktx2",
+    "nh": "materials/coast_sand_05/normal_height.ktx2"
+   },
+   "set": "materials/coast_sand_05/material.json",
+   "source": [
+    "coast_sand_05"
+   ]
+  }
+ },
+ "species": [
+  {
+   "id": "grass_bermuda_01/grass_bermuda_01_clump_d",
+   "species": "grass_bermuda_01",
+   "variant": "grass_bermuda_01_clump_d",
+   "lods": [
+    {
+     "url": "species/grass_bermuda_01/grass_bermuda_01_lod0.glb",
+     "tris": 194
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.175,
+   "height": 0.138,
+   "placeholder": false,
+   "speciesJson": "species/grass_bermuda_01/species.json",
+   "source": "grass_bermuda_01"
+  },
+  {
+   "id": "grass_bermuda_01/grass_bermuda_01_clump_b",
+   "species": "grass_bermuda_01",
+   "variant": "grass_bermuda_01_clump_b",
+   "lods": [
+    {
+     "url": "species/grass_bermuda_01/grass_bermuda_01_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.159,
+   "height": 0.164,
+   "placeholder": false,
+   "speciesJson": "species/grass_bermuda_01/species.json",
+   "source": "grass_bermuda_01"
+  },
+  {
+   "id": "grass_bermuda_01/grass_bermuda_01_clump_c",
+   "species": "grass_bermuda_01",
+   "variant": "grass_bermuda_01_clump_c",
+   "lods": [
+    {
+     "url": "species/grass_bermuda_01/grass_bermuda_01_lod0.glb",
+     "tris": 182
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.141,
+   "height": 0.098,
+   "placeholder": false,
+   "speciesJson": "species/grass_bermuda_01/species.json",
+   "source": "grass_bermuda_01"
+  },
+  {
+   "id": "grass_bermuda_01/grass_bermuda_01_clump_a",
+   "species": "grass_bermuda_01",
+   "variant": "grass_bermuda_01_clump_a",
+   "lods": [
+    {
+     "url": "species/grass_bermuda_01/grass_bermuda_01_lod0.glb",
+     "tris": 196
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.164,
+   "height": 0.145,
+   "placeholder": false,
+   "speciesJson": "species/grass_bermuda_01/species.json",
+   "source": "grass_bermuda_01"
+  },
+  {
+   "id": "shrub_04/shrub_04_b",
+   "species": "shrub_04",
+   "variant": "shrub_04_b",
+   "lods": [
+    {
+     "url": "../../common/species/shrub_04/shrub_04_lod0.glb",
+     "tris": 3983
+    },
+    {
+     "url": "../../common/species/shrub_04/shrub_04_lod1.glb",
+     "tris": 984
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.159,
+   "height": 0.219,
+   "placeholder": false,
+   "speciesJson": "../../common/species/shrub_04/species.json",
+   "source": "shrub_04"
+  },
+  {
+   "id": "shrub_04/shrub_04_a",
+   "species": "shrub_04",
+   "variant": "shrub_04_a",
+   "lods": [
+    {
+     "url": "../../common/species/shrub_04/shrub_04_lod0.glb",
+     "tris": 3995
+    },
+    {
+     "url": "../../common/species/shrub_04/shrub_04_lod1.glb",
+     "tris": 976
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.135,
+   "height": 0.162,
+   "placeholder": false,
+   "speciesJson": "../../common/species/shrub_04/species.json",
+   "source": "shrub_04"
+  },
+  {
+   "id": "shrub_02/shrub_02_b",
+   "species": "shrub_02",
+   "variant": "shrub_02_b",
+   "lods": [
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod0.glb",
+     "tris": 5000
+    },
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod1.glb",
+     "tris": 1500
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.867,
+   "height": 1.506,
+   "placeholder": false,
+   "speciesJson": "../../common/species/shrub_02/species.json",
+   "source": "shrub_02"
+  },
+  {
+   "id": "shrub_02/shrub_02_a",
+   "species": "shrub_02",
+   "variant": "shrub_02_a",
+   "lods": [
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod0.glb",
+     "tris": 4999
+    },
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod1.glb",
+     "tris": 1498
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 0.995,
+   "height": 1.689,
+   "placeholder": false,
+   "speciesJson": "../../common/species/shrub_02/species.json",
+   "source": "shrub_02"
+  },
+  {
+   "id": "lambis_shell/lambis_shell",
+   "species": "lambis_shell",
+   "variant": "lambis_shell",
+   "lods": [
+    {
+     "url": "species/lambis_shell/lambis_shell_lod0.glb",
+     "tris": 300
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.07,
+   "height": 0.05,
+   "placeholder": false,
+   "speciesJson": "species/lambis_shell/species.json",
+   "source": "lambis_shell"
+  },
+  {
+   "id": "beach_palm_a",
+   "species": "beach_palm_a",
+   "variant": null,
+   "lods": [
+    {
+     "url": "models/beach_palm_a_lod0.glb",
+     "tris": 5360
+    },
+    {
+     "url": "models/beach_palm_a_lod1.glb",
+     "tris": 1528
+    }
+   ],
+   "impostorFrame": 0,
+   "wind": "palm",
+   "shadow": "layer2",
+   "radius": 8.402,
+   "height": 14.624,
+   "placeholder": false,
+   "speciesJson": null,
+   "source": "custom"
+  },
+  {
+   "id": "beach_palm_b",
+   "species": "beach_palm_b",
+   "variant": null,
+   "lods": [
+    {
+     "url": "models/beach_palm_b_lod0.glb",
+     "tris": 5330
+    },
+    {
+     "url": "models/beach_palm_b_lod1.glb",
+     "tris": 1440
+    }
+   ],
+   "impostorFrame": 1,
+   "wind": "palm",
+   "shadow": "layer2",
+   "radius": 10.791,
+   "height": 16.635,
+   "placeholder": false,
+   "speciesJson": null,
+   "source": "custom"
+  },
+  {
+   "id": "coconut_palm",
+   "species": "coconut_palm",
+   "variant": null,
+   "lods": [
+    {
+     "url": "models/coconut_palm_lod0.glb",
+     "tris": 5520
+    },
+    {
+     "url": "models/coconut_palm_lod1.glb",
+     "tris": 1528
+    }
+   ],
+   "impostorFrame": 2,
+   "wind": "palm",
+   "shadow": "layer2",
+   "radius": 6.529,
+   "height": 15.072,
+   "placeholder": false,
+   "speciesJson": null,
+   "source": "custom"
+  },
+  {
+   "id": "namaqualand_boulder_05/namaqualand_boulder_05",
+   "species": "namaqualand_boulder_05",
+   "variant": "namaqualand_boulder_05",
+   "lods": [
+    {
+     "url": "species/namaqualand_boulder_05/namaqualand_boulder_05_lod0.glb",
+     "tris": 2000
+    },
+    {
+     "url": "species/namaqualand_boulder_05/namaqualand_boulder_05_lod1.glb",
+     "tris": 600
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.693,
+   "height": 0.534,
+   "placeholder": false,
+   "speciesJson": "species/namaqualand_boulder_05/species.json",
+   "source": "namaqualand_boulder_05"
+  },
+  {
+   "id": "boulder_01/boulder_01",
+   "species": "boulder_01",
+   "variant": "boulder_01",
+   "lods": [
+    {
+     "url": "../../common/species/boulder_01/boulder_01_lod0.glb",
+     "tris": 2996
+    },
+    {
+     "url": "../../common/species/boulder_01/boulder_01_lod1.glb",
+     "tris": 800
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.99,
+   "height": 0.991,
+   "placeholder": false,
+   "speciesJson": "../../common/species/boulder_01/species.json",
+   "source": "boulder_01"
+  },
+  {
+   "id": "grass_medium_02/grass_medium_02_c",
+   "species": "grass_medium_02",
+   "variant": "grass_medium_02_c",
+   "lods": [
+    {
+     "url": "../../common/species/grass_medium_02/grass_medium_02_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.186,
+   "height": 0.23,
+   "placeholder": false,
+   "speciesJson": "../../common/species/grass_medium_02/species.json",
+   "source": "grass_medium_02"
+  },
+  {
+   "id": "grass_medium_02/grass_medium_02_b",
+   "species": "grass_medium_02",
+   "variant": "grass_medium_02_b",
+   "lods": [
+    {
+     "url": "../../common/species/grass_medium_02/grass_medium_02_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.119,
+   "height": 0.176,
+   "placeholder": false,
+   "speciesJson": "../../common/species/grass_medium_02/species.json",
+   "source": "grass_medium_02"
+  },
+  {
+   "id": "grass_medium_02/grass_medium_02_a",
+   "species": "grass_medium_02",
+   "variant": "grass_medium_02_a",
+   "lods": [
+    {
+     "url": "../../common/species/grass_medium_02/grass_medium_02_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.093,
+   "height": 0.155,
+   "placeholder": false,
+   "speciesJson": "../../common/species/grass_medium_02/species.json",
+   "source": "grass_medium_02"
+  },
+  {
+   "id": "grass_medium_02/grass_medium_02_d",
+   "species": "grass_medium_02",
+   "variant": "grass_medium_02_d",
+   "lods": [
+    {
+     "url": "../../common/species/grass_medium_02/grass_medium_02_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.19,
+   "height": 0.229,
+   "placeholder": false,
+   "speciesJson": "../../common/species/grass_medium_02/species.json",
+   "source": "grass_medium_02"
+  },
+  {
+   "id": "grass_medium_02/grass_medium_02_e",
+   "species": "grass_medium_02",
+   "variant": "grass_medium_02_e",
+   "lods": [
+    {
+     "url": "../../common/species/grass_medium_02/grass_medium_02_lod0.glb",
+     "tris": 250
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "grass",
+   "shadow": "none",
+   "radius": 0.233,
+   "height": 0.403,
+   "placeholder": false,
+   "speciesJson": "../../common/species/grass_medium_02/species.json",
+   "source": "grass_medium_02"
+  },
+  {
+   "id": "shrub_02/shrub_02_c",
+   "species": "shrub_02",
+   "variant": "shrub_02_c",
+   "lods": [
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod0.glb",
+     "tris": 5000
+    },
+    {
+     "url": "../../common/species/shrub_02/shrub_02_lod1.glb",
+     "tris": 1498
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "shrub",
+   "shadow": "none",
+   "radius": 1.325,
+   "height": 1.315,
+   "placeholder": false,
+   "speciesJson": "../../common/species/shrub_02/species.json",
+   "source": "shrub_02"
+  },
+  {
+   "id": "barrel_02/barrel_02",
+   "species": "barrel_02",
+   "variant": "barrel_02",
+   "lods": [
+    {
+     "url": "../../common/species/barrel_02/barrel_02_lod0.glb",
+     "tris": 1200
+    },
+    {
+     "url": "../../common/species/barrel_02/barrel_02_lod1.glb",
+     "tris": 616
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.48,
+   "height": 0.885,
+   "placeholder": false,
+   "speciesJson": "../../common/species/barrel_02/species.json",
+   "source": "Barrel_02"
+  },
+  {
+   "id": "namaqualand_boulder_04/namaqualand_boulder_04",
+   "species": "namaqualand_boulder_04",
+   "variant": "namaqualand_boulder_04",
+   "lods": [
+    {
+     "url": "species/namaqualand_boulder_04/namaqualand_boulder_04_lod0.glb",
+     "tris": 2999
+    },
+    {
+     "url": "species/namaqualand_boulder_04/namaqualand_boulder_04_lod1.glb",
+     "tris": 800
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 1.72,
+   "height": 1.896,
+   "placeholder": false,
+   "speciesJson": "species/namaqualand_boulder_04/species.json",
+   "source": "namaqualand_boulder_04"
+  },
+  {
+   "id": "lateral_sea_marker/lateral_sea_marker",
+   "species": "lateral_sea_marker",
+   "variant": "lateral_sea_marker",
+   "lods": [
+    {
+     "url": "species/lateral_sea_marker/lateral_sea_marker_lod0.glb",
+     "tris": 1494
+    },
+    {
+     "url": "species/lateral_sea_marker/lateral_sea_marker_lod1.glb",
+     "tris": 500
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 3.451,
+   "height": 6.828,
+   "placeholder": false,
+   "speciesJson": "species/lateral_sea_marker/species.json",
+   "source": "lateral_sea_marker"
+  },
+  {
+   "id": "wooden_crate_01/wooden_crate_01",
+   "species": "wooden_crate_01",
+   "variant": "wooden_crate_01",
+   "lods": [
+    {
+     "url": "../../common/species/wooden_crate_01/wooden_crate_01_lod0.glb",
+     "tris": 1500
+    },
+    {
+     "url": "../../common/species/wooden_crate_01/wooden_crate_01_lod1.glb",
+     "tris": 488
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.436,
+   "height": 0.349,
+   "placeholder": false,
+   "speciesJson": "../../common/species/wooden_crate_01/species.json",
+   "source": "wooden_crate_01"
+  },
+  {
+   "id": "modular_fort_01/modular_fort_01_tower_round",
+   "species": "modular_fort_01",
+   "variant": "modular_fort_01_tower_round",
+   "lods": [
+    {
+     "url": "species/modular_fort_01/modular_fort_01_lod0.glb",
+     "tris": 1669
+    },
+    {
+     "url": "species/modular_fort_01/modular_fort_01_lod1.glb",
+     "tris": 584
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 10.379,
+   "height": 13.408,
+   "placeholder": false,
+   "speciesJson": "species/modular_fort_01/species.json",
+   "source": "modular_fort_01"
+  },
+  {
+   "id": "lifebuoy/lifebuoy",
+   "species": "lifebuoy",
+   "variant": "lifebuoy",
+   "lods": [
+    {
+     "url": "species/lifebuoy/lifebuoy_lod0.glb",
+     "tris": 999
+    },
+    {
+     "url": "species/lifebuoy/lifebuoy_lod1.glb",
+     "tris": 298
+    }
+   ],
+   "impostorFrame": null,
+   "wind": "none",
+   "shadow": "none",
+   "radius": 0.434,
+   "height": 0.84,
+   "placeholder": false,
+   "speciesJson": "species/lifebuoy/species.json",
+   "source": "lifebuoy"
+  }
+ ],
+ "impostors": {
+  "albedo": "impostors/atlas_albedo.ktx2",
+  "normalDepth": "impostors/atlas_normal_depth.ktx2",
+  "meta": "impostors/atlas.json"
+ },
+ "farStrips": [
+  {
+   "id": "far0",
+   "glb": "far/far0.glb",
+   "scatter": "far/far0.scatter.bin",
+   "scatterCount": 23,
+   "length": 64,
+   "xInner": 40,
+   "xOuter": 160,
+   "tris": 960
+  },
+  {
+   "id": "far1",
+   "glb": "far/far1.glb",
+   "scatter": "far/far1.scatter.bin",
+   "scatterCount": 23,
+   "length": 64,
+   "xInner": 40,
+   "xOuter": 160,
+   "tris": 960
+  },
+  {
+   "id": "far2",
+   "glb": "far/far2.glb",
+   "scatter": "far/far2.scatter.bin",
+   "scatterCount": 25,
+   "length": 64,
+   "xInner": 40,
+   "xOuter": 160,
+   "tris": 960
+  }
+ ],
+ "backdrop": {
+  "main": {
+   "layers": [
+    {
+     "url": "backdrop/main_0.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 700,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    },
+    {
+     "url": "backdrop/main_1.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 900,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    }
+   ]
+  },
+  "finale": {
+   "layers": [
+    {
+     "url": "backdrop/finale_0.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 700,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    },
+    {
+     "url": "backdrop/finale_1.ktx2",
+     "width": 4096,
+     "height": 512,
+     "elMin": -8,
+     "elMax": 37,
+     "azimuthStart": -180,
+     "radius": 900,
+     "cameraY": 4.1,
+     "hazeBaked": true,
+     "projection": "central-cylindrical"
+    }
+   ]
+  }
+ },
+ "landmarks": [
+  {
+   "id": "lighthouse",
+   "url": "models/beach_lighthouse.glb",
+   "distance": 640,
+   "azimuth": 22,
+   "height": 60,
+   "approach": 0.45
+  }
+ ],
+ "movers": [
+  {
+   "chunk": "b_r1_open",
+   "asset": "beach_sailboat",
+   "url": "models/beach_sailboat.glb",
+   "path": [
+    [
+     112,
+     0.45,
+     330
+    ],
+    [
+     112,
+     0.45,
+     -378
+    ]
+   ],
+   "period": 95,
+   "phase": 0.1
+  },
+  {
+   "chunk": "b_r1_open",
+   "asset": "beach_oruwa_sail",
+   "url": "models/beach_oruwa_sail.glb",
+   "path": [
+    [
+     74,
+     0.4,
+     -378
+    ],
+    [
+     74,
+     0.4,
+     330
+    ]
+   ],
+   "period": 130,
+   "phase": 0.55
+  }
+ ],
+ "water": [
+  {
+   "chunk": "b_s3_lagoon",
+   "tag": "river",
+   "outline": [
+    [
+     -46,
+     -0.42,
+     -14.5
+    ],
+    [
+     -20,
+     -0.42,
+     -12.5
+    ],
+    [
+     0,
+     -0.42,
+     -12.5
+    ],
+    [
+     9.6,
+     -0.42,
+     -13.5
+    ],
+    [
+     10.6,
+     -0.42,
+     -24
+    ],
+    [
+     9.6,
+     -0.42,
+     -34.5
+    ],
+    [
+     0,
+     -0.42,
+     -35.5
+    ],
+    [
+     -20,
+     -0.42,
+     -35.5
+    ],
+    [
+     -46,
+     -0.42,
+     -33.5
+    ]
+   ],
+   "flow": [
+    1,
+    0,
+    0
+   ],
+   "level": -0.42,
+   "params": {
+    "speed": 0.05,
+    "depth": 0.9,
+    "kind": "lagoon"
+   }
+  }
+ ],
+ "life": {
+  "note": "Opaque block for WP10 (DESIGN 10.2 Life). Paths never enter the camera-to-gate volume (|x| <= 5.2 m, up to 5.5 m) while a question is active.",
+  "gulls": {
+   "count": 10,
+   "height": [
+    8,
+    26
+   ],
+   "glide": true
+  },
+  "crabs": {
+   "count": 6,
+   "x": [
+    5.4,
+    9
+   ],
+   "note": "scuttle on the sand beside the boardwalk edge, never on the deck"
+  },
+  "kites": {
+   "count": 3,
+   "x": [
+    -40,
+    -18
+   ],
+   "height": [
+    18,
+    34
+   ]
+  },
+  "spray": {
+   "chunks": [
+    "b_r3_cove",
+    "b_r8_seawall"
+   ],
+   "x": [
+    26,
+    34
+   ]
+  },
+  "boats": {
+   "movers": [
+    "beach_sailboat",
+    "beach_oruwa_sail"
+   ],
+   "bob": true
+  },
+  "footprints": {
+   "ring": 64,
+   "surface": "wet_sand",
+   "x": [
+    24,
+    30
+   ]
+  },
+  "motes": 120,
+  "glowStrength": 0.8,
+  "finale": "sunset glitter on the sea"
+ },
+ "windStrength": 0.7,
+ "grassPalette": {
+  "base": [
+   0.1,
+   0.11,
+   0.04
+  ],
+  "tip": [
+   0.44,
+   0.43,
+   0.18
+  ],
+  "dry": [
+   0.58,
+   0.49,
+   0.26
+  ]
+ },
+ "gateSkin": "driftwood-rope",
+ "obstacleSkin": "beach",
+ "lightmapLayout": {
+  "width": 1024,
+  "height": 1024,
+  "planar": {
+   "xMin": -14,
+   "xMax": 14,
+   "u0": 0,
+   "u1": 0.625
+  },
+  "islands": {
+   "u0": 0.625,
+   "u1": 1
+  },
+  "density": {
+   "planar": 22,
+   "terrain": 4,
+   "structures": 16
+  },
+  "marginPx": 4
+ },
+ "probeGrid": {
+  "width": 9,
+  "height": 96,
+  "x0": -8,
+  "dx": 2,
+  "d0": 0.25,
+  "dd": 0.5,
+  "y": 1.2
+ },
+ "maskGrid": {
+  "width": 64,
+  "height": 128,
+  "xMin": -24,
+  "xMax": 24
+ },
+ "lightmapOpenSky": {
+  "main": 0.4504,
+  "finale": 1.226
+ },
+ "probeBounceScale": 0.25,
+ "probeLocalScale": 1,
+ "budgets": {
+  "limitBytes": 19922944,
+  "totalBytes": 16694900,
+  "items": {
+   "2 skies (band, panorama, IBL, fog sky, JSON)": 4698956,
+   "LUTs": 0,
+   "Lightmaps": 3567911,
+   "Probe strips, masks, scatter data": 123173,
+   "World-only materials": 3550765,
+   "Geometry": 2052212,
+   "Foliage and impostor atlases": 2294536,
+   "Backdrop strips": 167146,
+   "Shore distance fields": 154572
+  }
+ },
+ "sources": [
+  "Barrel_02",
+  "Net002A",
+  "Rope001",
+  "aerial_grass_rock",
+  "blue_painted_planks",
+  "boulder_01",
+  "coast_sand_01",
+  "coast_sand_05",
+  "coral_fort_wall_01",
+  "custom",
+  "grass_bermuda_01",
+  "grass_medium_02",
+  "lambis_shell",
+  "lateral_sea_marker",
+  "lifebuoy",
+  "modular_fort_01",
+  "namaqualand_boulder_04",
+  "namaqualand_boulder_05",
+  "palm_bark",
+  "qwantani_late_afternoon_puresky",
+  "qwantani_sunset_puresky",
+  "rock_wall_10",
+  "sandstone_blocks_05",
+  "shrub_02",
+  "shrub_04",
+  "thatch_roof_angled",
+  "weathered_planks",
+  "white_plaster_rough_01",
+  "white_sandstone_bricks",
+  "wood_floor_deck",
+  "wooden_crate_01"
+ ],
+ "generator": {
+  "script": "scripts/assets/pack-world.mjs",
+  "version": 1,
+  "date": "2026-12-01",
+  "neutral": false,
+  "lightmapQuality": 225,
+  "lightmapQualityFinale": 200,
+  "lightmapMax": 1024
+ },
+ "ocean": {
+  "shoreX": 24,
+  "side": 1,
+  "level": [
+   0.05,
+   0.55
+  ],
+  "shore": {
+   "chunkLength": 48,
+   "nearLevel": 0.05,
+   "samples": [
+    {
+     "chunk": "b_r1_open",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.909,
+      18.917,
+      18.931,
+      18.949,
+      18.972,
+      18.999,
+      19.03,
+      19.066,
+      19.105,
+      19.147,
+      19.192,
+      19.241,
+      19.291,
+      19.343,
+      19.396,
+      19.449,
+      19.502,
+      19.552,
+      19.598,
+      19.64,
+      19.675,
+      19.701,
+      19.719,
+      19.725,
+      19.719,
+      19.701,
+      19.675,
+      19.64,
+      19.598,
+      19.552,
+      19.502,
+      19.449,
+      19.396,
+      19.343,
+      19.291,
+      19.241,
+      19.192,
+      19.147,
+      19.105,
+      19.066,
+      19.03,
+      18.999,
+      18.972,
+      18.949,
+      18.931,
+      18.917,
+      18.909,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_r1_open.png",
+      "x": [
+       6,
+       32
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    },
+    {
+     "chunk": "b_r2_dunes",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_r2_dunes.png",
+      "x": [
+       6,
+       31
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    },
+    {
+     "chunk": "b_r3_cove",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.888,
+      18.838,
+      18.765,
+      18.677,
+      18.582,
+      18.487,
+      18.396,
+      18.31,
+      18.233,
+      18.164,
+      18.104,
+      18.052,
+      18.008,
+      17.928,
+      17.857,
+      17.807,
+      17.776,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.765,
+      17.779,
+      17.818,
+      17.882,
+      17.972,
+      18.034,
+      18.09,
+      18.156,
+      18.233,
+      18.321,
+      18.418,
+      18.522,
+      18.63,
+      18.733,
+      18.822,
+      18.883,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_r3_cove.png",
+      "x": [
+       5,
+       31
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    },
+    {
+     "chunk": "b_s1_pier",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.909,
+      18.915,
+      18.926,
+      18.94,
+      18.958,
+      18.979,
+      19.002,
+      19.028,
+      19.055,
+      19.084,
+      19.114,
+      19.144,
+      19.173,
+      19.202,
+      19.228,
+      19.252,
+      19.273,
+      19.288,
+      19.298,
+      19.302,
+      19.3,
+      19.295,
+      19.286,
+      19.275,
+      19.262,
+      19.246,
+      19.228,
+      19.21,
+      19.19,
+      19.169,
+      19.148,
+      19.126,
+      19.105,
+      19.084,
+      19.063,
+      19.043,
+      19.024,
+      19.006,
+      18.988,
+      18.973,
+      18.958,
+      18.945,
+      18.934,
+      18.924,
+      18.917,
+      18.911,
+      18.908,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_s1_pier.png",
+      "x": [
+       6,
+       32
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    },
+    {
+     "chunk": "b_r4_village",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.91,
+      18.92,
+      18.937,
+      18.96,
+      18.988,
+      19.022,
+      19.062,
+      19.107,
+      19.158,
+      19.213,
+      19.273,
+      19.338,
+      19.406,
+      19.478,
+      19.552,
+      19.627,
+      19.702,
+      19.774,
+      19.843,
+      19.905,
+      19.957,
+      19.998,
+      20.008,
+      20.011,
+      20.008,
+      19.998,
+      19.957,
+      19.905,
+      19.843,
+      19.774,
+      19.702,
+      19.627,
+      19.552,
+      19.478,
+      19.406,
+      19.338,
+      19.273,
+      19.213,
+      19.158,
+      19.107,
+      19.062,
+      19.022,
+      18.988,
+      18.96,
+      18.937,
+      18.92,
+      18.91,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_r4_village.png",
+      "x": [
+       6,
+       33
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    },
+    {
+     "chunk": "b_r5_cabanas",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.908,
+      18.914,
+      18.924,
+      18.937,
+      18.954,
+      18.973,
+      18.995,
+      19.02,
+      19.047,
+      19.076,
+      19.107,
+      19.14,
+      19.173,
+      19.207,
+      19.242,
+      19.276,
+      19.308,
+      19.339,
+      19.368,
+      19.393,
+      19.414,
+      19.43,
+      19.441,
+      19.444,
+      19.441,
+      19.43,
+      19.414,
+      19.393,
+      19.368,
+      19.339,
+      19.308,
+      19.276,
+      19.242,
+      19.207,
+      19.173,
+      19.14,
+      19.107,
+      19.076,
+      19.047,
+      19.02,
+      18.995,
+      18.973,
+      18.954,
+      18.937,
+      18.924,
+      18.914,
+      18.908,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_r5_cabanas.png",
+      "x": [
+       6,
+       32
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    },
+    {
+     "chunk": "b_s2_fort",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.947,
+      19.064,
+      19.256,
+      19.529,
+      19.881,
+      20.092,
+      20.196,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.237,
+      20.196,
+      20.092,
+      19.881,
+      19.529,
+      19.256,
+      19.064,
+      18.947,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_s2_fort.png",
+      "x": [
+       6,
+       33
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    },
+    {
+     "chunk": "b_r6_grove",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.904,
+      18.899,
+      18.89,
+      18.878,
+      18.864,
+      18.848,
+      18.83,
+      18.812,
+      18.792,
+      18.772,
+      18.752,
+      18.733,
+      18.713,
+      18.695,
+      18.677,
+      18.661,
+      18.646,
+      18.632,
+      18.62,
+      18.61,
+      18.602,
+      18.596,
+      18.592,
+      18.591,
+      18.592,
+      18.596,
+      18.602,
+      18.61,
+      18.62,
+      18.632,
+      18.646,
+      18.661,
+      18.677,
+      18.695,
+      18.713,
+      18.733,
+      18.752,
+      18.772,
+      18.792,
+      18.812,
+      18.83,
+      18.848,
+      18.864,
+      18.878,
+      18.89,
+      18.899,
+      18.904,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_r6_grove.png",
+      "x": [
+       6,
+       31
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    },
+    {
+     "chunk": "b_r7_lifeguard",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.91,
+      18.921,
+      18.94,
+      18.964,
+      18.996,
+      19.033,
+      19.077,
+      19.127,
+      19.183,
+      19.245,
+      19.313,
+      19.386,
+      19.464,
+      19.546,
+      19.632,
+      19.719,
+      19.807,
+      19.893,
+      19.974,
+      20.016,
+      20.036,
+      20.051,
+      20.06,
+      20.064,
+      20.06,
+      20.051,
+      20.036,
+      20.016,
+      19.974,
+      19.893,
+      19.807,
+      19.719,
+      19.632,
+      19.546,
+      19.464,
+      19.386,
+      19.313,
+      19.245,
+      19.183,
+      19.127,
+      19.077,
+      19.033,
+      18.996,
+      18.964,
+      18.94,
+      18.921,
+      18.91,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_r7_lifeguard.png",
+      "x": [
+       6,
+       33
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    },
+    {
+     "chunk": "b_r8_seawall",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.269,
+      16.804,
+      16.199,
+      15.534,
+      15.171,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.117,
+      15.171,
+      15.534,
+      16.199,
+      16.804,
+      18.269,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_r8_seawall.png",
+      "x": [
+       3,
+       31
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    },
+    {
+     "chunk": "b_s3_lagoon",
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "x": [
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906,
+      18.906
+     ],
+     "field": {
+      "url": "shore/b_s3_lagoon.png",
+      "x": [
+       6,
+       31
+      ],
+      "d": [
+       0,
+       48
+      ],
+      "distanceMetres": [
+       -12,
+       12
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

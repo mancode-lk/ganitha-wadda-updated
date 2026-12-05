@@ -1,0 +1,71 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "footDust",
+ "class": "footstep",
+ "durationS": 0.7,
+ "notes": "Footsteps, Jungle and Tea Hills (§15): two small dust puffs kicked back per step (<= 40 live).",
+ "budget": 2,
+ "emitters": [
+  {
+   "name": "puff",
+   "blend": "alpha",
+   "cells": [
+    0,
+    7
+   ],
+   "frameMode": "random",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    2,
+    2
+   ],
+   "shape": {
+    "type": "disc",
+    "radius": 0.08
+   },
+   "offset": [
+    0,
+    0.08,
+    0.05
+   ],
+   "dir": [
+    0,
+    0.5,
+    1
+   ],
+   "lifeS": [
+    0.4,
+    0.65
+   ],
+   "speedMps": [
+    0.6,
+    1.2
+   ],
+   "drag": 3,
+   "sizeM": [
+    0.16,
+    0.26
+   ],
+   "sizeEnd": 2.2,
+   "rotationDeg": [
+    0,
+    360
+   ],
+   "colors": [
+    "#B79C7E"
+   ],
+   "alpha": [
+    0.45,
+    0
+   ],
+   "fade": [
+    0.05,
+    0.25
+   ],
+   "inherit": 0.35,
+   "soft": true
+  }
+ ]
+}

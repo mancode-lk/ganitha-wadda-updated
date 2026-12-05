@@ -1,0 +1,149 @@
+{
+ "id": "namaqualand_boulder_04",
+ "kind": "rock",
+ "world": "beach",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "namaqualand_boulder_04",
+  "url": "https://polyhaven.com/a/namaqualand_boulder_04",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/namaqualand_boulder_04/namaqualand_boulder_04_1k.gltf",
+   "polyhaven/namaqualand_boulder_04/textures/namaqualand_boulder_04_arm_1k.jpg",
+   "polyhaven/namaqualand_boulder_04/textures/namaqualand_boulder_04_diff_1k.jpg",
+   "polyhaven/namaqualand_boulder_04/textures/namaqualand_boulder_04_nor_gl_1k.jpg",
+   "polyhaven/namaqualand_boulder_04/namaqualand_boulder_04.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  2.5
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "namaqualand_boulder_04_lod0.glb",
+   "bytes": 35856,
+   "tris": 2999,
+   "maxTrisPerVariant": 2999,
+   "target": 3000
+  },
+  {
+   "level": 1,
+   "file": "namaqualand_boulder_04_lod1.glb",
+   "bytes": 15244,
+   "tris": 800,
+   "maxTrisPerVariant": 800,
+   "target": 800
+  }
+ ],
+ "variants": [
+  {
+   "name": "namaqualand_boulder_04",
+   "bounds": {
+    "min": [
+     -1.336,
+     -0.029,
+     -1.031
+    ],
+    "max": [
+     1.182,
+     1.867,
+     1.456
+    ],
+    "center": [
+     -0.077,
+     0.919,
+     0.212
+    ],
+    "radius": 1.72,
+    "radiusXZ": 1.465,
+    "height": 1.896
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "namaqualand_boulder_04",
+    "tris": 2999,
+    "verts": 2927,
+    "target": 3000
+   },
+   "lod1": {
+    "mesh": "namaqualand_boulder_04",
+    "tris": 800,
+    "verts": 1082,
+    "target": 800
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "boulder_04",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.859,
+   "textures": {
+    "albedo": "namaqualand_boulder_04_boulder_albedo.ktx2",
+    "normal": "namaqualand_boulder_04_boulder_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "namaqualand_boulder_04_boulder_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    1024,
+    1024
+   ],
+   "mips": 11,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.859 (material roughnessFactor)",
+   "bytes": 224319
+  },
+  {
+   "file": "namaqualand_boulder_04_boulder_normal.ktx2",
+   "role": "normal",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 99633
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   17.2
+  ],
+  "lod1": [
+   17.2,
+   60.2
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

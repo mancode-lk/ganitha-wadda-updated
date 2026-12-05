@@ -1,0 +1,135 @@
+{
+  "schema": "ganitha.material/1",
+  "generator": "scripts/assets/textures.mjs",
+  "generatorVersion": 4,
+  "built": "2026-11-29",
+  "id": "palm_bark",
+  "world": "shared",
+  "class": "bark",
+  "classLabel": "Bark and culms",
+  "family": "WorldMaterial",
+  "use": "Coconut, areca and kitul palm trunks (Jungle, Beach). Chosen over palm_tree_bark; confirm at lookdev",
+  "priority": 0.35,
+  "trackLayer": false,
+  "alphaMode": "OPAQUE",
+  "doubleSided": false,
+  "tiling": {
+    "metres": [
+      1.3,
+      1.3
+    ],
+    "note": "World metres per texture repeat (estimate; confirm at lookdev). Terrain and track layers use 2 m (§8.5); kit materials include the 1.3x kid scale (§9.1)."
+  },
+  "uvConvention": "KTX2 is uploaded with flipY = false: texel row 0 is the top of the image (glTF convention, v = 0 at the top).",
+  "normalConvention": "OpenGL (+Y towards the top of the image), as a glTF normalTexture. With flipY = false and the derivative tangent frame use normalScale (1, -1) like GLTFLoader; with glTF vertex tangents use (1, 1).",
+  "maps": {
+    "albedoRough": {
+      "file": "albedo_rough.ktx2",
+      "width": 512,
+      "height": 512,
+      "levels": 10,
+      "bytes": 70486,
+      "encoding": "ETC1S",
+      "settings": {
+        "qualityLevel": 160,
+        "compressionLevel": 2,
+        "supercompression": "BasisLZ"
+      },
+      "colorSpace": "srgb",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "base colour (sRGB), texture AO pre-multiplied by factors.aoInAlbedo",
+        "a": "roughness (linear, perceptual roughness as authored)"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 349552,
+        "high": 349552,
+        "ultra": 349552
+      },
+      "verify": {
+        "psnrRGB": 37.25,
+        "psnrA": 46.68
+      }
+    },
+    "normal": {
+      "file": "normal.ktx2",
+      "width": 512,
+      "height": 512,
+      "levels": 10,
+      "bytes": 308775,
+      "encoding": "UASTC",
+      "settings": {
+        "uastcLevel": 1,
+        "rdo": 1,
+        "supercompression": "zstd 19",
+        "normalMapMode": true,
+        "mipRenormalize": true
+      },
+      "colorSpace": "linear",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "tangent-space normal XYZ, OpenGL convention (+Y towards the top of the image), n = rgb * 2 - 1"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 349552,
+        "high": 349552,
+        "ultra": 349552
+      },
+      "verify": {
+        "meanDeg": 3.07,
+        "p95Deg": 6.63
+      }
+    }
+  },
+  "factors": {
+    "normalStrength": 1,
+    "roughness": 1,
+    "metalness": 0,
+    "aoInAlbedo": 0.5
+  },
+  "tierMaxSize": {
+    "low": 512,
+    "medium": 1024,
+    "high": 1024,
+    "ultra": 1024
+  },
+  "stats": {
+    "albedoMeanLinear": [
+      0.0935,
+      0.072,
+      0.0564
+    ],
+    "roughnessMean": 0.93,
+    "roughnessMedian": 0.929,
+    "metalnessMax": 0.067,
+    "metalFraction": 0,
+    "opaqueFraction": 1,
+    "albedoMeanSrgb": "#564c43"
+  },
+  "notes": [],
+  "source": {
+    "site": "Poly Haven",
+    "page": "https://polyhaven.com/a/palm_bark",
+    "license": "CC0 1.0 Universal (public domain)",
+    "ledger": [
+      "polyhaven\\palm_bark\\palm_bark_nor_gl_1k.jpg",
+      "polyhaven\\palm_bark\\palm_bark_diff_1k.jpg",
+      "polyhaven\\palm_bark\\palm_bark_arm_1k.jpg"
+    ],
+    "resolution": "1024x1024"
+  }
+}

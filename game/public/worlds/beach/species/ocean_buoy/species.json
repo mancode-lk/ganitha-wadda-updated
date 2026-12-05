@@ -1,0 +1,150 @@
+{
+ "id": "ocean_buoy",
+ "kind": "prop",
+ "world": "beach",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "ocean_buoy",
+  "url": "https://polyhaven.com/a/ocean_buoy",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/ocean_buoy/ocean_buoy_1k.gltf",
+   "polyhaven/ocean_buoy/textures/ocean_buoy_emission_1k.jpg",
+   "polyhaven/ocean_buoy/textures/ocean_buoy_nor_gl_1k.jpg",
+   "polyhaven/ocean_buoy/textures/ocean_buoy_diff_1k.jpg",
+   "polyhaven/ocean_buoy/textures/ocean_buoy_arm_1k.jpg",
+   "polyhaven/ocean_buoy/ocean_buoy.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "ocean_buoy_lod0.glb",
+   "bytes": 21944,
+   "tris": 1500,
+   "maxTrisPerVariant": 1500,
+   "target": 1500
+  },
+  {
+   "level": 1,
+   "file": "ocean_buoy_lod1.glb",
+   "bytes": 10300,
+   "tris": 491,
+   "maxTrisPerVariant": 491,
+   "target": 500
+  }
+ ],
+ "variants": [
+  {
+   "name": "ocean_buoy",
+   "bounds": {
+    "min": [
+     -0.469,
+     -0.803,
+     -0.473
+    ],
+    "max": [
+     0.587,
+     1.847,
+     0.47
+    ],
+    "center": [
+     0.059,
+     0.522,
+     -0.002
+    ],
+    "radius": 1.354,
+    "radiusXZ": 0.587,
+    "height": 2.65
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "ocean_buoy",
+    "tris": 1500,
+    "verts": 1777,
+    "target": 1500
+   },
+   "lod1": {
+    "mesh": "ocean_buoy",
+    "tris": 491,
+    "verts": 644,
+    "target": 500
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "buoy",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.461,
+   "textures": {
+    "albedo": "ocean_buoy_buoy_albedo.ktx2",
+    "normal": "ocean_buoy_buoy_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "ocean_buoy_buoy_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.461 (material roughnessFactor)",
+   "bytes": 77890
+  },
+  {
+   "file": "ocean_buoy_buoy_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 19084
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   13.5
+  ],
+  "lod1": [
+   13.5,
+   47.4
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

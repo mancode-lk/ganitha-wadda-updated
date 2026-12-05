@@ -1,0 +1,535 @@
+{
+ "schema": "ganitha.sky/1",
+ "zone": "space",
+ "slot": "main",
+ "levels": [
+  41,
+  50
+ ],
+ "timeOfDay": {
+  "id": "deep-space",
+  "label": "Deep space"
+ },
+ "grade": {
+  "id": "deep-space",
+  "name": "Deep space"
+ },
+ "source": {
+  "kind": "custom-blender",
+  "id": "ganitha_nebula",
+  "script": "mobile/scripts/blender/nebula.py",
+  "license": "original work (procedural, no imagery)",
+  "render": {
+   "generator": "mobile/scripts/blender/nebula.py",
+   "blender": "4.5.9 LTS",
+   "device": "CUDA",
+   "seed": 20261129,
+   "starFloor": 0,
+   "frame": "three.js world; Blender (X, Y, Z) = (x, -z, y)",
+   "keyStar": {
+    "azimuthDeg": -50,
+    "elevationDeg": 25,
+    "dirThree": [
+     -0.6942720440148838,
+     0.42261826174069944,
+     -0.5825634160695854
+    ],
+    "color": [
+     0.93,
+     0.96,
+     1
+    ],
+    "irradiance": [
+     3.534,
+     3.6479999999999997,
+     3.8
+    ],
+    "note": "not rendered into the textures; the runtime draws the disc"
+   },
+   "galaxy": {
+    "throughThree": [
+     [
+      0.9727892058317134,
+      -0.10452846326765347,
+      -0.20677272882130054
+     ],
+     [
+      -0.21486551488510403,
+      0.9271838545667874,
+      -0.3068597568007795
+     ]
+    ]
+   },
+   "planets": {
+    "iceWorld": {
+     "azimuthDeg": 24,
+     "elevationDeg": 15,
+     "angularRadiusDeg": 6.2,
+     "rim": "cyan, lit limb"
+    },
+    "moon": {
+     "azimuthDeg": 50,
+     "elevationDeg": 25.5,
+     "angularRadiusDeg": 3
+    }
+   },
+   "clouds": [
+    {
+     "az": 40,
+     "el": 20,
+     "radius": 30,
+     "hue": 0.85,
+     "gain": 1
+    },
+    {
+     "az": -28,
+     "el": 10,
+     "radius": 24,
+     "hue": 0.3,
+     "gain": 0.75
+    },
+    {
+     "az": -118,
+     "el": 18,
+     "radius": 32,
+     "hue": 0.25,
+     "gain": 0.8
+    },
+    {
+     "az": 150,
+     "el": 48,
+     "radius": 22,
+     "hue": 0.6,
+     "gain": 0.6
+    }
+   ],
+   "renders": {
+    "band": {
+     "size": [
+      5632,
+      1792
+     ],
+     "samples": 32,
+     "seconds": 54
+    },
+    "pano": {
+     "size": [
+      6144,
+      1536
+     ],
+     "samples": 32,
+     "seconds": 51
+    },
+    "ibl": {
+     "size": [
+      1024,
+      512
+     ],
+     "samples": 64,
+     "seconds": 5.9
+    }
+   },
+   "shell": {
+    "inner": 24,
+    "outer": 40
+   },
+   "imagery": "none (procedural only)"
+  }
+ },
+ "frame": "three.js world: +x right, +y up, -z = run direction. Azimuth from -z, + to the right. Rotation is baked into every file: scene.environmentRotation and backgroundRotation stay 0.",
+ "units": "Linear sRGB (Rec.709) radiance in calibrated units = source HDR x calibration.scale. three.js physically-correct lights: a DirectionalLight with color x intensity = irradiance.",
+ "sun": {
+  "dir": [
+   -0.694272,
+   0.422618,
+   -0.582563
+  ],
+  "azimuthDeg": -50,
+  "elevationDeg": 25,
+  "target": {
+   "azimuthDeg": -50,
+   "elevation": 25
+  },
+  "color": [
+   0.93,
+   0.96,
+   1
+  ],
+  "intensity": 3.94139,
+  "irradiance": [
+   3.6655,
+   3.78374,
+   3.94139
+  ],
+  "disc": {
+   "visible": true,
+   "radiusDeg": 0.27,
+   "limbDarkeningU": 0.6,
+   "radianceMean": [
+    52541.3,
+    54236.2,
+    56496
+   ],
+   "note": "Mean radiance over the 0.27° disc so that disc + glow re-create the inpainted sun. With limb darkening I(mu) = 1 - 0.6(1 - mu), multiply the centre by 1/0.8."
+  },
+  "glow": {
+   "power": 512,
+   "intensity": 0,
+   "fitRelErr": 0,
+   "formula": "sky += sun.color * glow.intensity * pow(max(dot(V, sun.dir), 0), glow.power)"
+  },
+  "detection": {
+   "method": "key star placed by nebula.py (not rendered into the textures; the runtime draws the disc)",
+   "azimuthDeg": -50,
+   "elevationDeg": 25
+  }
+ },
+ "exposure": {
+  "ev": -0.1,
+  "multiplier": 0.933033,
+  "auto": false,
+  "use": "renderer.toneMappingExposure (Composer: the effect pass exposure) = multiplier, with NeutralToneMapping. Gate cards are never exposed.",
+  "tunnel": {
+   "deltaEV": -0.7,
+   "enterSeconds": 0.3,
+   "exitSeconds": 0.6,
+   "gateCardsAffected": false
+  }
+ },
+ "calibration": {
+  "scale": 1.03721,
+  "method": "card",
+  "reason": "key star placed by nebula.py is the key light: design grey-card rule",
+  "rule": "18 % grey card facing the sun, lit by sun.irradiance + environment.intensity x IBL, maps to 0.46 sRGB (luminance) after Neutral tone mapping at EV 0 (DESIGN.md §6.2 step 1). exposure.ev is the per-sky artistic offset on top.",
+  "cardSrgbAtEV0": 0.46,
+  "cardSrgbAtSkyEV": 0.442,
+  "cardRGB8AtSkyEV": [
+   111,
+   113,
+   116
+  ],
+  "cardRuleScale": 1.03721,
+  "referenceScale": null,
+  "referenceOffsetEV": null,
+  "sunFractionOfCard": 0.9869
+ },
+ "environment": {
+  "file": "ibl.hdr",
+  "width": 512,
+  "height": 256,
+  "format": "Radiance RGBE (RLE), equirect, three.js equirectUv convention, top row = zenith; load with HDRLoader (HalfFloatType) and PMREMGenerator.fromEquirectangular",
+  "intensity": 0.5,
+  "pmremSize": {
+   "low": 128,
+   "medium": 128,
+   "high": 256,
+   "ultra": 256
+  },
+  "rotation": 0,
+  "sunRemoved": true,
+  "groundBelowDeg": -2,
+  "groundAlbedo": [
+   0.065,
+   0.062,
+   0.058
+  ],
+  "groundAlbedoName": "dark regolith",
+  "groundRadiance": [
+   0.034653,
+   0.0327488,
+   0.0339763
+  ]
+ },
+ "sh9": {
+  "convention": "three.js SphericalHarmonics3: order [L00, L1-1 (y), L10 (z), L11 (x), L2-2 (xy), L2-1 (yz), L20 (3z^2-1), L21 (xz), L22 (x^2-y^2)], radiance coefficients (not pre-convolved) in calibrated units, world frame. Evaluate with shGetIrradianceAt / getIrradianceAt. Multiply by environment.intensity like the PMREM.",
+  "coefficients": [
+   [
+    0.141188,
+    0.094283,
+    0.16994
+   ],
+   [
+    0.00839294,
+    -0.0209052,
+    0.0329948
+   ],
+   [
+    -0.0292898,
+    -0.0131586,
+    -0.0288882
+   ],
+   [
+    0.00415646,
+    0.000167813,
+    -0.0137241
+   ],
+   [
+    0.00127412,
+    -0.00137519,
+    -0.0150839
+   ],
+   [
+    -0.0171207,
+    -0.00944633,
+    -0.0178922
+   ],
+   [
+    0.00410892,
+    -0.00192481,
+    -0.0114999
+   ],
+   [
+    -0.0361264,
+    -0.0163087,
+    -0.0425888
+   ],
+   [
+    0.017958,
+    0.0067059,
+    0.0295703
+   ]
+  ]
+ },
+ "irradiance": {
+  "up": [
+   0.124991,
+   0.0597629,
+   0.174532
+  ],
+  "upDirect": [
+   0.125749,
+   0.0603302,
+   0.174638
+  ],
+  "horizonMean": [
+   0.0457222,
+   0.0196553,
+   0.0640193
+  ]
+ },
+ "lightmapFallback": {
+  "encoding": "rgb = sqrt(E/2), E = 2 c^2 * uLmScale (uLmScale = 1); a = 1 (§5.2 neutral fallback)",
+  "E": [
+   0.124991,
+   0.0597629,
+   0.174532
+  ],
+  "rgb": [
+   0.25,
+   0.1729,
+   0.2954
+  ],
+  "rgb8": [
+   64,
+   44,
+   75
+  ],
+  "alpha": 1
+ },
+ "fog": {
+  "file": "fogsky.hdr",
+  "width": 64,
+  "height": 32,
+  "format": "Radiance RGBE (flat), equirect, three.js equirectUv convention, top row = zenith; HDRLoader (HalfFloatType), LinearFilter, sample with textureLod(uFogSky, equirectUv(V), 0.0)",
+  "blurSigmaDeg": 8,
+  "belowHorizon": "the horizon colour (+1° elevation) of each azimuth is carried down, so terrain below the horizon fogs to haze, not to ground",
+  "skyExposure": 1,
+  "start": 8,
+  "density": 0.0015,
+  "falloff": 0,
+  "baseY": null,
+  "mieStrength": 0.2,
+  "miePower": 16,
+  "world": {
+   "scale": 1,
+   "clamp": 1
+  },
+  "gameplay": {
+   "scale": 0.55,
+   "clamp": 0.35
+  },
+  "cards": "no fog",
+  "horizonColor": [
+   0.0486816,
+   0.021234,
+   0.0670977
+  ],
+  "character": "Depth cue only"
+ },
+ "band": {
+  "file": "band.ktx2",
+  "width": 2816,
+  "height": 896,
+  "azimuthDeg": [
+   -60,
+   60
+  ],
+  "elevationDeg": [
+   -6,
+   31.5
+  ],
+  "pxPerDeg": [
+   23.4667,
+   23.8933
+  ],
+  "sampling": "s = (az + 60) / 120 with az = atan(V.x, -V.z) in degrees; t = (31.5 - el) / 37.5 with el = asin(V.y). Top row = +31.5° (KTX2 orientation rd, flipY = false). Feather 3° at the edges into the panorama.",
+  "featherDeg": 3,
+  "skipLevels": {
+   "low": 1,
+   "medium": 0,
+   "high": 0,
+   "ultra": 0
+  },
+  "skipNote": "Same geometry as the photo skies (23.5 px/deg), rendered at 2x and box-filtered. Medium reads level 0 (screen ≈ 17.7 px/deg), Low reads level 1 (≈ 11.7 px/deg).",
+  "gpuBytesASTC": {
+   "skip0": 3364181,
+   "skip1": 841045
+  },
+  "bytes": 1557059,
+  "codec": "UASTC+zstd RDO λ=1"
+ },
+ "pano": {
+  "file": "pano.ktx2",
+  "width": 2048,
+  "height": 512,
+  "elevationDeg": [
+   -10,
+   80
+  ],
+  "pxPerDeg": [
+   5.6889,
+   5.6889
+  ],
+  "sampling": "s = equirectUv(V).x = atan(V.z, V.x) / 2π + 0.5 (s = 0.25 is -z); t = (80 - el) / 90. Top row = +80° (flipY = false). Above +80° and below -10° use ibl.hdr (or clamp).",
+  "skipLevels": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "ultra": 0
+  },
+  "skipNote": "Medium can read level 0 for sharper cinematics at the cost of gpuBytesASTC.skip0 - skip1 more texture memory.",
+  "gpuBytesASTC": {
+   "skip0": 1398101,
+   "skip1": 349525
+  },
+  "sizeNote": "Design size 3072x1024 (8.5 x 11.4 px/deg). Shipped with square pixels at the largest size whose UASTC file keeps the sky within its 2.8 MB share; ETC1S (design cut 3) blocks the tone-mapped highlights.",
+  "bytes": 862750,
+  "codec": "UASTC+zstd RDO λ=2"
+ },
+ "encoding": {
+  "curve": "y = x / (1 + x)",
+  "x": "radiance * encoding.exposure",
+  "exposure": 0.933033,
+  "decode": "x = y / (1 - y) / encoding.exposure, y clamped to <= 0.995 (x <= 199)",
+  "transfer": "KTX2 DFD transfer = sRGB: KTX2Loader sets SRGBColorSpace, so the GPU returns y (linear) after filtering. No RGBM.",
+  "ktx2": "Basis Universal via ktx2-encoder 0.6.0, mips generated, flipY not supported (rows are top-down)"
+ },
+ "validation": {
+  "curveFit": null,
+  "band": {
+   "preEncode": {
+    "meanDE2000": 0.514,
+    "p95": 1.306,
+    "max": 26.575,
+    "pixels": 35929,
+    "pass": true
+   },
+   "ktx2": {
+    "codec": "UASTC+zstd RDO λ=1",
+    "bytes": 1557059,
+    "levels": 12,
+    "colorModel": "UASTC",
+    "transfer": "sRGB",
+    "supercompression": "zstd",
+    "vkFormat": 0,
+    "psnrVsPreEncode": 47.02,
+    "mip1": "1408x448",
+    "deltaE": {
+     "meanDE2000": 0.55,
+     "p95": 1.354,
+     "max": 26.707,
+     "pixels": 35929,
+     "pass": true
+    }
+   }
+  },
+  "pano": {
+   "preEncode": {
+    "meanDE2000": 0.528,
+    "p95": 1.538,
+    "max": 29.124,
+    "pixels": 261009,
+    "pass": true
+   },
+   "ktx2": {
+    "codec": "UASTC+zstd RDO λ=2",
+    "bytes": 862750,
+    "levels": 12,
+    "colorModel": "UASTC",
+    "transfer": "sRGB",
+    "supercompression": "zstd",
+    "vkFormat": 0,
+    "psnrVsPreEncode": 41.62,
+    "mip1": "1024x256",
+    "deltaE": {
+     "meanDE2000": 0.667,
+     "p95": 1.678,
+     "max": 29.517,
+     "pixels": 261009,
+     "pass": true
+    }
+   }
+  },
+  "iblRoundTripMaxRelErr": 0.0265206,
+  "codecAttempts": [
+   {
+    "kind": "band",
+    "size": "2816x896",
+    "codec": "uastc",
+    "rdo": 1,
+    "bytes": 1557059
+   },
+   {
+    "kind": "pano",
+    "size": "3072x768",
+    "codec": "uastc",
+    "rdo": 2,
+    "bytes": 1891759
+   },
+   {
+    "kind": "pano",
+    "size": "2560x640",
+    "codec": "uastc",
+    "rdo": 2,
+    "bytes": 1454585
+   },
+   {
+    "kind": "pano",
+    "size": "2304x576",
+    "codec": "uastc",
+    "rdo": 2,
+    "bytes": 1185512
+   },
+   {
+    "kind": "pano",
+    "size": "2048x512",
+    "codec": "uastc",
+    "rdo": 2,
+    "bytes": 862750
+   }
+  ],
+  "notes": []
+ },
+ "files": {
+  "band.ktx2": 1557059,
+  "pano.ktx2": 862750,
+  "ibl.hdr": 231036,
+  "fogsky.hdr": 8312
+ },
+ "generator": {
+  "script": "mobile/scripts/assets/sky.mjs",
+  "version": 1,
+  "date": "2026-11-29T16:14:09.007Z",
+  "node": "v24.22.1"
+ }
+}

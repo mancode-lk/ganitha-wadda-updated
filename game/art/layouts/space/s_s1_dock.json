@@ -1,0 +1,237 @@
+{
+ "$schema": "../_schema.json",
+ "kind": "chunk",
+ "id": "s_s1_dock",
+ "theme": "S1 Docking-ring arch: two great rings stand across the expressway, joined by a lit spine",
+ "setPiece": true,
+ "length": 48,
+ "seed": 4401,
+ "atlas": [
+  2048,
+  1024
+ ],
+ "terrain": {
+  "layers": [
+   "regolith",
+   "craters",
+   "rocks"
+  ],
+  "sections": [
+   {
+    "d": 0,
+    "profile": "join"
+   },
+   {
+    "d": 48,
+    "profile": "join"
+   }
+  ],
+  "noise": {
+   "amp": 1.4,
+   "scale": 14,
+   "octaves": 3,
+   "fromX": 16,
+   "seed": 4404
+  },
+  "paint": [
+   {
+    "layer": 1,
+    "x": [
+     16,
+     40
+    ],
+    "side": "both",
+    "value": 0.55,
+    "feather": 5,
+    "noise": 0.85
+   },
+   {
+    "layer": 2,
+    "x": [
+     5.2,
+     9
+    ],
+    "side": "both",
+    "value": 0.35,
+    "feather": 1.5,
+    "noise": 0.8
+   }
+  ]
+ },
+ "kit": [
+  {
+   "asset": "st_deck",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mesh": "track"
+  },
+  {
+   "asset": "st_struts",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "asset": "st_dock_rings",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "asset": "st_pylon",
+   "pos": [
+    -20,
+    0,
+    6
+   ]
+  },
+  {
+   "asset": "st_pylon",
+   "pos": [
+    20,
+    0,
+    42
+   ]
+  }
+ ],
+ "scatter": [
+  {
+   "species": "moon_rock_02",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 71
+  },
+  {
+   "species": "moon_rock_04",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 72
+  },
+  {
+   "species": "moon_rock_06",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 73
+  },
+  {
+   "species": "moon_rock_07",
+   "count": 3,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 74
+  },
+  {
+   "species": "moon_rock_02",
+   "count": 2,
+   "band": "L2",
+   "minX": 24,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 91
+  },
+  {
+   "species": "moon_rock_04",
+   "count": 2,
+   "band": "L2",
+   "minX": 24,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 92
+  },
+  {
+   "species": "moon_rock_06",
+   "count": 2,
+   "band": "L2",
+   "minX": 24,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 93
+  },
+  {
+   "species": "moon_rock_07",
+   "count": 2,
+   "band": "L2",
+   "minX": 24,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 94
+  }
+ ],
+ "masks": [
+  {
+   "channel": "debris",
+   "x": [
+    5.2,
+    12
+   ],
+   "side": "both",
+   "value": 0.5,
+   "feather": 1,
+   "noise": 0.6
+  }
+ ],
+ "overhead": [
+  {
+   "d": [
+    15.9,
+    32.1
+   ],
+   "kind": "arch"
+  }
+ ],
+ "localLight": [
+  0.3,
+  0.2,
+  0.5
+ ]
+}

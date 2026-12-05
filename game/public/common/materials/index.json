@@ -1,0 +1,224 @@
+{
+  "schema": "ganitha.materials-index/1",
+  "generator": "scripts/assets/textures.mjs",
+  "built": "2026-11-29",
+  "pack": "common",
+  "totalBytes": 5457309,
+  "gpuBytesASTCIfAllResident": {
+    "low": 8913712,
+    "medium": 15205168,
+    "high": 15205168,
+    "ultra": 15205168
+  },
+  "budgets": {
+    "common": {
+      "budgetBytes": 4000000,
+      "bytes": 3717949
+    },
+    "common-foliage": {
+      "budgetBytes": 2000000,
+      "bytes": 1739360
+    }
+  },
+  "materials": [
+    {
+      "id": "bark_brown_02",
+      "class": "bark",
+      "family": "WorldMaterial",
+      "dir": "bark_brown_02/",
+      "bytes": 438501,
+      "maps": {
+        "albedoRough": "bark_brown_02/albedo_rough.ktx2",
+        "normal": "bark_brown_02/normal.ktx2"
+      },
+      "tilingMetres": [
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "id": "bark_willow_02",
+      "class": "bark",
+      "family": "WorldMaterial",
+      "dir": "bark_willow_02/",
+      "bytes": 437450,
+      "maps": {
+        "albedoRough": "bark_willow_02/albedo_rough.ktx2",
+        "normal": "bark_willow_02/normal.ktx2"
+      },
+      "tilingMetres": [
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "id": "clay_roof_tiles_02",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "clay_roof_tiles_02/",
+      "bytes": 169204,
+      "maps": {
+        "albedoRough": "clay_roof_tiles_02/albedo_rough.ktx2",
+        "normal": "clay_roof_tiles_02/normal.ktx2"
+      },
+      "tilingMetres": [
+        2.6,
+        2.6
+      ]
+    },
+    {
+      "id": "corrugated_iron_02",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "corrugated_iron_02/",
+      "bytes": 220376,
+      "maps": {
+        "albedoRough": "corrugated_iron_02/albedo_rough.ktx2",
+        "normal": "corrugated_iron_02/normal.ktx2",
+        "orm": "corrugated_iron_02/orm.ktx2"
+      },
+      "tilingMetres": [
+        2.6,
+        2.6
+      ]
+    },
+    {
+      "id": "Foliage001",
+      "class": "foliage",
+      "family": "FoliageMaterial",
+      "dir": "Foliage001/",
+      "bytes": 486825,
+      "maps": {
+        "albedoAlpha": "Foliage001/albedo_alpha.ktx2",
+        "normalThickness": "Foliage001/normal_thickness.ktx2"
+      },
+      "tilingMetres": null
+    },
+    {
+      "id": "Foliage005",
+      "class": "foliage",
+      "family": "FoliageMaterial",
+      "dir": "Foliage005/",
+      "bytes": 205708,
+      "maps": {
+        "albedoAlpha": "Foliage005/albedo_alpha.ktx2",
+        "normalThickness": "Foliage005/normal_thickness.ktx2"
+      },
+      "tilingMetres": null
+    },
+    {
+      "id": "LeafSet022",
+      "class": "foliage",
+      "family": "FoliageMaterial",
+      "dir": "LeafSet022/",
+      "bytes": 554442,
+      "maps": {
+        "albedoAlpha": "LeafSet022/albedo_alpha.ktx2",
+        "normalThickness": "LeafSet022/normal_thickness.ktx2"
+      },
+      "tilingMetres": null
+    },
+    {
+      "id": "LeafSet026",
+      "class": "foliage",
+      "family": "FoliageMaterial",
+      "dir": "LeafSet026/",
+      "bytes": 492385,
+      "maps": {
+        "albedoAlpha": "LeafSet026/albedo_alpha.ktx2",
+        "normalThickness": "LeafSet026/normal_thickness.ktx2"
+      },
+      "tilingMetres": null
+    },
+    {
+      "id": "mossy_rock",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "mossy_rock/",
+      "bytes": 444664,
+      "maps": {
+        "albedoRough": "mossy_rock/albedo_rough.ktx2",
+        "normalHeight": "mossy_rock/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "palm_bark",
+      "class": "bark",
+      "family": "WorldMaterial",
+      "dir": "palm_bark/",
+      "bytes": 379261,
+      "maps": {
+        "albedoRough": "palm_bark/albedo_rough.ktx2",
+        "normal": "palm_bark/normal.ktx2"
+      },
+      "tilingMetres": [
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "id": "red_laterite_soil_stones",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "red_laterite_soil_stones/",
+      "bytes": 703593,
+      "maps": {
+        "albedoRough": "red_laterite_soil_stones/albedo_rough.ktx2",
+        "normalHeight": "red_laterite_soil_stones/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "rock_wall_10",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "rock_wall_10/",
+      "bytes": 183849,
+      "maps": {
+        "albedoRough": "rock_wall_10/albedo_rough.ktx2",
+        "normal": "rock_wall_10/normal.ktx2"
+      },
+      "tilingMetres": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "weathered_planks",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "weathered_planks/",
+      "bytes": 453782,
+      "maps": {
+        "albedoRough": "weathered_planks/albedo_rough.ktx2",
+        "normalHeight": "weathered_planks/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "white_plaster_rough_01",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "white_plaster_rough_01/",
+      "bytes": 287269,
+      "maps": {
+        "albedoRough": "white_plaster_rough_01/albedo_rough.ktx2",
+        "normal": "white_plaster_rough_01/normal.ktx2"
+      },
+      "tilingMetres": [
+        3,
+        3
+      ]
+    }
+  ]
+}

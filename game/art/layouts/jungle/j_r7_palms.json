@@ -1,0 +1,55 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "j_r7_palms",
+  "theme": "R7 Palm-lined straight: rows of coconut palms on grassy verges, areca behind, a platelayers' hut on the left",
+  "setPiece": false,
+  "length": 48,
+  "seed": 1909,
+  "terrain": {
+    "sections": [
+      { "d": 0, "profile": "join" },
+      { "d": 16, "profile": [[-60, 2.8], [-42, 1.6], [-31, 0.6], [-23, 0.6], [-15, 0.3], [-9, 0.15], [-6.8, -0.12], [-5.2, 0], [5.2, 0], [6.8, -0.12], [9, 0.15], [15, 0.35], [26, 1.0], [42, 2.2], [60, 3.0]] },
+      { "d": 32, "profile": [[-60, 2.7], [-42, 1.5], [-31, 0.6], [-23, 0.6], [-15, 0.3], [-9, 0.15], [-6.8, -0.12], [-5.2, 0], [5.2, 0], [6.8, -0.12], [9, 0.15], [15, 0.35], [26, 0.95], [42, 2.1], [60, 2.9]] },
+      { "d": 48, "profile": "join" }
+    ],
+    "noise": { "amp": 0.8, "scale": 16, "octaves": 3, "fromX": 18, "seed": 91 },
+    "paint": [
+      { "layer": 1, "x": [5.0, 7.4], "side": "both", "value": 0.85, "feather": 1.0, "noise": 0.5 },
+      { "layer": 2, "x": [7.5, 30], "side": "both", "value": 0.75, "feather": 2.5, "noise": 0.45 },
+      { "layer": 1, "x": [-13.5, -8.5], "d": [19, 25], "value": 0.8, "feather": 1, "noise": 0.3 }
+    ],
+    "wetness": [{ "x": [6.0, 7.0], "side": "both", "value": 0.35, "feather": 0.6, "noise": 0.3 }]
+  },
+  "kit": [
+    { "asset": "jt_track", "pos": [0, 0, 0], "mesh": "track" },
+    { "asset": "jt_wires", "pos": [6.6, 0, 0], "mesh": "track", "castShadow": false },
+    { "asset": "jt_far_track", "pos": [-27, 0.6, 0] },
+    { "asset": "jt_pole", "pos": [6.6, 0, 20] },
+    { "asset": "jt_hut", "pos": [-11.8, 0.2, 22], "rotY": 90 },
+    { "asset": "jt_km_post", "pos": [5.5, 0, 6] },
+    { "asset": "jt_sleeper_stack", "pos": [-7.6, 0, 36], "rotY": -8 },
+    { "asset": "jt_signal", "pos": [6.4, 0, 30] }
+  ],
+  "scatter": [
+    { "species": "weed_plant_02", "count": 14, "band": "L1", "minX": 0, "maxX": 4.5, "scale": [2.8, 3.8], "cluster": 0.5, "spacing": 0.7, "seed": 1 },
+    { "species": "moss_01", "count": 10, "band": "L1", "minX": 0.2, "maxX": 4.6, "scale": [5.5, 7.5], "cluster": 0.6, "spacing": 0.5, "seed": 2 },
+    { "species": "coconut_palm", "count": 10, "band": "L2", "minX": 12.8, "maxX": 15.5, "scale": [0.9, 1.15], "spacing": 4.2, "seed": 3, "notes": "palm rows along both verges" },
+    { "species": "areca_palm", "count": 6, "band": "L2", "minX": 16, "maxX": 22, "scale": [0.9, 1.12], "seed": 4 },
+    { "species": "fern_02", "count": 12, "band": "L1", "minX": 6, "maxX": 12, "scale": [1.8, 2.5], "cluster": 0.4, "seed": 5 },
+    { "species": "calathea_orbifolia_01", "count": 4, "band": "L1", "minX": 5.6, "maxX": 10, "scale": [2.0, 2.5], "seed": 6 },
+    { "species": "anthurium_botany_01", "count": 4, "band": "L1", "minX": 5.6, "maxX": 10, "scale": [1.7, 2.1], "seed": 7 },
+    { "species": "colocasia", "count": 4, "band": "L1", "minX": 6.5, "maxX": 11, "scale": [0.85, 1.1], "seed": 8 },
+    { "species": "shrub_04", "count": 12, "band": "L1", "minX": 6, "maxX": 12, "scale": [2.2, 3.0], "cluster": 0.5, "seed": 9 },
+    { "species": "rock_moss_set_02", "count": 3, "band": "L1", "minX": 7, "maxX": 12, "scale": [0.7, 1.0], "seed": 10 },
+    { "species": "island_tree_02", "count": 5, "band": "L2", "minX": 26, "maxX": 42, "scale": [1.7, 2.4], "seed": 21 },
+    { "species": "canopy_giant", "count": 1, "band": "L2", "side": "right", "minX": 30, "maxX": 44, "scale": [0.9, 1.1], "seed": 22 },
+    { "species": "pachira_aquatica_01", "count": 2, "band": "L2", "minX": 18, "maxX": 28, "scale": [2.6, 3.2], "seed": 23 },
+    { "species": "boulder_01", "count": 2, "band": "L2", "minX": 16, "maxX": 30, "scale": [1.4, 2.0], "seed": 24 }
+  ],
+  "masks": [
+    { "channel": "grass", "x": [7.5, 22], "side": "both", "value": 0.75, "feather": 2.5, "noise": 0.4 },
+    { "channel": "flowers", "x": [9, 18], "side": "both", "value": 0.3, "feather": 2, "noise": 0.6 },
+    { "channel": "debris", "x": [5.2, 7.5], "side": "both", "value": 0.4, "feather": 0.8, "noise": 0.5 }
+  ]
+}

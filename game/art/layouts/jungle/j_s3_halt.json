@@ -1,0 +1,60 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "j_s3_halt",
+  "theme": "S3 Station halt: platforms on both sides (edges at |x| 4.75, 0.85 m), a clay-tile shelter with a booking room and benches, lamp posts, station palms and flower beds",
+  "setPiece": true,
+  "length": 48,
+  "seed": 2111,
+  "terrain": {
+    "sections": [
+      { "d": 0, "profile": "join" },
+      { "d": 12, "profile": [[-60, 2.9], [-42, 1.7], [-31, 0.6], [-23, 0.6], [-15, 0.2], [-10, 0.05], [-5.2, 0], [5.2, 0], [10, 0.05], [15, 0.25], [26, 0.9], [42, 2.1], [60, 3.0]] },
+      { "d": 36, "profile": [[-60, 2.9], [-42, 1.7], [-31, 0.6], [-23, 0.6], [-15, 0.2], [-10, 0.05], [-5.2, 0], [5.2, 0], [10, 0.05], [15, 0.25], [26, 0.9], [42, 2.1], [60, 3.0]] },
+      { "d": 48, "profile": "join" }
+    ],
+    "noise": { "amp": 0.8, "scale": 15, "octaves": 3, "fromX": 18, "seed": 111 },
+    "paint": [
+      { "layer": 1, "x": [5.0, 15], "side": "both", "value": 0.75, "feather": 1.5, "noise": 0.4 },
+      { "layer": 2, "x": [12, 30], "side": "both", "value": 0.65, "feather": 3, "noise": 0.5 }
+    ]
+  },
+  "kit": [
+    { "asset": "jt_track", "pos": [0, 0, 0], "mesh": "track" },
+    { "asset": "jt_wires", "pos": [6.6, 0, 0], "mesh": "track", "castShadow": false },
+    { "asset": "jt_far_track", "pos": [-27, 0.6, 0] },
+    { "asset": "jt_pole", "pos": [6.6, 0, 20] },
+    { "asset": "jt_platform", "pos": [4.75, 0, 4] },
+    { "asset": "jt_platform", "pos": [-4.75, 0, 44], "rotY": 180 },
+    { "asset": "jt_shelter", "pos": [4.75, 0, 24], "emissiveGroup": "station_lamps" },
+    { "asset": "jt_bench", "pos": [-7.6, 0.85, 16], "rotY": 90 },
+    { "asset": "jt_bench", "pos": [-7.6, 0.85, 30], "rotY": 90 },
+    { "asset": "jt_lamp_post", "pos": [-8.6, 0.85, 10], "rotY": -90, "emissiveGroup": "station_lamps" },
+    { "asset": "jt_lamp_post", "pos": [-8.6, 0.85, 38], "rotY": -90, "emissiveGroup": "station_lamps" },
+    { "asset": "jt_lamp_post", "pos": [8.8, 0.85, 12], "rotY": 90, "emissiveGroup": "station_lamps" },
+    { "asset": "jt_signal", "pos": [-6.4, 0, 46.5], "rotY": 180 }
+  ],
+  "scatter": [
+    { "species": "weed_plant_02", "count": 12, "band": "L1", "minX": 0, "maxX": 4.4, "scale": [2.8, 3.6], "cluster": 0.5, "spacing": 0.7, "seed": 1 },
+    { "species": "moss_01", "count": 8, "band": "L1", "minX": 0.2, "maxX": 4.4, "scale": [5.5, 7.5], "cluster": 0.6, "spacing": 0.5, "seed": 2 },
+    { "species": "fern_02", "count": 10, "band": "L1", "minX": 10, "maxX": 14, "scale": [1.8, 2.5], "cluster": 0.4, "seed": 3 },
+    { "species": "colocasia", "count": 6, "band": "L1", "minX": 10, "maxX": 13, "scale": [0.8, 1.05], "seed": 4 },
+    { "species": "banana", "count": 4, "band": "L1", "minX": 12, "maxX": 15, "scale": [0.85, 1.05], "seed": 5 },
+    { "species": "anthurium_botany_01", "count": 8, "band": "L1", "minX": 9.9, "maxX": 11.5, "scale": [1.6, 2.0], "cluster": 0.5, "seed": 6, "notes": "flower beds behind the platforms" },
+    { "species": "shrub_02", "count": 4, "band": "L1", "minX": 11, "maxX": 14, "scale": [1.3, 1.6], "seed": 7 },
+    { "species": "weed_plant_02", "count": 6, "band": "L1", "minX": 4.4, "maxX": 9.4, "d": [0.5, 3.5], "scale": [2.5, 3.2], "seed": 8 },
+    { "species": "coconut_palm", "count": 6, "band": "L2", "minX": 12.5, "maxX": 20, "scale": [0.9, 1.15], "seed": 21 },
+    { "species": "areca_palm", "count": 4, "band": "L2", "minX": 15, "maxX": 28, "scale": [0.9, 1.1], "seed": 22 },
+    { "species": "island_tree_02", "count": 6, "band": "L2", "minX": 20, "maxX": 42, "scale": [1.7, 2.4], "seed": 23 },
+    { "species": "canopy_giant", "count": 1, "band": "L2", "side": "right", "minX": 26, "maxX": 44, "scale": [0.9, 1.1], "seed": 24 },
+    { "species": "pachira_aquatica_01", "count": 2, "band": "L2", "minX": 14, "maxX": 24, "scale": [2.6, 3.2], "seed": 25 },
+    { "species": "boulder_01", "count": 1, "band": "L2", "minX": 16, "maxX": 30, "scale": [1.4, 2.0], "seed": 26 },
+    { "species": "kitul_palm", "count": 1, "band": "L2", "side": "left", "minX": 13, "maxX": 22, "scale": [0.95, 1.1], "seed": 27 }
+  ],
+  "masks": [
+    { "channel": "grass", "x": [10, 22], "side": "both", "value": 0.5, "feather": 3, "noise": 0.5 },
+    { "channel": "flowers", "x": [9.8, 13], "side": "both", "d": [5, 43], "value": 0.65, "feather": 1, "noise": 0.4 }
+  ],
+  "emissive": [{ "group": "station_lamps", "color": [1.0, 0.8, 0.55], "intensity": 3, "skies": [] }],
+  "localLight": [1.0, 0.82, 0.6]
+}

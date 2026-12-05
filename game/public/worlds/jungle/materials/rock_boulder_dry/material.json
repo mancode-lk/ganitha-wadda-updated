@@ -1,0 +1,147 @@
+{
+  "schema": "ganitha.material/1",
+  "generator": "scripts/assets/textures.mjs",
+  "generatorVersion": 4,
+  "built": "2026-11-29",
+  "id": "rock_boulder_dry",
+  "world": "jungle",
+  "class": "terrain",
+  "classLabel": "Terrain and track layer (2 m tiles)",
+  "family": "TerrainMaterial",
+  "use": "Terrain layer: rocky patches and outcrops",
+  "priority": 0.3,
+  "trackLayer": false,
+  "alphaMode": "OPAQUE",
+  "doubleSided": false,
+  "tiling": {
+    "metres": [
+      3,
+      3
+    ],
+    "note": "World metres per texture repeat (estimate; confirm at lookdev). Terrain and track layers use 2 m (§8.5); kit materials include the 1.3x kid scale (§9.1)."
+  },
+  "uvConvention": "KTX2 is uploaded with flipY = false: texel row 0 is the top of the image (glTF convention, v = 0 at the top).",
+  "normalConvention": "OpenGL (+Y towards the top of the image), as a glTF normalTexture. With flipY = false and the derivative tangent frame use normalScale (1, -1) like GLTFLoader; with glTF vertex tangents use (1, 1).",
+  "maps": {
+    "albedoRough": {
+      "file": "albedo_rough.ktx2",
+      "width": 512,
+      "height": 512,
+      "levels": 10,
+      "bytes": 113356,
+      "encoding": "ETC1S",
+      "settings": {
+        "qualityLevel": 176,
+        "compressionLevel": 2,
+        "supercompression": "BasisLZ"
+      },
+      "colorSpace": "srgb",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "base colour (sRGB), texture AO pre-multiplied by factors.aoInAlbedo",
+        "a": "roughness (linear, perceptual roughness as authored)"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 349552,
+        "high": 349552,
+        "ultra": 349552
+      },
+      "verify": {
+        "psnrRGB": 33.26,
+        "psnrA": 36.78
+      }
+    },
+    "normalHeight": {
+      "file": "normal_height.ktx2",
+      "width": 256,
+      "height": 256,
+      "levels": 9,
+      "bytes": 77545,
+      "encoding": "UASTC",
+      "settings": {
+        "uastcLevel": 1,
+        "rdo": 1,
+        "supercompression": "zstd 19",
+        "normalMapMode": false,
+        "mipRenormalize": false
+      },
+      "colorSpace": "linear",
+      "mipWrap": true,
+      "channels": {
+        "r": "normal X",
+        "g": "normal Y (OpenGL, +Y towards the top of the image)",
+        "b": "height (0 low .. 1 high, see factors.heightRangeMetres)",
+        "a": "unused (1)",
+        "z": "rebuild: z = sqrt(saturate(1 - x*x - y*y)) with xy = rg * 2 - 1"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 87408,
+        "medium": 87408,
+        "high": 87408,
+        "ultra": 87408
+      },
+      "verify": {
+        "meanDeg": 1.54,
+        "p95Deg": 3.51,
+        "psnrB": 38.66
+      }
+    }
+  },
+  "factors": {
+    "normalStrength": 1,
+    "roughness": 1,
+    "metalness": 0,
+    "aoInAlbedo": 0.5,
+    "heightRangeMetres": 0.15
+  },
+  "tierMaxSize": {
+    "low": 512,
+    "medium": 1024,
+    "high": 1024,
+    "ultra": 1024
+  },
+  "stats": {
+    "albedoMeanLinear": [
+      0.3859,
+      0.327,
+      0.2627
+    ],
+    "roughnessMean": 0.633,
+    "roughnessMedian": 0.627,
+    "metalnessMax": 0.09,
+    "metalFraction": 0,
+    "opaqueFraction": 1,
+    "albedoMeanSrgb": "#a79b8c",
+    "height": {
+      "p01": 0.169,
+      "p50": 0.51,
+      "p99": 0.855
+    }
+  },
+  "notes": [],
+  "source": {
+    "site": "Poly Haven",
+    "page": "https://polyhaven.com/a/rock_boulder_dry",
+    "license": "CC0 1.0 Universal (public domain)",
+    "ledger": [
+      "polyhaven\\rock_boulder_dry\\rock_boulder_dry_diff_1k.jpg",
+      "polyhaven\\rock_boulder_dry\\rock_boulder_dry_nor_gl_1k.jpg",
+      "polyhaven\\rock_boulder_dry\\rock_boulder_dry_disp_1k.jpg",
+      "polyhaven\\rock_boulder_dry\\rock_boulder_dry_arm_1k.jpg"
+    ],
+    "resolution": "1024x1024"
+  }
+}

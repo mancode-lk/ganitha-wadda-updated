@@ -1,0 +1,1614 @@
+{
+ "version": 1,
+ "zone": "jungle",
+ "generated": "2026-11-30T02:23:07.994Z",
+ "files": [
+  {
+   "path": "backdrop/finale_0.ktx2",
+   "bytes": 71952,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/finale_1.ktx2",
+   "bytes": 71917,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/main_0.ktx2",
+   "bytes": 62964,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/main_1.ktx2",
+   "bytes": 63113,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "chunks/j_r1_forest.glb",
+   "bytes": 138380,
+   "sources": [
+    "LeafSet029",
+    "brown_mud_leaves_01",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "red_laterite_soil_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_r1_forest.mask.png",
+   "bytes": 8906,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r1_forest.scatter.bin",
+   "bytes": 7536,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r2_clearing.glb",
+   "bytes": 134992,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "leafy_grass",
+    "red_laterite_soil_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_r2_clearing.mask.png",
+   "bytes": 5199,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r2_clearing.scatter.bin",
+   "bytes": 5376,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r3_riverbank.glb",
+   "bytes": 138180,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "leafy_grass",
+    "red_laterite_soil_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_r3_riverbank.mask.png",
+   "bytes": 4841,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r3_riverbank.scatter.bin",
+   "bytes": 5616,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r4_bamboo.glb",
+   "bytes": 136968,
+   "sources": [
+    "LeafSet029",
+    "brown_mud_leaves_01",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "red_laterite_soil_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_r4_bamboo.mask.png",
+   "bytes": 7127,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r4_bamboo.scatter.bin",
+   "bytes": 4512,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r5_cutting.glb",
+   "bytes": 171756,
+   "sources": [
+    "LeafSet029",
+    "brown_mud_leaves_01",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_r5_cutting.mask.png",
+   "bytes": 4172,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r5_cutting.scatter.bin",
+   "bytes": 3600,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r6_banana.glb",
+   "bytes": 137904,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "leafy_grass",
+    "red_laterite_soil_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_r6_banana.mask.png",
+   "bytes": 9253,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r6_banana.scatter.bin",
+   "bytes": 5328,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r7_palms.glb",
+   "bytes": 145344,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "leafy_grass",
+    "red_laterite_soil_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_r7_palms.mask.png",
+   "bytes": 8892,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r7_palms.scatter.bin",
+   "bytes": 4272,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r8_approach.glb",
+   "bytes": 174204,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "leafy_grass",
+    "red_laterite_soil_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_r8_approach.mask.png",
+   "bytes": 5197,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_r8_approach.scatter.bin",
+   "bytes": 3984,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_s1_bridge.glb",
+   "bytes": 175468,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "leafy_grass",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_s1_bridge.mask.png",
+   "bytes": 2944,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_s1_bridge.scatter.bin",
+   "bytes": 4416,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_s2_tunnel.glb",
+   "bytes": 159292,
+   "sources": [
+    "LeafSet029",
+    "brown_mud_leaves_01",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "red_laterite_soil_stones",
+    "rock_wall_10",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_s2_tunnel.mask.png",
+   "bytes": 719,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_s2_tunnel.scatter.bin",
+   "bytes": 3600,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_s3_halt.glb",
+   "bytes": 166372,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "forest_ground_04",
+    "gravel_stones",
+    "leafy_grass",
+    "red_laterite_soil_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "chunks/j_s3_halt.mask.png",
+   "bytes": 5418,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/j_s3_halt.scatter.bin",
+   "bytes": 3792,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far0.glb",
+   "bytes": 11760,
+   "sources": [
+    "aerial_grass_rock",
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far0.scatter.bin",
+   "bytes": 2304,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far1.glb",
+   "bytes": 11776,
+   "sources": [
+    "aerial_grass_rock",
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far1.scatter.bin",
+   "bytes": 2304,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far2.glb",
+   "bytes": 11820,
+   "sources": [
+    "aerial_grass_rock",
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far2.scatter.bin",
+   "bytes": 2304,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "impostors/atlas.json",
+   "bytes": 3145,
+   "sources": [
+    "LeafSet022",
+    "LeafSet029",
+    "bark_brown_02",
+    "custom",
+    "island_tree_02",
+    "palm_bark",
+    "root_cluster_01"
+   ]
+  },
+  {
+   "path": "impostors/atlas_albedo.ktx2",
+   "bytes": 365320,
+   "sources": [
+    "LeafSet022",
+    "LeafSet029",
+    "bark_brown_02",
+    "custom",
+    "island_tree_02",
+    "palm_bark",
+    "root_cluster_01"
+   ]
+  },
+  {
+   "path": "impostors/atlas_normal_depth.ktx2",
+   "bytes": 164847,
+   "sources": [
+    "LeafSet022",
+    "LeafSet029",
+    "bark_brown_02",
+    "custom",
+    "island_tree_02",
+    "palm_bark",
+    "root_cluster_01"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r1_forest.ktx2",
+   "bytes": 102587,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r1_forest.probes.png",
+   "bytes": 1515,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r2_clearing.ktx2",
+   "bytes": 97653,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r2_clearing.probes.png",
+   "bytes": 1818,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r3_riverbank.ktx2",
+   "bytes": 100488,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r3_riverbank.probes.png",
+   "bytes": 1597,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r4_bamboo.ktx2",
+   "bytes": 85154,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r4_bamboo.probes.png",
+   "bytes": 1332,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r5_cutting.ktx2",
+   "bytes": 102395,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r5_cutting.probes.png",
+   "bytes": 1276,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r6_banana.ktx2",
+   "bytes": 108461,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r6_banana.probes.png",
+   "bytes": 1806,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r7_palms.ktx2",
+   "bytes": 99685,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r7_palms.probes.png",
+   "bytes": 1758,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r8_approach.ktx2",
+   "bytes": 102879,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_r8_approach.probes.png",
+   "bytes": 1628,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_s1_bridge.ktx2",
+   "bytes": 112182,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_s1_bridge.probes.png",
+   "bytes": 1739,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_s2_tunnel.ktx2",
+   "bytes": 103304,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_s2_tunnel.probes.png",
+   "bytes": 1696,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_s3_halt.ktx2",
+   "bytes": 99079,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/j_s3_halt.probes.png",
+   "bytes": 1422,
+   "sources": [
+    "custom",
+    "table_mountain_2_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r1_forest.ktx2",
+   "bytes": 115157,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r1_forest.probes.png",
+   "bytes": 1788,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r2_clearing.ktx2",
+   "bytes": 108518,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r2_clearing.probes.png",
+   "bytes": 1730,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r3_riverbank.ktx2",
+   "bytes": 111978,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r3_riverbank.probes.png",
+   "bytes": 1864,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r4_bamboo.ktx2",
+   "bytes": 115358,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r4_bamboo.probes.png",
+   "bytes": 1774,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r5_cutting.ktx2",
+   "bytes": 119874,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r5_cutting.probes.png",
+   "bytes": 1689,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r6_banana.ktx2",
+   "bytes": 120009,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r6_banana.probes.png",
+   "bytes": 2003,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r7_palms.ktx2",
+   "bytes": 103758,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r7_palms.probes.png",
+   "bytes": 1823,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r8_approach.ktx2",
+   "bytes": 104155,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_r8_approach.probes.png",
+   "bytes": 1631,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_s1_bridge.ktx2",
+   "bytes": 120784,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_s1_bridge.probes.png",
+   "bytes": 1816,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_s2_tunnel.ktx2",
+   "bytes": 110065,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_s2_tunnel.probes.png",
+   "bytes": 1809,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_s3_halt.ktx2",
+   "bytes": 110295,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/j_s3_halt.probes.png",
+   "bytes": 1704,
+   "sources": [
+    "custom",
+    "kloofendal_38d_partly_cloudy_puresky"
+   ]
+  },
+  {
+   "path": "models/areca_palm_lod0.glb",
+   "bytes": 104228,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/areca_palm_lod1.glb",
+   "bytes": 21068,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/bamboo_clump_lod0.glb",
+   "bytes": 86672,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/bamboo_clump_lod1.glb",
+   "bytes": 27244,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/banana_lod0.glb",
+   "bytes": 33648,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/banana_lod1.glb",
+   "bytes": 12836,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/canopy_giant_lod0.glb",
+   "bytes": 171384,
+   "sources": [
+    "root_cluster_01"
+   ]
+  },
+  {
+   "path": "models/canopy_giant_lod1.glb",
+   "bytes": 47232,
+   "sources": [
+    "root_cluster_01"
+   ]
+  },
+  {
+   "path": "models/coconut_palm_lod0.glb",
+   "bytes": 108524,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/coconut_palm_lod1.glb",
+   "bytes": 23524,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/colocasia_lod0.glb",
+   "bytes": 23156,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/colocasia_lod1.glb",
+   "bytes": 10288,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/jungle_monolith.glb",
+   "bytes": 70080,
+   "sources": [
+    "aerial_grass_rock",
+    "custom",
+    "mountainside",
+    "rock_boulder_dry"
+   ]
+  },
+  {
+   "path": "models/jungle_stupa.glb",
+   "bytes": 21820,
+   "sources": [
+    "LeafSet029",
+    "aerial_grass_rock",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "models/jungle_train.glb",
+   "bytes": 12852,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "models/kitul_palm_lod0.glb",
+   "bytes": 91776,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/kitul_palm_lod1.glb",
+   "bytes": 28868,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/jungle_trim/albedo.ktx2",
+   "bytes": 199633,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "tex/jungle_trim/normal.ktx2",
+   "bytes": 65379,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "tex/jungle_trim/orm.ktx2",
+   "bytes": 18468,
+   "sources": [
+    "LeafSet029",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "corrugated_iron_02",
+    "custom",
+    "gravel_stones",
+    "rusty_metal_02",
+    "weathered_planks",
+    "white_plaster_rough_01"
+   ]
+  },
+  {
+   "path": "tex/palm_frond/albedo.ktx2",
+   "bytes": 13215,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "world.json",
+   "bytes": 61905,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "manifest.json",
+   "bytes": 30041,
+   "sources": [
+    "custom"
+   ]
+  }
+ ],
+ "sources": {
+  "backdrop/finale_0.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "backdrop/finale_1.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "backdrop/main_0.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "backdrop/main_1.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "chunks/j_r1_forest.glb": [
+   "LeafSet029",
+   "brown_mud_leaves_01",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "red_laterite_soil_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_r1_forest.mask.png": [
+   "custom"
+  ],
+  "chunks/j_r1_forest.scatter.bin": [
+   "custom"
+  ],
+  "chunks/j_r2_clearing.glb": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "leafy_grass",
+   "red_laterite_soil_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_r2_clearing.mask.png": [
+   "custom"
+  ],
+  "chunks/j_r2_clearing.scatter.bin": [
+   "custom"
+  ],
+  "chunks/j_r3_riverbank.glb": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "leafy_grass",
+   "red_laterite_soil_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_r3_riverbank.mask.png": [
+   "custom"
+  ],
+  "chunks/j_r3_riverbank.scatter.bin": [
+   "custom"
+  ],
+  "chunks/j_r4_bamboo.glb": [
+   "LeafSet029",
+   "brown_mud_leaves_01",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "red_laterite_soil_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_r4_bamboo.mask.png": [
+   "custom"
+  ],
+  "chunks/j_r4_bamboo.scatter.bin": [
+   "custom"
+  ],
+  "chunks/j_r5_cutting.glb": [
+   "LeafSet029",
+   "brown_mud_leaves_01",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_r5_cutting.mask.png": [
+   "custom"
+  ],
+  "chunks/j_r5_cutting.scatter.bin": [
+   "custom"
+  ],
+  "chunks/j_r6_banana.glb": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "leafy_grass",
+   "red_laterite_soil_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_r6_banana.mask.png": [
+   "custom"
+  ],
+  "chunks/j_r6_banana.scatter.bin": [
+   "custom"
+  ],
+  "chunks/j_r7_palms.glb": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "leafy_grass",
+   "red_laterite_soil_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_r7_palms.mask.png": [
+   "custom"
+  ],
+  "chunks/j_r7_palms.scatter.bin": [
+   "custom"
+  ],
+  "chunks/j_r8_approach.glb": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "leafy_grass",
+   "red_laterite_soil_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_r8_approach.mask.png": [
+   "custom"
+  ],
+  "chunks/j_r8_approach.scatter.bin": [
+   "custom"
+  ],
+  "chunks/j_s1_bridge.glb": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "leafy_grass",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_s1_bridge.mask.png": [
+   "custom"
+  ],
+  "chunks/j_s1_bridge.scatter.bin": [
+   "custom"
+  ],
+  "chunks/j_s2_tunnel.glb": [
+   "LeafSet029",
+   "brown_mud_leaves_01",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "red_laterite_soil_stones",
+   "rock_wall_10",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_s2_tunnel.mask.png": [
+   "custom"
+  ],
+  "chunks/j_s2_tunnel.scatter.bin": [
+   "custom"
+  ],
+  "chunks/j_s3_halt.glb": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "forest_ground_04",
+   "gravel_stones",
+   "leafy_grass",
+   "red_laterite_soil_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "chunks/j_s3_halt.mask.png": [
+   "custom"
+  ],
+  "chunks/j_s3_halt.scatter.bin": [
+   "custom"
+  ],
+  "far/far0.glb": [
+   "aerial_grass_rock",
+   "custom"
+  ],
+  "far/far0.scatter.bin": [
+   "custom"
+  ],
+  "far/far1.glb": [
+   "aerial_grass_rock",
+   "custom"
+  ],
+  "far/far1.scatter.bin": [
+   "custom"
+  ],
+  "far/far2.glb": [
+   "aerial_grass_rock",
+   "custom"
+  ],
+  "far/far2.scatter.bin": [
+   "custom"
+  ],
+  "impostors/atlas.json": [
+   "LeafSet022",
+   "LeafSet029",
+   "bark_brown_02",
+   "custom",
+   "island_tree_02",
+   "palm_bark",
+   "root_cluster_01"
+  ],
+  "impostors/atlas_albedo.ktx2": [
+   "LeafSet022",
+   "LeafSet029",
+   "bark_brown_02",
+   "custom",
+   "island_tree_02",
+   "palm_bark",
+   "root_cluster_01"
+  ],
+  "impostors/atlas_normal_depth.ktx2": [
+   "LeafSet022",
+   "LeafSet029",
+   "bark_brown_02",
+   "custom",
+   "island_tree_02",
+   "palm_bark",
+   "root_cluster_01"
+  ],
+  "lm/finale/j_r1_forest.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r1_forest.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r2_clearing.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r2_clearing.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r3_riverbank.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r3_riverbank.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r4_bamboo.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r4_bamboo.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r5_cutting.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r5_cutting.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r6_banana.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r6_banana.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r7_palms.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r7_palms.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r8_approach.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_r8_approach.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_s1_bridge.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_s1_bridge.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_s2_tunnel.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_s2_tunnel.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_s3_halt.ktx2": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/finale/j_s3_halt.probes.png": [
+   "custom",
+   "table_mountain_2_puresky"
+  ],
+  "lm/main/j_r1_forest.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r1_forest.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r2_clearing.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r2_clearing.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r3_riverbank.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r3_riverbank.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r4_bamboo.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r4_bamboo.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r5_cutting.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r5_cutting.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r6_banana.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r6_banana.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r7_palms.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r7_palms.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r8_approach.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_r8_approach.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_s1_bridge.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_s1_bridge.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_s2_tunnel.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_s2_tunnel.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_s3_halt.ktx2": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "lm/main/j_s3_halt.probes.png": [
+   "custom",
+   "kloofendal_38d_partly_cloudy_puresky"
+  ],
+  "models/areca_palm_lod0.glb": [
+   "custom"
+  ],
+  "models/areca_palm_lod1.glb": [
+   "custom"
+  ],
+  "models/bamboo_clump_lod0.glb": [
+   "custom"
+  ],
+  "models/bamboo_clump_lod1.glb": [
+   "custom"
+  ],
+  "models/banana_lod0.glb": [
+   "custom"
+  ],
+  "models/banana_lod1.glb": [
+   "custom"
+  ],
+  "models/canopy_giant_lod0.glb": [
+   "root_cluster_01"
+  ],
+  "models/canopy_giant_lod1.glb": [
+   "root_cluster_01"
+  ],
+  "models/coconut_palm_lod0.glb": [
+   "custom"
+  ],
+  "models/coconut_palm_lod1.glb": [
+   "custom"
+  ],
+  "models/colocasia_lod0.glb": [
+   "custom"
+  ],
+  "models/colocasia_lod1.glb": [
+   "custom"
+  ],
+  "models/jungle_monolith.glb": [
+   "aerial_grass_rock",
+   "custom",
+   "mountainside",
+   "rock_boulder_dry"
+  ],
+  "models/jungle_stupa.glb": [
+   "LeafSet029",
+   "aerial_grass_rock",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "models/jungle_train.glb": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "models/kitul_palm_lod0.glb": [
+   "custom"
+  ],
+  "models/kitul_palm_lod1.glb": [
+   "custom"
+  ],
+  "tex/jungle_trim/albedo.ktx2": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "tex/jungle_trim/normal.ktx2": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "tex/jungle_trim/orm.ktx2": [
+   "LeafSet029",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "corrugated_iron_02",
+   "custom",
+   "gravel_stones",
+   "rusty_metal_02",
+   "weathered_planks",
+   "white_plaster_rough_01"
+  ],
+  "tex/palm_frond/albedo.ktx2": [
+   "custom"
+  ],
+  "world.json": [
+   "custom"
+  ],
+  "manifest.json": [
+   "custom"
+  ]
+ },
+ "totalBytes": 6313963
+}

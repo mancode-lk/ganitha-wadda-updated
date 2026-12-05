@@ -1,0 +1,135 @@
+{
+  "schema": "ganitha.material/1",
+  "generator": "scripts/assets/textures.mjs",
+  "generatorVersion": 4,
+  "built": "2026-11-29",
+  "id": "concrete_tile_facade",
+  "world": "city",
+  "class": "trim",
+  "classLabel": "Prop and structure material",
+  "family": "WorldMaterial",
+  "use": "L3 modern towers",
+  "priority": 0.12,
+  "trackLayer": false,
+  "alphaMode": "OPAQUE",
+  "doubleSided": false,
+  "tiling": {
+    "metres": [
+      4,
+      4
+    ],
+    "note": "World metres per texture repeat (estimate; confirm at lookdev). Terrain and track layers use 2 m (§8.5); kit materials include the 1.3x kid scale (§9.1)."
+  },
+  "uvConvention": "KTX2 is uploaded with flipY = false: texel row 0 is the top of the image (glTF convention, v = 0 at the top).",
+  "normalConvention": "OpenGL (+Y towards the top of the image), as a glTF normalTexture. With flipY = false and the derivative tangent frame use normalScale (1, -1) like GLTFLoader; with glTF vertex tangents use (1, 1).",
+  "maps": {
+    "albedoRough": {
+      "file": "albedo_rough.ktx2",
+      "width": 512,
+      "height": 512,
+      "levels": 10,
+      "bytes": 68972,
+      "encoding": "ETC1S",
+      "settings": {
+        "qualityLevel": 160,
+        "compressionLevel": 2,
+        "supercompression": "BasisLZ"
+      },
+      "colorSpace": "srgb",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "base colour (sRGB), texture AO pre-multiplied by factors.aoInAlbedo",
+        "a": "roughness (linear, perceptual roughness as authored)"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 349552,
+        "high": 349552,
+        "ultra": 349552
+      },
+      "verify": {
+        "psnrRGB": 39.26,
+        "psnrA": 45.63
+      }
+    },
+    "normal": {
+      "file": "normal.ktx2",
+      "width": 256,
+      "height": 256,
+      "levels": 9,
+      "bytes": 30434,
+      "encoding": "UASTC",
+      "settings": {
+        "uastcLevel": 1,
+        "rdo": 1,
+        "supercompression": "zstd 19",
+        "normalMapMode": true,
+        "mipRenormalize": true
+      },
+      "colorSpace": "linear",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "tangent-space normal XYZ, OpenGL convention (+Y towards the top of the image), n = rgb * 2 - 1"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 87408,
+        "medium": 87408,
+        "high": 87408,
+        "ultra": 87408
+      },
+      "verify": {
+        "meanDeg": 2.03,
+        "p95Deg": 5.12
+      }
+    }
+  },
+  "factors": {
+    "normalStrength": 1,
+    "roughness": 1,
+    "metalness": 0,
+    "aoInAlbedo": 0.5
+  },
+  "tierMaxSize": {
+    "low": 512,
+    "medium": 1024,
+    "high": 1024,
+    "ultra": 1024
+  },
+  "stats": {
+    "albedoMeanLinear": [
+      0.0344,
+      0.0361,
+      0.0418
+    ],
+    "roughnessMean": 0.508,
+    "roughnessMedian": 0.51,
+    "metalnessMax": 0.059,
+    "metalFraction": 0,
+    "opaqueFraction": 1,
+    "albedoMeanSrgb": "#34353a"
+  },
+  "notes": [],
+  "source": {
+    "site": "Poly Haven",
+    "page": "https://polyhaven.com/a/concrete_tile_facade",
+    "license": "CC0 1.0 Universal (public domain)",
+    "ledger": [
+      "polyhaven\\concrete_tile_facade\\concrete_tile_facade_nor_gl_1k.jpg",
+      "polyhaven\\concrete_tile_facade\\concrete_tile_facade_arm_1k.jpg",
+      "polyhaven\\concrete_tile_facade\\concrete_tile_facade_diff_1k.jpg"
+    ],
+    "resolution": "1024x1024"
+  }
+}

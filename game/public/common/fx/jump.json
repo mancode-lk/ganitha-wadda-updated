@@ -1,0 +1,117 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "jump",
+ "class": "impact",
+ "durationS": 0.8,
+ "notes": "Take-off (§15): a dust ring and a few puffs kicked back.",
+ "budget": 8,
+ "emitters": [
+  {
+   "name": "ring",
+   "blend": "alpha",
+   "cells": [
+    13,
+    13
+   ],
+   "frameMode": "fixed",
+   "billboard": "ground",
+   "anchor": "world",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "offset": [
+    0,
+    0.05,
+    0
+   ],
+   "lifeS": [
+    0.5,
+    0.5
+   ],
+   "speedMps": [
+    0,
+    0
+   ],
+   "sizeM": [
+    0.6,
+    0.6
+   ],
+   "sizeEnd": 2.6,
+   "colors": [
+    "#B79C7E"
+   ],
+   "alpha": [
+    0.5,
+    0
+   ],
+   "fade": [
+    0,
+    0.2
+   ]
+  },
+  {
+   "name": "puffs",
+   "blend": "alpha",
+   "cells": [
+    0,
+    7
+   ],
+   "frameMode": "random",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    6,
+    6
+   ],
+   "shape": {
+    "type": "ring",
+    "radius": 0.35
+   },
+   "offset": [
+    0,
+    0.12,
+    0
+   ],
+   "dir": [
+    0,
+    0.4,
+    1
+   ],
+   "lifeS": [
+    0.4,
+    0.7
+   ],
+   "speedMps": [
+    0.8,
+    1.8
+   ],
+   "drag": 3,
+   "sizeM": [
+    0.25,
+    0.4
+   ],
+   "sizeEnd": 2,
+   "rotationDeg": [
+    0,
+    360
+   ],
+   "colors": [
+    "#B79C7E"
+   ],
+   "alpha": [
+    0.5,
+    0
+   ],
+   "fade": [
+    0.05,
+    0.3
+   ],
+   "soft": true
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "b_r7_lifeguard",
+  "theme": "R7 Lifeguard tower: a red-and-white lifeguard tower on the sand to the right facing the sea, lifebuoy posts beside the boardwalk, an umbrella, palms on the left",
+  "length": 48,
+  "seed": 3107,
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 24,
+        "profile": [
+          [-60, 3.2],
+          [-44, 2.4],
+          [-30, 1.3],
+          [-20, 0.5],
+          [-16, 0.12],
+          [-12, 0.04],
+          [-6, 0],
+          [6, 0],
+          [12, 0.04],
+          [14.5, 0.1],
+          [16.95, 0.15],
+          [18.9, 0.11],
+          [20.4, 0.03],
+          [22.4, -0.25],
+          [25.9, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.18,
+      "scale": 14,
+      "octaves": 3,
+      "fromX": 22,
+      "seed": 107
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [18.4, 60],
+        "side": "right",
+        "value": 1,
+        "feather": 2.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [18, 60],
+        "side": "left",
+        "value": 0.85,
+        "feather": 5,
+        "noise": 0.6
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "bt_track_sandy",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "bt_lifeguard",
+      "pos": [12, 0.13, 24],
+      "rotY": 90
+    },
+    {
+      "asset": "bt_buoy_post",
+      "pos": [6.4, 0, 8],
+      "rotY": 180
+    },
+    {
+      "asset": "bt_buoy_post",
+      "pos": [6.4, 0, 40],
+      "rotY": 180
+    },
+    {
+      "asset": "bt_umbrella",
+      "pos": [14.2, 0.12, 36]
+    }
+  ],
+  "scatter": [
+    {
+      "species": "lifebuoy",
+      "count": 2,
+      "band": "L1",
+      "side": "right",
+      "minX": 9,
+      "maxX": 11,
+      "d": [18, 30],
+      "scale": [1.3, 1.3],
+      "seed": 1
+    },
+    {
+      "species": "grass_bermuda_01",
+      "count": 34,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 2
+    },
+    {
+      "species": "shrub_04",
+      "count": 10,
+      "band": "L1",
+      "side": "left",
+      "minX": 7,
+      "maxX": 18,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "seed": 3
+    },
+    {
+      "species": "lambis_shell",
+      "count": 8,
+      "band": "L1",
+      "side": "right",
+      "minX": 6,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "seed": 4
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 4,
+      "band": "L2",
+      "side": "left",
+      "minX": 10,
+      "maxX": 28,
+      "scale": [0.85, 1.1],
+      "seed": 21
+    },
+    {
+      "species": "beach_palm_b",
+      "count": 2,
+      "band": "L2",
+      "side": "left",
+      "minX": 12,
+      "maxX": 34,
+      "scale": [0.9, 1.05],
+      "seed": 22
+    },
+    {
+      "species": "coconut_palm",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 20,
+      "maxX": 44,
+      "scale": [0.9, 1.1],
+      "seed": 23
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [7, 40],
+      "side": "left",
+      "value": 0.55,
+      "feather": 3,
+      "noise": 0.6
+    },
+    {
+      "channel": "debris",
+      "x": [6, 24],
+      "side": "right",
+      "value": 0.4,
+      "feather": 2,
+      "noise": 0.6
+    }
+  ]
+}

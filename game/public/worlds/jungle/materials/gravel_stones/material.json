@@ -1,0 +1,151 @@
+{
+  "schema": "ganitha.material/1",
+  "generator": "scripts/assets/textures.mjs",
+  "generatorVersion": 4,
+  "built": "2026-11-29",
+  "id": "gravel_stones",
+  "world": "jungle",
+  "class": "terrain",
+  "classLabel": "Terrain and track layer (2 m tiles)",
+  "family": "TerrainMaterial",
+  "use": "Track bed: ballast (POM on Ultra)",
+  "priority": 1,
+  "trackLayer": true,
+  "alphaMode": "OPAQUE",
+  "doubleSided": false,
+  "tiling": {
+    "metres": [
+      2,
+      2
+    ],
+    "note": "World metres per texture repeat (estimate; confirm at lookdev). Terrain and track layers use 2 m (§8.5); kit materials include the 1.3x kid scale (§9.1)."
+  },
+  "uvConvention": "KTX2 is uploaded with flipY = false: texel row 0 is the top of the image (glTF convention, v = 0 at the top).",
+  "normalConvention": "OpenGL (+Y towards the top of the image), as a glTF normalTexture. With flipY = false and the derivative tangent frame use normalScale (1, -1) like GLTFLoader; with glTF vertex tangents use (1, 1).",
+  "maps": {
+    "albedoRough": {
+      "file": "albedo_rough.ktx2",
+      "width": 1024,
+      "height": 1024,
+      "levels": 11,
+      "bytes": 368234,
+      "encoding": "ETC1S",
+      "settings": {
+        "qualityLevel": 176,
+        "compressionLevel": 2,
+        "supercompression": "BasisLZ"
+      },
+      "colorSpace": "srgb",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "base colour (sRGB), texture AO pre-multiplied by factors.aoInAlbedo",
+        "a": "roughness (linear, perceptual roughness as authored)"
+      },
+      "skipLevels": {
+        "low": 1,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 1398128,
+        "high": 1398128,
+        "ultra": 1398128
+      },
+      "verify": {
+        "psnrRGB": 34.11,
+        "psnrA": 37.25
+      }
+    },
+    "normalHeight": {
+      "file": "normal_height.ktx2",
+      "width": 512,
+      "height": 512,
+      "levels": 10,
+      "bytes": 341282,
+      "encoding": "UASTC",
+      "settings": {
+        "uastcLevel": 1,
+        "rdo": 1,
+        "supercompression": "zstd 19",
+        "normalMapMode": false,
+        "mipRenormalize": false
+      },
+      "colorSpace": "linear",
+      "mipWrap": true,
+      "channels": {
+        "r": "normal X",
+        "g": "normal Y (OpenGL, +Y towards the top of the image)",
+        "b": "height (0 low .. 1 high, see factors.heightRangeMetres)",
+        "a": "unused (1)",
+        "z": "rebuild: z = sqrt(saturate(1 - x*x - y*y)) with xy = rg * 2 - 1"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 349552,
+        "high": 349552,
+        "ultra": 349552
+      },
+      "verify": {
+        "meanDeg": 6.08,
+        "p95Deg": 12.05,
+        "psnrB": 27.76,
+        "warnings": [
+          "blue-channel PSNR dB 27.76 (typical >= 30)",
+          "normal error 6.08 deg (typical <= 4; noisy source)"
+        ]
+      }
+    }
+  },
+  "factors": {
+    "normalStrength": 1,
+    "roughness": 1,
+    "metalness": 0,
+    "aoInAlbedo": 0.5,
+    "heightRangeMetres": 0.08
+  },
+  "tierMaxSize": {
+    "low": 512,
+    "medium": 1024,
+    "high": 1024,
+    "ultra": 1024
+  },
+  "stats": {
+    "albedoMeanLinear": [
+      0.0679,
+      0.067,
+      0.0631
+    ],
+    "roughnessMean": 0.78,
+    "roughnessMedian": 0.78,
+    "metalnessMax": 0.102,
+    "metalFraction": 0,
+    "opaqueFraction": 1,
+    "albedoMeanSrgb": "#4a4947",
+    "height": {
+      "p01": 0.408,
+      "p50": 0.627,
+      "p99": 0.816
+    }
+  },
+  "notes": [],
+  "source": {
+    "site": "Poly Haven",
+    "page": "https://polyhaven.com/a/gravel_stones",
+    "license": "CC0 1.0 Universal (public domain)",
+    "ledger": [
+      "polyhaven\\gravel_stones\\gravel_stones_diff_1k.jpg",
+      "polyhaven\\gravel_stones\\gravel_stones_nor_gl_1k.jpg",
+      "polyhaven\\gravel_stones\\gravel_stones_disp_1k.jpg",
+      "polyhaven\\gravel_stones\\gravel_stones_arm_1k.jpg"
+    ],
+    "resolution": "1024x1024"
+  }
+}

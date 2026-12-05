@@ -1,0 +1,115 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "footSplash",
+ "class": "footstep",
+ "durationS": 0.6,
+ "notes": "Footsteps, City (§15): a small splash on the wet road.",
+ "budget": 3,
+ "emitters": [
+  {
+   "name": "crown",
+   "blend": "alpha",
+   "cells": [
+    24,
+    27
+   ],
+   "frameMode": "over_life",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "offset": [
+    0,
+    0.12,
+    0.05
+   ],
+   "lifeS": [
+    0.3,
+    0.3
+   ],
+   "speedMps": [
+    0,
+    0
+   ],
+   "sizeM": [
+    0.32,
+    0.32
+   ],
+   "sizeEnd": 1.3,
+   "colors": [
+    "#E2EEF4"
+   ],
+   "alpha": [
+    0.7,
+    0.2
+   ],
+   "fade": [
+    0,
+    0.7
+   ],
+   "inherit": 0.5
+  },
+  {
+   "name": "drops",
+   "blend": "alpha",
+   "cells": [
+    28,
+    28
+   ],
+   "frameMode": "fixed",
+   "billboard": "stretched",
+   "anchor": "world",
+   "count": [
+    2,
+    2
+   ],
+   "shape": {
+    "type": "disc",
+    "radius": 0.05
+   },
+   "offset": [
+    0,
+    0.05,
+    0.05
+   ],
+   "dir": [
+    0,
+    1,
+    0.8
+   ],
+   "lifeS": [
+    0.3,
+    0.45
+   ],
+   "speedMps": [
+    1.2,
+    2.2
+   ],
+   "gravity": -9.8,
+   "sizeM": [
+    0.05,
+    0.07
+   ],
+   "sizeEnd": 0.8,
+   "colors": [
+    "#E2EEF4"
+   ],
+   "alpha": [
+    0.8,
+    0.4
+   ],
+   "fade": [
+    0,
+    0.6
+   ],
+   "stretch": 2,
+   "inherit": 0.4
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "j_r3_riverbank",
+  "theme": "R3 River bank on the right: a slow river reach with muddy banks, rocks and colocasia; dense forest on the left",
+  "setPiece": false,
+  "length": 48,
+  "seed": 1303,
+  "terrain": {
+    "sections": [
+      { "d": 0, "profile": "join" },
+      { "d": 9, "profile": [[-60, 3.2], [-42, 2.0], [-31, 0.6], [-23, 0.6], [-15, 0.6], [-9, 0.3], [-6.8, -0.2], [-5.2, 0], [5.2, 0], [7, -0.15], [10, 0.1], [13, -0.3], [16, -1.6], [20, -2.0], [27, -2.0], [31, -1.4], [35, 0.4], [44, 1.6], [60, 2.8]] },
+      { "d": 39, "profile": [[-60, 3.0], [-42, 1.9], [-31, 0.6], [-23, 0.6], [-15, 0.5], [-9, 0.3], [-6.8, -0.2], [-5.2, 0], [5.2, 0], [7, -0.12], [10, 0.12], [13, -0.25], [16, -1.5], [20, -2.0], [27, -2.0], [31, -1.3], [35, 0.5], [44, 1.7], [60, 2.9]] },
+      { "d": 48, "profile": "join" }
+    ],
+    "noise": { "amp": 1.0, "scale": 12, "octaves": 3, "fromX": 36, "seed": 31 },
+    "paint": [
+      { "layer": 1, "x": [5.0, 8.0], "side": "both", "value": 0.9, "feather": 1.2, "noise": 0.5 },
+      { "layer": 1, "x": [11, 16.5], "side": "right", "d": [6, 42], "value": 0.65, "feather": 2, "noise": 0.6 },
+      { "layer": 2, "x": [31, 42], "side": "right", "value": 0.55, "feather": 3, "noise": 0.5 },
+      { "layer": 2, "x": [9, 20], "side": "left", "value": 0.3, "feather": 3, "noise": 0.7 }
+    ],
+    "wetness": [
+      { "x": [12, 17], "side": "right", "d": [8, 40], "value": 0.7, "feather": 1.5, "noise": 0.4 },
+      { "x": [6.0, 7.2], "side": "left", "value": 0.4, "feather": 0.8 }
+    ]
+  },
+  "kit": [
+    { "asset": "jt_track", "pos": [0, 0, 0], "mesh": "track" },
+    { "asset": "jt_wires", "pos": [6.6, 0, 0], "mesh": "track", "castShadow": false },
+    { "asset": "jt_far_track", "pos": [-27, 0.6, 0] },
+    { "asset": "jt_pole", "pos": [6.6, 0, 20] },
+    { "asset": "jt_sleeper_stack", "pos": [7.6, 0, 36], "rotY": -6 }
+  ],
+  "scatter": [
+    { "species": "weed_plant_02", "count": 14, "band": "L1", "minX": 0, "maxX": 4.5, "scale": [2.8, 3.8], "cluster": 0.5, "spacing": 0.7, "seed": 1 },
+    { "species": "moss_01", "count": 10, "band": "L1", "minX": 0.2, "maxX": 4.6, "scale": [5.5, 7.5], "cluster": 0.6, "spacing": 0.5, "seed": 2 },
+    { "species": "fern_02", "count": 20, "band": "L1", "side": "left", "minX": 5.6, "maxX": 12, "scale": [2.0, 2.9], "cluster": 0.45, "seed": 3 },
+    { "species": "calathea_orbifolia_01", "count": 6, "band": "L1", "side": "left", "minX": 5.4, "maxX": 11, "scale": [2.0, 2.6], "cluster": 0.4, "seed": 4 },
+    { "species": "anthurium_botany_01", "count": 6, "band": "L1", "side": "left", "minX": 5.4, "maxX": 11, "scale": [1.7, 2.2], "cluster": 0.4, "seed": 5 },
+    { "species": "rock_moss_set_02", "count": 4, "band": "L1", "side": "left", "minX": 5.6, "maxX": 12, "scale": [0.8, 1.2], "seed": 6 },
+    { "species": "shrub_02", "count": 4, "band": "L1", "side": "left", "minX": 8, "maxX": 12, "scale": [1.3, 1.7], "seed": 7 },
+    { "species": "tree_stump_01", "count": 1, "band": "L1", "side": "left", "minX": 7, "maxX": 12, "seed": 8 },
+    { "species": "colocasia", "count": 10, "band": "L1", "side": "right", "minX": 7, "maxX": 14.5, "scale": [0.9, 1.2], "cluster": 0.5, "seed": 9 },
+    { "species": "rock_moss_set_01", "count": 4, "band": "L1", "side": "right", "minX": 10, "maxX": 15, "scale": [0.7, 1.1], "seed": 10 },
+    { "species": "rock_moss_set_02", "count": 4, "band": "L1", "side": "right", "minX": 8.5, "maxX": 14, "scale": [0.8, 1.2], "seed": 11 },
+    { "species": "dead_tree_trunk", "count": 1, "band": "L1", "side": "right", "minX": 9, "maxX": 13, "seed": 12 },
+    { "species": "fern_02", "count": 6, "band": "L1", "side": "right", "minX": 5.8, "maxX": 9, "scale": [1.8, 2.4], "seed": 13 },
+    { "species": "island_tree_02", "count": 5, "band": "L2", "side": "left", "minX": 13, "maxX": 18.5, "scale": [1.6, 2.2], "seed": 21 },
+    { "species": "island_tree_02", "count": 3, "band": "L2", "side": "left", "minX": 36, "maxX": 44, "scale": [1.8, 2.4], "seed": 22 },
+    { "species": "coconut_palm", "count": 2, "band": "L2", "side": "left", "minX": 13, "maxX": 20, "scale": [0.85, 1.15], "seed": 23 },
+    { "species": "areca_palm", "count": 2, "band": "L2", "side": "left", "minX": 13, "maxX": 20, "scale": [0.85, 1.12], "seed": 24 },
+    { "species": "pachira_aquatica_01", "count": 2, "band": "L2", "side": "left", "minX": 12.5, "maxX": 18, "scale": [2.6, 3.4], "seed": 25 },
+    { "species": "canopy_giant", "count": 1, "band": "L2", "side": "left", "minX": 44, "maxX": 52, "scale": [0.9, 1.1], "seed": 26 },
+    { "species": "kitul_palm", "count": 2, "band": "L2", "side": "left", "minX": 13, "maxX": 19, "scale": [0.9, 1.1], "seed": 31 },
+    { "species": "coconut_palm", "count": 3, "band": "L2", "side": "right", "minX": 33, "maxX": 40, "scale": [0.9, 1.15], "seed": 27 },
+    { "species": "boulder_01", "count": 3, "band": "L2", "side": "right", "minX": 31, "maxX": 36, "scale": [1.5, 2.4], "seed": 28 },
+    { "species": "island_tree_02", "count": 3, "band": "L2", "side": "right", "minX": 34, "maxX": 44, "scale": [1.8, 2.4], "seed": 29 },
+    { "species": "canopy_giant", "count": 1, "band": "L2", "side": "right", "minX": 40, "maxX": 50, "scale": [0.9, 1.1], "seed": 30 }
+  ],
+  "masks": [
+    { "channel": "debris", "x": [5.2, 9], "side": "both", "value": 0.5, "feather": 1, "noise": 0.5 },
+    { "channel": "grass", "x": [8, 20], "side": "left", "value": 0.3, "feather": 3, "noise": 0.7 },
+    { "channel": "flowers", "x": [8, 13], "side": "right", "d": [6, 42], "value": 0.3, "feather": 2, "noise": 0.6 }
+  ],
+  "water": [
+    { "tag": "river", "shape": { "type": "polygon", "points": [[16.5, 10], [22, 7.5], [28, 8.5], [30.5, 14], [30.5, 34], [28, 40], [22, 41], [16.5, 38], [15.8, 24]], "level": -1.1, "flow": [0, 0, 1] }, "params": { "speed": 0.25, "depth": 0.9, "kind": "slow reach" } }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "rock_face_01",
+ "kind": "rock",
+ "world": "common",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "rock_face_01",
+  "url": "https://polyhaven.com/a/rock_face_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/rock_face_01/rock_face_01_1k.gltf",
+   "polyhaven/rock_face_01/textures/rock_face_01_arm_1k.jpg",
+   "polyhaven/rock_face_01/textures/rock_face_01_nor_gl_1k.jpg",
+   "polyhaven/rock_face_01/textures/rock_face_01_diff_1k.jpg",
+   "polyhaven/rock_face_01/rock_face_01.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  4
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "rock_face_01_lod0.glb",
+   "bytes": 46264,
+   "tris": 2995,
+   "maxTrisPerVariant": 2995,
+   "target": 3000
+  },
+  {
+   "level": 1,
+   "file": "rock_face_01_lod1.glb",
+   "bytes": 17208,
+   "tris": 800,
+   "maxTrisPerVariant": 800,
+   "target": 800
+  }
+ ],
+ "variants": [
+  {
+   "name": "rock_face_01",
+   "bounds": {
+    "min": [
+     -2.134,
+     -0.034,
+     -3.46
+    ],
+    "max": [
+     2.809,
+     3.528,
+     0.361
+    ],
+    "center": [
+     0.338,
+     1.747,
+     -1.549
+    ],
+    "radius": 3.259,
+    "radiusXZ": 3.777,
+    "height": 3.563
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "rock_face_01",
+    "tris": 2995,
+    "verts": 4079,
+    "target": 3000
+   },
+   "lod1": {
+    "mesh": "rock_face_01",
+    "tris": 800,
+    "verts": 1295,
+    "target": 800
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "rock_face_01",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.879,
+   "textures": {
+    "albedo": "rock_face_01_albedo.ktx2",
+    "normal": "rock_face_01_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "rock_face_01_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    1024,
+    1024
+   ],
+   "mips": 11,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.879 (material roughnessFactor)",
+   "bytes": 224790
+  },
+  {
+   "file": "rock_face_01_normal.ktx2",
+   "role": "normal",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 109442
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   32.6
+  ],
+  "lod1": [
+   32.6,
+   114.1
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

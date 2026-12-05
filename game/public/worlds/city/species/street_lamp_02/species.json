@@ -1,0 +1,182 @@
+{
+ "id": "street_lamp_02",
+ "kind": "prop",
+ "world": "city",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "street_lamp_02",
+  "url": "https://polyhaven.com/a/street_lamp_02",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/street_lamp_02/street_lamp_02_1k.gltf",
+   "polyhaven/street_lamp_02/textures/street_lamp_02_diff_1k.jpg",
+   "polyhaven/street_lamp_02/textures/street_lamp_02_arm_1k.jpg",
+   "polyhaven/street_lamp_02/street_lamp_02.bin",
+   "polyhaven/street_lamp_02/textures/street_lamp_02_nor_gl_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "street_lamp_02_lod0.glb",
+   "bytes": 26280,
+   "tris": 2041,
+   "maxTrisPerVariant": 2041,
+   "target": 2000
+  },
+  {
+   "level": 1,
+   "file": "street_lamp_02_lod1.glb",
+   "bytes": 14364,
+   "tris": 614,
+   "maxTrisPerVariant": 614,
+   "target": 600
+  }
+ ],
+ "variants": [
+  {
+   "name": "street_lamp_02",
+   "bounds": {
+    "min": [
+     -0.193,
+     -0.393,
+     0
+    ],
+    "max": [
+     0.193,
+     1.277,
+     0.807
+    ],
+    "center": [
+     0,
+     0.442,
+     0.403
+    ],
+    "radius": 0.927,
+    "radiusXZ": 0.827,
+    "height": 1.67
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "street_lamp_02",
+    "tris": 2041,
+    "verts": 1871,
+    "target": 2000
+   },
+   "lod1": {
+    "mesh": "street_lamp_02",
+    "tris": 614,
+    "verts": 744,
+    "target": 600
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "street_lamp_02",
+   "family": "world-metal",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": "ORM green",
+   "textures": {
+    "albedo": "street_lamp_02_albedo.ktx2",
+    "normal": "street_lamp_02_normal.ktx2",
+    "orm": "street_lamp_02_orm.ktx2"
+   }
+  },
+  {
+   "name": "street_lamp_02_glass",
+   "family": "glass",
+   "shaderFamily": "WorldMaterial (transparent)",
+   "alphaMode": "BLEND",
+   "doubleSided": true,
+   "roughness": 0.08,
+   "textures": {}
+  },
+  {
+   "name": "street_lamp_02_bulb",
+   "family": "emissive",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.5,
+   "textures": {}
+  }
+ ],
+ "textures": [
+  {
+   "file": "street_lamp_02_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), no alpha; roughness and metalness come from the ORM map",
+   "bytes": 48390
+  },
+  {
+   "file": "street_lamp_02_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 6933
+  },
+  {
+   "file": "street_lamp_02_orm.ktx2",
+   "role": "orm",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "R occlusion, G roughness, B metalness (glTF ORM)",
+   "bytes": 25396
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   9.3
+  ],
+  "lod1": [
+   9.3,
+   32.4
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

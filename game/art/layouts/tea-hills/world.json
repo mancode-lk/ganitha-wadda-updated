@@ -1,0 +1,725 @@
+{
+ "$schema": "../_schema.json",
+ "kind": "world",
+ "zone": "tea-hills",
+ "title": "Misty estate (Tea Hills, levels 31-40)",
+ "notes": "WP13 (DESIGN 10.4), written by scripts/world/layout_tea.mjs. Kid scale 1.3x. A cobbled 4-lane estate road (tt_track: cobblestone_floor_08, stone gutters at x = -2, 0, 2, 0.5 m mossy stone walls) along a hillside contour: terraced tea slopes rise on the left, the valley falls away on the right with the lower railway on a shelf at x = +22, y = -2.4 (tt_far_line on every chunk; the blue train crosses the S1 viaduct). 3D tea hedge rows (tea_trim tea band) stand at |x| 6.4-13.6; beyond 14 m the tea_rows terrain texture draws the rows on 2 m treads. Valley mist below the road is drawn by the zone module (zones/tea-hills). Lightmaps ship ETC1S for both skies.",
+ "loop": [
+  "t_r1_terraces",
+  "t_r2_valley",
+  "t_r3_pluckers",
+  "t_s1_viaduct",
+  "t_r4_eucalyptus",
+  "t_r5_stream",
+  "t_s2_factory",
+  "t_r6_bungalow",
+  "t_r7_outcrop",
+  "t_r8_hairpin",
+  "t_s3_waterfall"
+ ],
+ "kit": "D:/ganitha/assets-build/tea-hills/kit/tea_kit.glb",
+ "species": [
+  "art/species/tea-hills.json"
+ ],
+ "placeholders": {},
+ "speciesPacks": [
+  "public/worlds/tea-hills/species",
+  "public/common/species",
+  "public/worlds/jungle/species",
+  "public/worlds/city/species"
+ ],
+ "skies": {
+  "main": {
+   "sky": "sky/main/sky.json",
+   "lut": "../../common/luts/highland-mist.png",
+   "dusk": false
+  },
+  "finale": {
+   "sky": "sky/finale/sky.json",
+   "lut": "../../common/luts/sunrise-rays.png",
+   "dusk": false
+  }
+ },
+ "joinProfile": [
+  [
+   -60,
+   22
+  ],
+  [
+   -58,
+   22
+  ],
+  [
+   -56,
+   19.27
+  ],
+  [
+   -54,
+   19.27
+  ],
+  [
+   -52,
+   16.68
+  ],
+  [
+   -50,
+   16.68
+  ],
+  [
+   -48,
+   14.24
+  ],
+  [
+   -46,
+   14.24
+  ],
+  [
+   -44,
+   11.95
+  ],
+  [
+   -42,
+   11.95
+  ],
+  [
+   -40,
+   9.8
+  ],
+  [
+   -38,
+   9.8
+  ],
+  [
+   -36,
+   7.8
+  ],
+  [
+   -34,
+   7.8
+  ],
+  [
+   -32,
+   5.95
+  ],
+  [
+   -30,
+   5.95
+  ],
+  [
+   -28,
+   4.24
+  ],
+  [
+   -26,
+   4.24
+  ],
+  [
+   -24,
+   2.68
+  ],
+  [
+   -22,
+   2.68
+  ],
+  [
+   -20,
+   1.27
+  ],
+  [
+   -18,
+   1.27
+  ],
+  [
+   -16,
+   0
+  ],
+  [
+   -14,
+   0
+  ],
+  [
+   14,
+   0
+  ],
+  [
+   15.5,
+   -0.5
+  ],
+  [
+   17.5,
+   -1.6
+  ],
+  [
+   19.5,
+   -2.4
+  ],
+  [
+   24.5,
+   -2.4
+  ],
+  [
+   27,
+   -3.5
+  ],
+  [
+   30,
+   -5.2
+  ],
+  [
+   34,
+   -7.2
+  ],
+  [
+   38,
+   -8.2
+  ],
+  [
+   42,
+   -8.4
+  ],
+  [
+   48,
+   -7.6
+  ],
+  [
+   54,
+   -6
+  ],
+  [
+   60,
+   -4
+  ]
+ ],
+ "terrainLayers": [
+  "tea_rows",
+  "laterite",
+  "rocky_trail"
+ ],
+ "materials": {
+  "tea_rows": {
+   "color": [
+    0.06,
+    0.12,
+    0.035
+   ],
+   "roughness": 0.82,
+   "tile": 3.6,
+   "maps": {
+    "albedo": "assets-build/tea-hills/tex/tea_rows_albedo.png",
+    "nh": "assets-build/tea-hills/tex/tea_rows_nh.png"
+   },
+   "size": 512,
+   "source": [
+    "LeafSet024",
+    "custom"
+   ],
+   "notes": "custom terrain layer of kit_tea.py: two tea hedge rows per 3.6 m running along the track, laterite furrows, height in nh.B"
+  },
+  "laterite": {
+   "color": [
+    0.108,
+    0.041,
+    0.023
+   ],
+   "roughness": 0.9,
+   "tile": 2,
+   "texture": "red_laterite_soil_stones",
+   "source": [
+    "red_laterite_soil_stones"
+   ]
+  },
+  "rocky_trail": {
+   "color": [
+    0.12,
+    0.1,
+    0.08
+   ],
+   "roughness": 0.9,
+   "tile": 3,
+   "texture": "rocky_trail",
+   "source": [
+    "rocky_trail"
+   ]
+  },
+  "cobble": {
+   "color": [
+    0.16,
+    0.15,
+    0.13
+   ],
+   "roughness": 0.8,
+   "tile": 2.4,
+   "texture": "cobblestone_floor_08",
+   "source": [
+    "cobblestone_floor_08"
+   ],
+   "notes": "track bed; box UVs (metres / 2.4) baked by kit_tea.py"
+  },
+  "stone_wall": {
+   "color": [
+    0.14,
+    0.14,
+    0.11
+   ],
+   "roughness": 0.85,
+   "tile": 3,
+   "texture": "mossy_stone_wall",
+   "source": [
+    "mossy_stone_wall"
+   ]
+  },
+  "rock_wall": {
+   "color": [
+    0.0697,
+    0.0382,
+    0.0173
+   ],
+   "roughness": 0.85,
+   "tile": 4,
+   "texture": "rock_wall_10",
+   "source": [
+    "rock_wall_10"
+   ]
+  },
+  "tea_trim": {
+   "color": [
+    0.16,
+    0.13,
+    0.07
+   ],
+   "roughness": 0.7,
+   "metalness": 0,
+   "tile": 1,
+   "maps": {
+    "albedo": "assets-build/tea-hills/kit/trim_albedo.png",
+    "normal": "assets-build/tea-hills/kit/trim_normal.png",
+    "orm": "assets-build/tea-hills/kit/trim_orm.png"
+   },
+   "size": 1024,
+   "source": [
+    "white_plaster_rough_01",
+    "corrugated_iron_02",
+    "mossy_stone_wall",
+    "rock_wall_10",
+    "weathered_planks",
+    "gravel_stones",
+    "cobblestone_floor_08",
+    "LeafSet024",
+    "rusty_metal_02",
+    "custom"
+   ],
+   "notes": "Trim atlas of kit_tea.py (bands: plaster, roof, stone, rock, wood, planks, gravel, cobble, tea hedge, rust, 16 swatches)."
+  },
+  "window_glow": {
+   "color": [
+    0.9,
+    0.78,
+    0.55
+   ],
+   "roughness": 0.3,
+   "tile": 1,
+   "emissive": [
+    1,
+    0.72,
+    0.42
+   ],
+   "emissiveIntensity": 2.5,
+   "source": [
+    "custom"
+   ],
+   "notes": "warm factory and bungalow windows"
+  },
+  "far_tea": {
+   "color": [
+    0.06,
+    0.12,
+    0.035
+   ],
+   "roughness": 0.85,
+   "tile": 7.2,
+   "maps": {
+    "albedo": "assets-build/tea-hills/tex/tea_rows_albedo.png",
+    "nh": "assets-build/tea-hills/tex/tea_rows_nh.png"
+   },
+   "size": 256,
+   "source": [
+    "LeafSet024",
+    "custom"
+   ],
+   "notes": "far strips: the tea rows at twice the scale"
+  },
+  "far_ground": {
+   "color": [
+    0.06,
+    0.1,
+    0.04
+   ],
+   "roughness": 0.95,
+   "tile": 7.2,
+   "maps": {
+    "albedo": "assets-build/tea-hills/tex/tea_rows_albedo.png",
+    "nh": "assets-build/tea-hills/tex/tea_rows_nh.png"
+   },
+   "size": 256,
+   "source": [
+    "LeafSet024",
+    "custom"
+   ],
+   "notes": "landmark base mound"
+  },
+  "peak_rock": {
+   "color": [
+    0.2,
+    0.19,
+    0.17
+   ],
+   "roughness": 0.9,
+   "tile": 12,
+   "texture": "rock_wall_10",
+   "source": [
+    "rock_wall_10"
+   ]
+  },
+  "tea_leaf": {
+   "color": [
+    0.18,
+    0.31,
+    0.06
+   ],
+   "roughness": 0.45,
+   "tile": 1,
+   "texture": "LeafSet024",
+   "source": [
+    "LeafSet024"
+   ],
+   "notes": "tea bush leaf cards, alpha test 0.5"
+  },
+  "tea_leaf_solid": {
+   "color": [
+    0.12,
+    0.22,
+    0.04
+   ],
+   "roughness": 0.5,
+   "tile": 1,
+   "texture": "LeafSet024",
+   "source": [
+    "LeafSet024"
+   ],
+   "notes": "opaque tea bush core (UVs inside the leaf interiors)"
+  },
+  "gum_leaf": {
+   "color": [
+    0.16,
+    0.2,
+    0.12
+   ],
+   "roughness": 0.5,
+   "tile": 1,
+   "texture": "LeafSet024",
+   "source": [
+    "LeafSet024"
+   ],
+   "notes": "eucalyptus leaf cards"
+  },
+  "oak_leaf": {
+   "color": [
+    0.14,
+    0.24,
+    0.06
+   ],
+   "roughness": 0.5,
+   "tile": 1,
+   "texture": "LeafSet026",
+   "source": [
+    "LeafSet026"
+   ],
+   "notes": "silver oak fern-like leaf cards"
+  },
+  "oak_bark": {
+   "color": [
+    0.11,
+    0.09,
+    0.07
+   ],
+   "roughness": 0.9,
+   "tile": 2.2,
+   "texture": "bark_willow_02",
+   "source": [
+    "bark_willow_02"
+   ]
+  },
+  "gum_bark": {
+   "color": [
+    0.36,
+    0.33,
+    0.28
+   ],
+   "roughness": 0.8,
+   "tile": 2.5,
+   "texture": "bark_bluegum",
+   "source": [
+    "bark_bluegum"
+   ]
+  }
+ },
+ "farStrips": {
+  "variants": 3,
+  "length": 64,
+  "xInner": 40,
+  "xOuter": 160,
+  "profile": [
+   [
+    40,
+    -8.4
+   ],
+   [
+    48,
+    -7.6
+   ],
+   [
+    60,
+    -4
+   ],
+   [
+    80,
+    4
+   ],
+   [
+    110,
+    18
+   ],
+   [
+    135,
+    30
+   ],
+   [
+    160,
+    42
+   ]
+  ],
+  "noise": {
+   "amp": 5,
+   "scale": 26,
+   "octaves": 3,
+   "seed": 13
+  },
+  "material": "far_tea",
+  "impostors": [
+   {
+    "species": "silver_oak",
+    "count": 22,
+    "scale": [
+     0.85,
+     1.15
+    ]
+   },
+   {
+    "species": "eucalyptus",
+    "count": 10,
+    "scale": [
+     0.9,
+     1.1
+    ]
+   }
+  ],
+  "seed": 131
+ },
+ "backdrop": {
+  "radius": 900,
+  "cameraY": 4.1,
+  "elMin": -8,
+  "elMax": 37,
+  "width": 8192,
+  "height": 1024,
+  "samples": 24,
+  "ground": [
+   0.05,
+   0.08,
+   0.035
+  ],
+  "ridges": [
+   {
+    "distance": [
+     380,
+     560
+    ],
+    "azimuth": [
+     -180,
+     180
+    ],
+    "height": [
+     40,
+     110
+    ],
+    "scale": 140,
+    "color": [
+     0.05,
+     0.09,
+     0.035
+    ],
+    "seed": 31,
+    "trees": 30
+   },
+   {
+    "distance": [
+     600,
+     800
+    ],
+    "azimuth": [
+     -180,
+     180
+    ],
+    "height": [
+     80,
+     190
+    ],
+    "scale": 230,
+    "color": [
+     0.07,
+     0.1,
+     0.06
+    ],
+    "seed": 32,
+    "trees": 18
+   },
+   {
+    "distance": [
+     850,
+     1150
+    ],
+    "azimuth": [
+     -180,
+     180
+    ],
+    "height": [
+     160,
+     340
+    ],
+    "scale": 360,
+    "color": [
+     0.1,
+     0.12,
+     0.11
+    ],
+    "seed": 33,
+    "trees": 6
+   }
+  ],
+  "landmarks": []
+ },
+ "landmarks": [
+  {
+   "id": "peak",
+   "asset": "tea_peak",
+   "distance": 720,
+   "azimuth": -24,
+   "height": 240,
+   "approach": 0.2
+  }
+ ],
+ "life": {
+  "note": "Opaque block for WP10 (DESIGN 10.4 Life). Paths never enter the camera-to-gate volume (|x| <= 5.2 m, up to 5.5 m) while a question is active. Valley mist sheets below the road are drawn by the tea-hills zone module.",
+  "mistBanks": {
+   "count": 6,
+   "side": "right",
+   "y": [
+    -7,
+    -4
+   ],
+   "x": [
+    26,
+    70
+   ],
+   "belowTrack": true
+  },
+  "mynaFlocks": {
+   "count": 2,
+   "size": 9,
+   "look": "brown mynas with yellow eye patches",
+   "height": [
+    6,
+    22
+   ]
+  },
+  "butterflies": {
+   "count": 10,
+   "chunks": [
+    "t_r6_bungalow",
+    "t_r3_pluckers",
+    "t_r1_terraces"
+   ]
+  },
+  "chimneySmoke": {
+   "chunk": "t_s2_factory",
+   "at": [
+    -27.4,
+    26.8,
+    10
+   ]
+  },
+  "clothesline": {
+   "chunk": "t_r6_bungalow",
+   "from": [
+    -22,
+    0,
+    16
+   ],
+   "to": [
+    -22,
+    0,
+    22
+   ],
+   "height": 2
+  },
+  "motes": 80,
+  "train": {
+   "mover": "tea_train",
+   "chunk": "t_s1_viaduct",
+   "periodSeconds": 40,
+   "line": "x = +22, y = -2.4 (lower railway, viaduct in S1)"
+  },
+  "lightShafts": {
+   "finale": "sunrise"
+  },
+  "mist": {
+   "waterfallSpray": [
+    "t_s3_waterfall",
+    "t_r5_stream"
+   ]
+  },
+  "glowStrength": 0.7
+ },
+ "windStrength": 0.4,
+ "grassPalette": {
+  "base": [
+   0.03,
+   0.08,
+   0.02
+  ],
+  "tip": [
+   0.16,
+   0.3,
+   0.06
+  ],
+  "dry": [
+   0.26,
+   0.24,
+   0.1
+  ]
+ },
+ "gateSkin": "mossy-stone-brass",
+ "obstacleSkin": "tea",
+ "budgetMB": 19,
+ "lightmapCodec": {
+  "main": "etc1s",
+  "finale": "etc1s"
+ },
+ "bake": {
+  "samples": 128,
+  "sunSamples": 24,
+  "bounces": 3,
+  "denoise": true,
+  "neighbours": 2
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "speedLines",
+ "class": "screen",
+ "durationS": 0.4,
+ "notes": "Top speed (§15): thin streaks at the screen edges only, outside the central 60 %; off under Reduce motion (R8).",
+ "budget": 1,
+ "emitters": [
+  {
+   "name": "line",
+   "blend": "add",
+   "cells": [
+    15,
+    15
+   ],
+   "frameMode": "fixed",
+   "billboard": "screen",
+   "anchor": "world",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "lifeS": [
+    0.22,
+    0.32
+   ],
+   "speedMps": [
+    2.5,
+    3.5
+   ],
+   "sizeM": [
+    0.014,
+    0.02
+   ],
+   "sizeEnd": 1,
+   "colors": [
+    "#F5F7FF"
+   ],
+   "alpha": [
+    0.55,
+    0
+   ],
+   "intensity": 1.6,
+   "fade": [
+    0.15,
+    0.4
+   ],
+   "stretch": 14
+  }
+ ]
+}

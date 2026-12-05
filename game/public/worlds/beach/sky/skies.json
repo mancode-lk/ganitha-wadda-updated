@@ -1,0 +1,34 @@
+{
+ "schema": "ganitha.sky-index/1",
+ "zone": "beach",
+ "skies": {
+  "main": {
+   "levels": [
+    11,
+    17
+   ],
+   "json": "main/sky.json",
+   "source": "qwantani_late_afternoon_puresky",
+   "timeOfDay": {
+    "id": "late-afternoon",
+    "label": "Late afternoon"
+   },
+   "grade": "golden-postcard",
+   "bytes": 2330994
+  },
+  "finale": {
+   "levels": [
+    18,
+    20
+   ],
+   "json": "finale/sky.json",
+   "source": "qwantani_sunset_puresky",
+   "timeOfDay": {
+    "id": "sunset",
+    "label": "Sunset"
+   },
+   "grade": "sunset-glitter",
+   "bytes": 2362616
+  }
+ }
+}

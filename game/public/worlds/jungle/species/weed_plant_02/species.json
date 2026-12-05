@@ -1,0 +1,224 @@
+{
+ "id": "weed_plant_02",
+ "kind": "plant",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "weed_plant_02",
+  "url": "https://polyhaven.com/a/weed_plant_02",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/weed_plant_02/weed_plant_02_1k.gltf",
+   "polyhaven/weed_plant_02/textures/weed_plant_02_diff_1k.jpg",
+   "polyhaven/weed_plant_02/textures/weed_plant_02_nor_gl_1k.jpg",
+   "polyhaven/weed_plant_02/textures/weed_plant_02_arm_1k.jpg",
+   "polyhaven/weed_plant_02/weed_plant_02.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1,
+  1.4
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "weed_plant_02_lod0.glb",
+   "bytes": 24784,
+   "tris": 1798,
+   "maxTrisPerVariant": 600,
+   "target": 600
+  },
+  {
+   "level": 1,
+   "file": "weed_plant_02_lod1.glb",
+   "bytes": 14120,
+   "tris": 600,
+   "maxTrisPerVariant": 200,
+   "target": 200
+  }
+ ],
+ "variants": [
+  {
+   "name": "weed_plant_02_a",
+   "bounds": {
+    "min": [
+     -0.166,
+     -0.009,
+     -0.179
+    ],
+    "max": [
+     0.053,
+     0.064,
+     0.112
+    ],
+    "center": [
+     -0.057,
+     0.028,
+     -0.033
+    ],
+    "radius": 0.171,
+    "radiusXZ": 0.206,
+    "height": 0.072
+   },
+   "offsetApplied": [
+    -0.0806,
+    0,
+    -0.0677
+   ],
+   "lod0": {
+    "mesh": "weed_plant_02_a",
+    "tris": 600,
+    "verts": 407,
+    "target": 600
+   },
+   "lod1": {
+    "mesh": "weed_plant_02_a",
+    "tris": 200,
+    "verts": 165,
+    "target": 200
+   }
+  },
+  {
+   "name": "weed_plant_02_b",
+   "bounds": {
+    "min": [
+     -0.097,
+     -0.001,
+     -0.106
+    ],
+    "max": [
+     0.091,
+     0.066,
+     0.092
+    ],
+    "center": [
+     -0.003,
+     0.032,
+     -0.007
+    ],
+    "radius": 0.119,
+    "radiusXZ": 0.118,
+    "height": 0.067
+   },
+   "offsetApplied": [
+    -0.5216,
+    0,
+    0.005
+   ],
+   "lod0": {
+    "mesh": "weed_plant_02_b",
+    "tris": 599,
+    "verts": 396,
+    "target": 600
+   },
+   "lod1": {
+    "mesh": "weed_plant_02_b",
+    "tris": 200,
+    "verts": 157,
+    "target": 200
+   }
+  },
+  {
+   "name": "weed_plant_02_c",
+   "bounds": {
+    "min": [
+     -0.071,
+     -0.002,
+     -0.079
+    ],
+    "max": [
+     0.072,
+     0.053,
+     0.064
+    ],
+    "center": [
+     0,
+     0.026,
+     -0.007
+    ],
+    "radius": 0.102,
+    "radiusXZ": 0.094,
+    "height": 0.055
+   },
+   "offsetApplied": [
+    -1.0087,
+    0,
+    -0.0113
+   ],
+   "lod0": {
+    "mesh": "weed_plant_02_c",
+    "tris": 599,
+    "verts": 390,
+    "target": 600
+   },
+   "lod1": {
+    "mesh": "weed_plant_02_c",
+    "tris": 200,
+    "verts": 149,
+    "target": 200
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "weed_plant_02",
+   "family": "leaf-cutout",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "weed_plant_02_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "weed_plant_02_albedo.ktx2",
+   "role": "albedo+coverage",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), A coverage (alpha test / alpha-to-coverage at 0.5)",
+   "bytes": 32628
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.03,
+  "flutterScale": 1,
+  "frondBend": false,
+  "worldStrength": 0.25,
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Weeds between the sleepers (keep them outside |x| <= 4.6 m above 0.35 m)."
+ ]
+}

@@ -1,0 +1,243 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "b_r1_open",
+  "theme": "R1 Open beach: the sandy boardwalk, wide dry sand to the sea on the right, dune grass and leaning palms on the left, driftwood, a lifebuoy post; the two offshore boats are anchored to this chunk",
+  "length": 48,
+  "seed": 3101,
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 24,
+        "profile": [
+          [-60, 3.4],
+          [-44, 2.6],
+          [-30, 1.4],
+          [-20, 0.55],
+          [-16, 0.14],
+          [-12, 0.04],
+          [-6, 0],
+          [6, 0],
+          [12, 0.04],
+          [14.5, 0.1],
+          [16.8, 0.15],
+          [18.6, 0.11],
+          [20.1, 0.03],
+          [22.1, -0.25],
+          [25.6, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.2,
+      "scale": 14,
+      "octaves": 3,
+      "fromX": 22,
+      "seed": 101
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [18.1, 60],
+        "side": "right",
+        "value": 1,
+        "feather": 2.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [18, 60],
+        "side": "left",
+        "value": 0.85,
+        "feather": 5,
+        "noise": 0.6
+      },
+      {
+        "layer": 2,
+        "x": [9, 16],
+        "side": "left",
+        "value": 0.35,
+        "feather": 2,
+        "noise": 0.7
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "bt_track_sandy",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "bt_driftwood",
+      "pos": [13, 0.08, 18],
+      "rotY": 25
+    },
+    {
+      "asset": "bt_driftwood",
+      "pos": [-11, 0.05, 40],
+      "rotY": -60
+    },
+    {
+      "asset": "bt_buoy_post",
+      "pos": [6.4, 0, 30],
+      "rotY": 180
+    }
+  ],
+  "scatter": [
+    {
+      "species": "grass_bermuda_01",
+      "count": 40,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 1
+    },
+    {
+      "species": "grass_bermuda_01",
+      "count": 10,
+      "band": "L1",
+      "side": "right",
+      "minX": 5.4,
+      "maxX": 9,
+      "scale": [1.4, 2],
+      "cluster": 0.5,
+      "spacing": 0.5,
+      "seed": 2
+    },
+    {
+      "species": "shrub_04",
+      "count": 10,
+      "band": "L1",
+      "side": "left",
+      "minX": 7,
+      "maxX": 16,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "seed": 3
+    },
+    {
+      "species": "shrub_02",
+      "count": 4,
+      "band": "L1",
+      "side": "left",
+      "minX": 10,
+      "maxX": 18,
+      "scale": [1.2, 1.6],
+      "seed": 4
+    },
+    {
+      "species": "lambis_shell",
+      "count": 10,
+      "band": "L1",
+      "side": "right",
+      "minX": 5.6,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "seed": 5
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 4,
+      "band": "L2",
+      "side": "left",
+      "minX": 9,
+      "maxX": 26,
+      "scale": [0.85, 1.1],
+      "seed": 21
+    },
+    {
+      "species": "beach_palm_b",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 12,
+      "maxX": 32,
+      "scale": [0.9, 1.05],
+      "seed": 22
+    },
+    {
+      "species": "coconut_palm",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 20,
+      "maxX": 40,
+      "scale": [0.9, 1.1],
+      "seed": 23
+    },
+    {
+      "species": "namaqualand_boulder_05",
+      "count": 2,
+      "band": "L1",
+      "side": "right",
+      "minX": 14,
+      "maxX": 17,
+      "scale": [1.6, 2.5],
+      "seed": 24
+    },
+    {
+      "species": "boulder_01",
+      "count": 1,
+      "band": "L2",
+      "side": "left",
+      "minX": 18,
+      "maxX": 30,
+      "scale": [1.4, 2],
+      "seed": 25
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [7, 40],
+      "side": "left",
+      "value": 0.55,
+      "feather": 3,
+      "noise": 0.6
+    },
+    {
+      "channel": "debris",
+      "x": [6, 26],
+      "side": "right",
+      "value": 0.5,
+      "feather": 2,
+      "noise": 0.6
+    }
+  ],
+  "movers": [
+    {
+      "asset": "beach_sailboat",
+      "path": [
+        [112, 0.45, -330],
+        [112, 0.45, 378]
+      ],
+      "period": 95,
+      "phase": 0.1
+    },
+    {
+      "asset": "beach_oruwa_sail",
+      "path": [
+        [74, 0.4, 378],
+        [74, 0.4, -330]
+      ],
+      "period": 130,
+      "phase": 0.55
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "schema": "ganitha.materials-index/1",
+  "generator": "scripts/assets/textures.mjs",
+  "built": "2026-11-29",
+  "pack": "city",
+  "totalBytes": 2824008,
+  "gpuBytesASTCIfAllResident": {
+    "low": 7952448,
+    "medium": 11098176,
+    "high": 11098176,
+    "ultra": 11098176
+  },
+  "budgets": {
+    "city": {
+      "budgetBytes": 3000000,
+      "bytes": 2824008
+    }
+  },
+  "materials": [
+    {
+      "id": "asphalt_02",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "asphalt_02/",
+      "bytes": 705694,
+      "maps": {
+        "albedoRough": "asphalt_02/albedo_rough.ktx2",
+        "normalHeight": "asphalt_02/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "AsphaltDamageSet001",
+      "class": "decal",
+      "family": "Decal",
+      "dir": "AsphaltDamageSet001/",
+      "bytes": 258936,
+      "maps": {
+        "albedoAlpha": "AsphaltDamageSet001/albedo_alpha.ktx2",
+        "normal": "AsphaltDamageSet001/normal.ktx2"
+      },
+      "tilingMetres": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "blue_plaster_weathered",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "blue_plaster_weathered/",
+      "bytes": 109867,
+      "maps": {
+        "albedoRough": "blue_plaster_weathered/albedo_rough.ktx2",
+        "normal": "blue_plaster_weathered/normal.ktx2"
+      },
+      "tilingMetres": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "concrete_floor_01",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "concrete_floor_01/",
+      "bytes": 161808,
+      "maps": {
+        "albedoRough": "concrete_floor_01/albedo_rough.ktx2",
+        "normal": "concrete_floor_01/normal.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "concrete_pavers",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "concrete_pavers/",
+      "bytes": 338499,
+      "maps": {
+        "albedoRough": "concrete_pavers/albedo_rough.ktx2",
+        "normalHeight": "concrete_pavers/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "concrete_tile_facade",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "concrete_tile_facade/",
+      "bytes": 99406,
+      "maps": {
+        "albedoRough": "concrete_tile_facade/albedo_rough.ktx2",
+        "normal": "concrete_tile_facade/normal.ktx2"
+      },
+      "tilingMetres": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "painted_metal_shutter",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "painted_metal_shutter/",
+      "bytes": 168239,
+      "maps": {
+        "albedoRough": "painted_metal_shutter/albedo_rough.ktx2",
+        "normal": "painted_metal_shutter/normal.ktx2"
+      },
+      "tilingMetres": [
+        2.6,
+        2.6
+      ]
+    },
+    {
+      "id": "painted_plaster_wall",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "painted_plaster_wall/",
+      "bytes": 94931,
+      "maps": {
+        "albedoRough": "painted_plaster_wall/albedo_rough.ktx2",
+        "normal": "painted_plaster_wall/normal.ktx2"
+      },
+      "tilingMetres": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "red_brick_03",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "red_brick_03/",
+      "bytes": 168434,
+      "maps": {
+        "albedoRough": "red_brick_03/albedo_rough.ktx2",
+        "normal": "red_brick_03/normal.ktx2"
+      },
+      "tilingMetres": [
+        2.6,
+        2.6
+      ]
+    },
+    {
+      "id": "red_plaster_weathered",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "red_plaster_weathered/",
+      "bytes": 193282,
+      "maps": {
+        "albedoRough": "red_plaster_weathered/albedo_rough.ktx2",
+        "normal": "red_plaster_weathered/normal.ktx2"
+      },
+      "tilingMetres": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "RoadLines007",
+      "class": "decal",
+      "family": "Decal",
+      "dir": "RoadLines007/",
+      "bytes": 76744,
+      "maps": {
+        "albedoAlpha": "RoadLines007/albedo_alpha.ktx2",
+        "normal": "RoadLines007/normal.ktx2"
+      },
+      "tilingMetres": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "RoadLines010",
+      "class": "decal",
+      "family": "Decal",
+      "dir": "RoadLines010/",
+      "bytes": 122233,
+      "maps": {
+        "albedoAlpha": "RoadLines010/albedo_alpha.ktx2",
+        "normal": "RoadLines010/normal.ktx2"
+      },
+      "tilingMetres": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "white_stucco_02",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "white_stucco_02/",
+      "bytes": 168364,
+      "maps": {
+        "albedoRough": "white_stucco_02/albedo_rough.ktx2",
+        "normal": "white_stucco_02/normal.ktx2"
+      },
+      "tilingMetres": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "yellow_plaster_02",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "yellow_plaster_02/",
+      "bytes": 157571,
+      "maps": {
+        "albedoRough": "yellow_plaster_02/albedo_rough.ktx2",
+        "normal": "yellow_plaster_02/normal.ktx2"
+      },
+      "tilingMetres": [
+        3,
+        3
+      ]
+    }
+  ]
+}

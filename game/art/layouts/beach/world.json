@@ -1,0 +1,317 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "world",
+  "zone": "beach",
+  "title": "Golden coast (Beach, levels 11-20)",
+  "notes": "WP12 (DESIGN 10.2). Kid scale 1.3x (9.1). The track is a 4-lane boardwalk (bt_track*: bleached deck boards across the run, dark tarred battens at the lane boundaries x = 0, +-2, +-4.2 for R5, a rope railing at |x| 4.98, 0.82 m). Land and dunes on the left (-x), the sea on the right (+x): every chunk keeps the sand above the ocean's near level (0.05 m) out to x >= 22 and crosses it at x 26-31, so WP10's ocean (shoreX 30, its grid starts 9 m landward) meets the sand along the baked shoreline (world.json 'ocean' block, injected by scripts/world/finish_pack_beach_city.mjs). Track and structures share one trim atlas (beach_trim). Lightmaps ship as ETC1S for both skies (no dusk groups: the beach finale is a sunset).",
+  "loop": ["b_r1_open", "b_r2_dunes", "b_r3_cove", "b_s1_pier", "b_r4_village", "b_r5_cabanas", "b_s2_fort", "b_r6_grove", "b_r7_lifeguard", "b_r8_seawall", "b_s3_lagoon"],
+  "kit": "D:/ganitha/assets-build/beach/kit/beach_kit.glb",
+  "species": [
+    "art/species/beach.json",
+    "art/species/jungle.json"
+  ],
+  "speciesPacks": [
+    "public/worlds/beach/species",
+    "public/common/species"
+  ],
+  "placeholders": {
+    "ph_palm": {
+      "shape": "palm",
+      "height": 13,
+      "radius": 4.5,
+      "color": [0.07, 0.13, 0.03],
+      "trunk": [0.16, 0.13, 0.1],
+      "wind": "palm",
+      "shadow": "layer2"
+    },
+    "ph_bush": {
+      "shape": "bush",
+      "height": 1.2,
+      "radius": 0.9,
+      "color": [0.08, 0.13, 0.04],
+      "wind": "shrub"
+    }
+  },
+  "skies": {
+    "main": {
+      "sky": "sky/main/sky.json",
+      "lut": "../../common/luts/golden-postcard.png",
+      "dusk": false
+    },
+    "finale": {
+      "sky": "sky/finale/sky.json",
+      "lut": "../../common/luts/sunset-glitter.png",
+      "dusk": false
+    }
+  },
+  "joinProfile": [
+    [-60, 3.2],
+    [-44, 2.4],
+    [-30, 1.3],
+    [-20, 0.5],
+    [-16, 0.12],
+    [-14, 0],
+    [14, 0],
+    [15, 0.1],
+    [16.5, 0.15],
+    [18, 0.11],
+    [19.5, 0.03],
+    [21.5, -0.25],
+    [25, -0.7],
+    [32, -1.45],
+    [42, -2.3],
+    [60, -3.2]
+  ],
+  "terrainLayers": ["beach_sand", "wet_sand", "dune_grass"],
+  "materials": {
+    "beach_sand": {
+      "color": [0.43, 0.36, 0.26],
+      "roughness": 0.95,
+      "tile": 3,
+      "texture": "coast_sand_01",
+      "source": ["coast_sand_01"]
+    },
+    "wet_sand": {
+      "color": [0.24, 0.2, 0.15],
+      "roughness": 0.55,
+      "tile": 3,
+      "texture": "coast_sand_05",
+      "source": ["coast_sand_05"]
+    },
+    "dune_grass": {
+      "color": [0.2, 0.19, 0.1],
+      "roughness": 0.92,
+      "tile": 6,
+      "maps": {
+        "albedo": "assets-src/cc0/polyhaven/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg",
+        "normal": "assets-src/cc0/polyhaven/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg"
+      },
+      "size": 512,
+      "source": ["aerial_grass_rock"],
+      "notes": "third terrain layer (dune grass behind the beach), far strips and the lighthouse headland top"
+    },
+    "beach_trim": {
+      "color": [0.32, 0.26, 0.2],
+      "roughness": 0.75,
+      "metalness": 0,
+      "tile": 1,
+      "maps": {
+        "albedo": "assets-build/beach/kit/trim_albedo.png",
+        "normal": "assets-build/beach/kit/trim_normal.png",
+        "orm": "assets-build/beach/kit/trim_orm.png"
+      },
+      "size": 1024,
+      "source": [
+        "wood_floor_deck",
+        "coast_sand_01",
+        "weathered_planks",
+        "blue_painted_planks",
+        "thatch_roof_angled",
+        "white_sandstone_bricks",
+        "white_plaster_rough_01",
+        "coral_fort_wall_01",
+        "sandstone_blocks_05",
+        "Rope001",
+        "Net002A",
+        "custom"
+      ],
+      "notes": "Trim atlas of kit_beach.py: horizontal strips tiling in U plus 16 colour swatches; UV0 as authored. ORM carries the per-strip roughness."
+    },
+    "lamp": {
+      "color": [0.95, 0.88, 0.62],
+      "roughness": 0.3,
+      "tile": 1,
+      "emissive": [1, 0.86, 0.55],
+      "emissiveIntensity": 3,
+      "source": ["custom"],
+      "notes": "lighthouse lantern"
+    },
+    "rock_wall": {
+      "color": [0.12, 0.1, 0.08],
+      "roughness": 0.85,
+      "tile": 8,
+      "texture": "rock_wall_10",
+      "source": ["rock_wall_10"],
+      "notes": "lighthouse headland cliffs"
+    },
+    "palm_frond": {
+      "color": [0.1, 0.17, 0.03],
+      "roughness": 0.6,
+      "tile": 1,
+      "maps": {
+        "albedo": "assets-build/jungle/species/tex/palm_frond_albedo.png"
+      },
+      "size": 256,
+      "source": ["custom"],
+      "notes": "the Jungle's custom frond strip (species_jungle.py), shared by the beach palms"
+    },
+    "palm_bark": {
+      "color": [0.0935, 0.072, 0.0564],
+      "roughness": 0.85,
+      "tile": 1.1,
+      "texture": "palm_bark",
+      "source": ["palm_bark"]
+    }
+  },
+  "farStrips": {
+    "variants": 3,
+    "length": 64,
+    "xInner": 40,
+    "xOuter": 160,
+    "profile": [
+      [40, 1.6],
+      [60, 3],
+      [80, 4.2],
+      [110, 6.5],
+      [135, 9],
+      [160, 13]
+    ],
+    "noise": {
+      "amp": 2.5,
+      "scale": 26,
+      "octaves": 3,
+      "seed": 17
+    },
+    "material": "dune_grass",
+    "impostors": [
+      {
+        "species": "beach_palm_a",
+        "count": 16,
+        "scale": [0.85, 1.15]
+      },
+      {
+        "species": "beach_palm_b",
+        "count": 12,
+        "scale": [0.85, 1.1]
+      },
+      {
+        "species": "coconut_palm",
+        "count": 16,
+        "scale": [0.85, 1.15]
+      }
+    ],
+    "seed": 113
+  },
+  "backdrop": {
+    "radius": 900,
+    "cameraY": 4.1,
+    "elMin": -8,
+    "elMax": 37,
+    "width": 8192,
+    "height": 1024,
+    "samples": 24,
+    "ground": [0.2, 0.19, 0.11],
+    "ridges": [
+      {
+        "distance": [380, 560],
+        "azimuth": [-176, -8],
+        "height": [10, 34],
+        "scale": 110,
+        "color": [0.07, 0.1, 0.04],
+        "seed": 21,
+        "trees": 60
+      },
+      {
+        "distance": [620, 820],
+        "azimuth": [-172, -14],
+        "height": [30, 90],
+        "scale": 220,
+        "color": [0.075, 0.1, 0.06],
+        "seed": 22,
+        "trees": 25
+      },
+      {
+        "distance": [880, 1150],
+        "azimuth": [-165, -20],
+        "height": [70, 190],
+        "scale": 330,
+        "color": [0.1, 0.115, 0.1],
+        "seed": 23,
+        "trees": 6
+      },
+      {
+        "distance": [640, 760],
+        "azimuth": [28, 70],
+        "height": [6, 22],
+        "scale": 70,
+        "color": [0.07, 0.09, 0.05],
+        "seed": 24,
+        "trees": 30
+      },
+      {
+        "distance": [800, 950],
+        "azimuth": [118, 150],
+        "height": [5, 16],
+        "scale": 60,
+        "color": [0.08, 0.1, 0.07],
+        "seed": 25,
+        "trees": 20
+      }
+    ],
+    "landmarks": []
+  },
+  "landmarks": [
+    {
+      "id": "lighthouse",
+      "asset": "beach_lighthouse",
+      "distance": 640,
+      "azimuth": 22,
+      "height": 60,
+      "approach": 0.45
+    }
+  ],
+  "life": {
+    "note": "Opaque block for WP10 (DESIGN 10.2 Life). Paths never enter the camera-to-gate volume (|x| <= 5.2 m, up to 5.5 m) while a question is active.",
+    "gulls": {
+      "count": 10,
+      "height": [8, 26],
+      "glide": true
+    },
+    "crabs": {
+      "count": 6,
+      "x": [5.4, 9],
+      "note": "scuttle on the sand beside the boardwalk edge, never on the deck"
+    },
+    "kites": {
+      "count": 3,
+      "x": [-40, -18],
+      "height": [18, 34]
+    },
+    "spray": {
+      "chunks": ["b_r3_cove", "b_r8_seawall"],
+      "x": [26, 34]
+    },
+    "boats": {
+      "movers": ["beach_sailboat", "beach_oruwa_sail"],
+      "bob": true
+    },
+    "footprints": {
+      "ring": 64,
+      "surface": "wet_sand",
+      "x": [24, 30]
+    },
+    "motes": 120,
+    "glowStrength": 0.8,
+    "finale": "sunset glitter on the sea"
+  },
+  "windStrength": 0.7,
+  "grassPalette": {
+    "base": [0.1, 0.11, 0.04],
+    "tip": [0.44, 0.43, 0.18],
+    "dry": [0.58, 0.49, 0.26]
+  },
+  "gateSkin": "driftwood-rope",
+  "obstacleSkin": "beach",
+  "budgetMB": 19,
+  "lightmapCodec": {
+    "main": "etc1s",
+    "finale": "etc1s"
+  },
+  "bake": {
+    "samples": 128,
+    "sunSamples": 24,
+    "bounces": 3,
+    "denoise": true,
+    "neighbours": 2
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "j_s2_tunnel",
+  "theme": "S2 Short rock tunnel (d 16-38) through a ridge: rock portals with vine curtains, baked wall lamps, exposure dip; the far line passes the ridge in its own cutting",
+  "setPiece": true,
+  "length": 48,
+  "seed": 1707,
+  "terrain": {
+    "layers": ["forest_floor", "laterite", "leaf_litter"],
+    "sections": [
+      { "d": 0, "profile": "join" },
+      { "d": 6, "profile": [[-60, 7.5], [-38, 6.0], [-33, 2.0], [-31, 0.6], [-23, 0.6], [-20, 5.0], [-14, 8.0], [-9, 5.0], [-7.2, 1.5], [-6.2, 0.1], [-5.2, 0], [5.2, 0], [6.2, 0.1], [7.2, 1.5], [9, 5.0], [14, 8.0], [24, 9.0], [40, 9.0], [60, 8.0]] },
+      { "d": 14, "profile": [[-60, 10], [-38, 9.5], [-33, 3.0], [-31, 0.6], [-23, 0.6], [-19.5, 13.5], [-17, 13.0], [-15, 11.0], [-9, 11.0], [-6.6, 2.0], [-6.1, 0.05], [-5.2, 0], [5.2, 0], [6.1, 0.05], [6.6, 2.0], [9, 11.0], [15, 11.0], [17, 13.0], [19.5, 13.6], [24, 13.8], [40, 12], [60, 10]] },
+      { "d": 40, "profile": [[-60, 10], [-38, 9.5], [-33, 3.0], [-31, 0.6], [-23, 0.6], [-19.5, 13.5], [-17, 13.0], [-15, 11.0], [-9, 11.0], [-6.6, 2.0], [-6.1, 0.05], [-5.2, 0], [5.2, 0], [6.1, 0.05], [6.6, 2.0], [9, 11.0], [15, 11.0], [17, 13.0], [19.5, 13.6], [24, 13.8], [40, 12], [60, 10]] },
+      { "d": 42, "profile": [[-60, 7.5], [-38, 6.0], [-33, 2.0], [-31, 0.6], [-23, 0.6], [-20, 5.0], [-14, 8.0], [-9, 5.0], [-7.2, 1.5], [-6.2, 0.1], [-5.2, 0], [5.2, 0], [6.2, 0.1], [7.2, 1.5], [9, 5.0], [14, 8.0], [24, 9.0], [40, 9.0], [60, 8.0]] },
+      { "d": 48, "profile": "join" }
+    ],
+    "noise": { "amp": 1.2, "scale": 10, "octaves": 3, "fromX": 20, "seed": 71 },
+    "paint": [
+      { "layer": 1, "x": [5.0, 14], "side": "both", "value": 0.8, "feather": 1.5, "noise": 0.5 },
+      { "layer": 2, "x": [16, 40], "side": "both", "value": 0.45, "feather": 3, "noise": 0.6 }
+    ],
+    "wetness": [{ "x": [5.4, 6.2], "side": "both", "value": 0.6, "feather": 0.6, "noise": 0.3 }]
+  },
+  "kit": [
+    { "asset": "jt_track", "pos": [0, 0, 0], "mesh": "track" },
+    { "asset": "jt_wires", "pos": [6.6, 0, 0], "mesh": "track", "castShadow": false },
+    { "asset": "jt_far_track", "pos": [-27, 0.6, 0] },
+    { "asset": "jt_tunnel", "pos": [0, 0, 0], "emissiveGroup": "tunnel_lamps" }
+  ],
+  "scatter": [
+    { "species": "weed_plant_02", "count": 7, "band": "L1", "minX": 0, "maxX": 4.5, "d": [0.5, 15.5], "scale": [2.8, 3.8], "cluster": 0.5, "spacing": 0.7, "seed": 1 },
+    { "species": "weed_plant_02", "count": 6, "band": "L1", "minX": 0, "maxX": 4.5, "d": [38.5, 47.5], "scale": [2.8, 3.8], "cluster": 0.5, "spacing": 0.7, "seed": 2 },
+    { "species": "moss_01", "count": 8, "band": "L1", "minX": 0.2, "maxX": 4.6, "d": [0.5, 15.5], "scale": [5.5, 7.5], "seed": 3 },
+    { "species": "fern_02", "count": 14, "band": "L1", "minX": 7.5, "maxX": 14, "d": [0.5, 15], "scale": [1.8, 2.6], "cluster": 0.5, "seed": 4 },
+    { "species": "fern_02", "count": 10, "band": "L1", "minX": 7.5, "maxX": 14, "d": [39, 47.5], "scale": [1.8, 2.6], "cluster": 0.5, "seed": 5 },
+    { "species": "colocasia", "count": 6, "band": "L1", "minX": 6.5, "maxX": 10, "d": [1, 14], "scale": [0.8, 1.1], "seed": 6 },
+    { "species": "shrub_02", "count": 4, "band": "L1", "minX": 10, "maxX": 14, "d": [40, 47.5], "scale": [1.3, 1.7], "seed": 7 },
+    { "species": "rock_face_01", "count": 2, "band": "L1", "minX": 9, "maxX": 13, "d": [2, 13], "scale": [1.4, 2.0], "seed": 8 },
+    { "species": "rock_face_02", "count": 2, "band": "L1", "minX": 9, "maxX": 13, "d": [41, 47], "scale": [1.4, 2.0], "seed": 9 },
+    { "species": "island_tree_02", "count": 9, "band": "L2", "minX": 19, "maxX": 40, "scale": [1.6, 2.4], "cluster": 0.3, "seed": 21 },
+    { "species": "canopy_giant", "count": 1, "band": "L2", "side": "right", "minX": 26, "maxX": 42, "scale": [0.9, 1.1], "seed": 22 },
+    { "species": "coconut_palm", "count": 2, "band": "L2", "side": "right", "minX": 20, "maxX": 36, "scale": [0.85, 1.1], "seed": 23 },
+    { "species": "boulder_01", "count": 2, "band": "L2", "minX": 18, "maxX": 32, "scale": [1.5, 2.2], "seed": 24 },
+    { "species": "bamboo_clump", "count": 2, "band": "L2", "side": "right", "minX": 19, "maxX": 34, "scale": [0.8, 1.0], "seed": 25 }
+  ],
+  "masks": [
+    { "channel": "debris", "x": [5.2, 7], "side": "both", "d": [0, 16], "value": 0.6, "feather": 0.6, "noise": 0.5 },
+    { "channel": "debris", "x": [5.2, 7], "side": "both", "d": [38, 48], "value": 0.6, "feather": 0.6, "noise": 0.5 }
+  ],
+  "overhead": [{ "d": [13.5, 40.5], "kind": "tunnel", "dipExposure": true }],
+  "emissive": [{ "group": "tunnel_lamps", "color": [1.0, 0.78, 0.5], "intensity": 4, "skies": ["main", "finale"] }],
+  "localLight": [1.0, 0.78, 0.5]
+}

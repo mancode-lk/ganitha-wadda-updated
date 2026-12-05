@@ -1,0 +1,194 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "wrong",
+ "class": "feedback",
+ "durationS": 2.4,
+ "notes": "Wrong answer (§15): gentle, never scary. A coral pulse on the chosen gate, a little dust, and mint sparkles that rise around the foot of the correct gate to point the way while it stays on screen (drag keeps them below its number plate, R2). The desaturation pulse is a grade uniform (Effects).",
+ "budget": 42,
+ "emitters": [
+  {
+   "name": "coralPulse",
+   "blend": "add",
+   "cells": [
+    13,
+    13
+   ],
+   "frameMode": "fixed",
+   "billboard": "camera",
+   "anchor": "gate",
+   "count": [
+    3,
+    3
+   ],
+   "delayS": [
+    0,
+    0.36
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "offset": [
+    0,
+    2.6,
+    0.5
+   ],
+   "lifeS": [
+    0.5,
+    0.6
+   ],
+   "speedMps": [
+    0,
+    0
+   ],
+   "sizeM": [
+    1.3,
+    1.4
+   ],
+   "sizeEnd": 1.4,
+   "colors": [
+    "#FF6B5A"
+   ],
+   "alpha": [
+    0.9,
+    0
+   ],
+   "intensity": 1.7,
+   "fade": [
+    0.05,
+    0.25
+   ]
+  },
+  {
+   "name": "dust",
+   "blend": "alpha",
+   "cells": [
+    0,
+    7
+   ],
+   "frameMode": "random",
+   "billboard": "camera",
+   "anchor": "gate",
+   "count": [
+    20,
+    20
+   ],
+   "shape": {
+    "type": "box",
+    "size": [
+     0.9,
+     0.1,
+     0.3
+    ]
+   },
+   "offset": [
+    0,
+    0.25,
+    0.4
+   ],
+   "dir": [
+    0,
+    1,
+    0.3
+   ],
+   "lifeS": [
+    0.6,
+    1
+   ],
+   "speedMps": [
+    0.5,
+    1.6
+   ],
+   "drag": 2.2,
+   "gravity": 0.3,
+   "sizeM": [
+    0.3,
+    0.48
+   ],
+   "sizeEnd": 1.7,
+   "rotationDeg": [
+    0,
+    360
+   ],
+   "spinDps": [
+    -40,
+    40
+   ],
+   "colors": [
+    "#B79C7E"
+   ],
+   "alpha": [
+    0.7,
+    0
+   ],
+   "fade": [
+    0.08,
+    0.3
+   ],
+   "soft": true
+  },
+  {
+   "name": "hint",
+   "blend": "add",
+   "cells": [
+    8,
+    11
+   ],
+   "frameMode": "random",
+   "billboard": "camera",
+   "anchor": "gate",
+   "count": [
+    18,
+    18
+   ],
+   "shape": {
+    "type": "box",
+    "size": [
+     0.95,
+     0.3,
+     0.05
+    ]
+   },
+   "offset": [
+    0,
+    0.4,
+    0.3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "lifeS": [
+    1.4,
+    2.2
+   ],
+   "speedMps": [
+    0.8,
+    1.6
+   ],
+   "drag": 1.2,
+   "sizeM": [
+    0.3,
+    0.45
+   ],
+   "sizeEnd": 0.5,
+   "rotationDeg": [
+    0,
+    90
+   ],
+   "colors": [
+    "#3EE6A0"
+   ],
+   "alpha": [
+    1,
+    0
+   ],
+   "intensity": 2.6,
+   "fade": [
+    0.08,
+    0.6
+   ]
+  }
+ ]
+}

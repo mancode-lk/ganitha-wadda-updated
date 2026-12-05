@@ -1,0 +1,181 @@
+{
+ "id": "anthurium_botany_01",
+ "kind": "plant",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "anthurium_botany_01",
+  "url": "https://polyhaven.com/a/anthurium_botany_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/anthurium_botany_01/anthurium_botany_01_1k.gltf",
+   "polyhaven/anthurium_botany_01/textures/anthurium_botany_01_nor_gl_1k.jpg",
+   "polyhaven/anthurium_botany_01/textures/anthurium_botany_01_diff_1k.jpg",
+   "polyhaven/anthurium_botany_01/anthurium_botany_01.bin",
+   "polyhaven/anthurium_botany_01/textures/anthurium_botany_01_arm_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.2,
+  1.5
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "anthurium_botany_01_lod0.glb",
+   "bytes": 45628,
+   "tris": 4998,
+   "maxTrisPerVariant": 2499,
+   "target": 2500
+  },
+  {
+   "level": 1,
+   "file": "anthurium_botany_01_lod1.glb",
+   "bytes": 20380,
+   "tris": 1600,
+   "maxTrisPerVariant": 800,
+   "target": 800
+  }
+ ],
+ "variants": [
+  {
+   "name": "anthurium_botany_01_a",
+   "bounds": {
+    "min": [
+     -0.419,
+     -0.01,
+     -0.49
+    ],
+    "max": [
+     0.476,
+     0.488,
+     0.651
+    ],
+    "center": [
+     0.028,
+     0.239,
+     0.081
+    ],
+    "radius": 0.617,
+    "radiusXZ": 0.652,
+    "height": 0.498
+   },
+   "offsetApplied": [
+    1.0009,
+    0,
+    -0.0002
+   ],
+   "lod0": {
+    "mesh": "anthurium_botany_01_a",
+    "tris": 2499,
+    "verts": 1442,
+    "target": 2500
+   },
+   "lod1": {
+    "mesh": "anthurium_botany_01_a",
+    "tris": 800,
+    "verts": 515,
+    "target": 800
+   }
+  },
+  {
+   "name": "anthurium_botany_01_b",
+   "bounds": {
+    "min": [
+     -0.363,
+     -0.007,
+     -0.268
+    ],
+    "max": [
+     0.393,
+     0.465,
+     0.304
+    ],
+    "center": [
+     0.015,
+     0.229,
+     0.018
+    ],
+    "radius": 0.446,
+    "radiusXZ": 0.402,
+    "height": 0.472
+   },
+   "offsetApplied": [
+    0.0147,
+    0,
+    0.0366
+   ],
+   "lod0": {
+    "mesh": "anthurium_botany_01_b",
+    "tris": 2499,
+    "verts": 1439,
+    "target": 2500
+   },
+   "lod1": {
+    "mesh": "anthurium_botany_01_b",
+    "tris": 800,
+    "verts": 512,
+    "target": 800
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "anthurium_botany_01",
+   "family": "leaf",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "anthurium_botany_01_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "anthurium_botany_01_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), no alpha",
+   "bytes": 60809
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.06,
+  "flutterScale": 1,
+  "frondBend": false,
+  "worldStrength": 0.25,
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

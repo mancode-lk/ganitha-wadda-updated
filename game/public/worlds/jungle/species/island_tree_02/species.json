@@ -1,0 +1,341 @@
+{
+ "id": "island_tree_02",
+ "kind": "tree",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "island_tree_02",
+  "url": "https://polyhaven.com/a/island_tree_02",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/island_tree_02/textures/island_tree_02_branches_diff_1k.png",
+   "polyhaven/island_tree_02/textures/island_tree_02_branches_nor_gl_1k.png",
+   "polyhaven/island_tree_02/textures/island_tree_02_branches_rough_1k.png",
+   "polyhaven/island_tree_02/island_tree_02_1k.blend",
+   "polyhaven/island_tree_02/textures/island_tree_02_diff_1k.jpg",
+   "polyhaven/island_tree_02/textures/island_tree_02_leaves_alpha_1k.png",
+   "polyhaven/island_tree_02/textures/island_tree_02_leaves_diff_1k.png",
+   "polyhaven/island_tree_02/textures/island_tree_02_leaves_nor_gl_1k.png",
+   "polyhaven/island_tree_02/textures/island_tree_02_rough_1k.exr",
+   "polyhaven/island_tree_02/textures/island_tree_02_nor_gl_1k.exr",
+   "polyhaven/island_tree_02/textures/island_tree_02_leaves_rough_1k.png"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.6,
+  2.4
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "island_tree_02_lod0.glb",
+   "bytes": 280160,
+   "tris": 13294,
+   "maxTrisPerVariant": 4527,
+   "target": 16000
+  },
+  {
+   "level": 1,
+   "file": "island_tree_02_lod1.glb",
+   "bytes": 119228,
+   "tris": 5070,
+   "maxTrisPerVariant": 1878,
+   "target": 5000
+  }
+ ],
+ "variants": [
+  {
+   "name": "island_tree_02_v1",
+   "bounds": {
+    "min": [
+     -2.152,
+     -0.017,
+     -1.752
+    ],
+    "max": [
+     1.96,
+     3.592,
+     3.161
+    ],
+    "center": [
+     -0.096,
+     1.788,
+     0.704
+    ],
+    "radius": 2.705,
+    "radiusXZ": 3.186,
+    "height": 3.608
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "island_tree_02_v1",
+    "tris": 4527,
+    "verts": 7269,
+    "target": 16000
+   },
+   "lod1": {
+    "mesh": "island_tree_02_v1",
+    "tris": 1786,
+    "verts": 3037,
+    "target": 5000
+   }
+  },
+  {
+   "name": "island_tree_02_v2",
+   "bounds": {
+    "min": [
+     -2.043,
+     -0.017,
+     -1.655
+    ],
+    "max": [
+     2.441,
+     3.46,
+     3.037
+    ],
+    "center": [
+     0.199,
+     1.722,
+     0.691
+    ],
+    "radius": 2.842,
+    "radiusXZ": 3.2,
+    "height": 3.476
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "island_tree_02_v2",
+    "tris": 4299,
+    "verts": 6853,
+    "target": 16000
+   },
+   "lod1": {
+    "mesh": "island_tree_02_v2",
+    "tris": 1406,
+    "verts": 2283,
+    "target": 5000
+   }
+  },
+  {
+   "name": "island_tree_02_v3",
+   "bounds": {
+    "min": [
+     -2.218,
+     -0.017,
+     -1.329
+    ],
+    "max": [
+     2,
+     3.712,
+     2.953
+    ],
+    "center": [
+     -0.109,
+     1.848,
+     0.812
+    ],
+    "radius": 2.672,
+    "radiusXZ": 3.14,
+    "height": 3.729
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "island_tree_02_v3",
+    "tris": 4468,
+    "verts": 7176,
+    "target": 16000
+   },
+   "lod1": {
+    "mesh": "island_tree_02_v3",
+    "tris": 1878,
+    "verts": 3233,
+    "target": 5000
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "bark",
+   "family": "bark",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.76,
+   "textures": {
+    "albedo": "island_tree_02_bark_albedo.ktx2",
+    "normal": "island_tree_02_bark_normal.ktx2"
+   }
+  },
+  {
+   "name": "leaves",
+   "family": "leaf-cutout",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "doubleSided": true,
+   "roughness": 0.8,
+   "textures": {
+    "albedo": "island_tree_02_leaves_albedo.ktx2",
+    "normal": "island_tree_02_leaves_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "island_tree_02_bark_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.76 (material roughnessFactor)",
+   "bytes": 71772
+  },
+  {
+   "file": "island_tree_02_bark_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 31946
+  },
+  {
+   "file": "island_tree_02_leaves_albedo.ktx2",
+   "role": "albedo+coverage",
+   "size": [
+    1024,
+    1024
+   ],
+   "mips": 11,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), A coverage (alpha test / alpha-to-coverage at 0.5)",
+   "bytes": 147671
+  },
+  {
+   "file": "island_tree_02_leaves_normal.ktx2",
+   "role": "normal",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 31110
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.433,
+  "flutterScale": 1,
+  "frondBend": false,
+  "worldStrength": 0.25,
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": {
+  "atlas": "../impostors/impostors.json",
+  "albedo": "../impostors/jungle_impostor_albedo.ktx2",
+  "normalDepth": "../impostors/jungle_impostor_normal_depth.ktx2",
+  "row": 0,
+  "rows": [
+   {
+    "row": 0,
+    "variant": "island_tree_02_v1",
+    "bakedFrom": "island_tree_02_v1",
+    "quad": {
+     "width": 6.5119,
+     "height": 3.8533,
+     "bottom": -0.1029
+    },
+    "radius": 3.1857
+   },
+   {
+    "row": 1,
+    "variant": "island_tree_02_v2",
+    "bakedFrom": "island_tree_02_v2",
+    "quad": {
+     "width": 6.5257,
+     "height": 3.7405,
+     "bottom": -0.1012
+    },
+    "radius": 3.1996
+   },
+   {
+    "row": 2,
+    "variant": "island_tree_02_v3",
+    "bakedFrom": "island_tree_02_v3",
+    "quad": {
+     "width": 6.4607,
+     "height": 3.9322,
+     "bottom": -0.104
+    },
+    "radius": 3.1396
+   }
+  ],
+  "frames": 16,
+  "frameSize": [
+   128,
+   256
+  ],
+  "normalDepthFrameSize": [
+   64,
+   128
+  ],
+  "elevationDeg": 5,
+  "yawStepDeg": 22.5
+ },
+ "lodDistances": {
+  "lod0": [
+   0,
+   18.9
+  ],
+  "lod1": [
+   18.9,
+   54.1
+  ],
+  "impostor": [
+   54.1,
+   null
+  ],
+  "crossfade": 4
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Reseeded through its own geometry nodes (tree_gn.py): 3 variants, LOD0 leaf-cluster cards, LOD1 clump cards.",
+  "tree_gn seeds: island_tree_02_v1 branch 11 leaf 7; island_tree_02_v2 branch 23 leaf 19; island_tree_02_v3 branch 37 leaf 29"
+ ]
+}

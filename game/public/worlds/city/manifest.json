@@ -1,0 +1,1768 @@
+{
+ "version": 1,
+ "zone": "city",
+ "generated": "2026-12-01T04:18:36.192Z",
+ "files": [
+  {
+   "path": "backdrop/finale_0.ktx2",
+   "bytes": 44849,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/finale_1.ktx2",
+   "bytes": 20287,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/main_0.ktx2",
+   "bytes": 49288,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "backdrop/main_1.ktx2",
+   "bytes": 26098,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "chunks/c_r1_shops.glb",
+   "bytes": 245448,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_r1_shops.mask.png",
+   "bytes": 1361,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r1_shops.scatter.bin",
+   "bytes": 1488,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r2_park.glb",
+   "bytes": 223240,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_r2_park.mask.png",
+   "bytes": 3622,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r2_park.scatter.bin",
+   "bytes": 1776,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r3_market.glb",
+   "bytes": 254240,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_r3_market.mask.png",
+   "bytes": 1324,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r3_market.scatter.bin",
+   "bytes": 1584,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r4_roundabout.glb",
+   "bytes": 204032,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_r4_roundabout.mask.png",
+   "bytes": 1477,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r4_roundabout.scatter.bin",
+   "bytes": 1536,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r5_promenade.glb",
+   "bytes": 193452,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_r5_promenade.mask.png",
+   "bytes": 1459,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r5_promenade.scatter.bin",
+   "bytes": 1728,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r6_towers.glb",
+   "bytes": 209016,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_r6_towers.mask.png",
+   "bytes": 1485,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r6_towers.scatter.bin",
+   "bytes": 1536,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r7_school.glb",
+   "bytes": 185208,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_r7_school.mask.png",
+   "bytes": 1462,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r7_school.scatter.bin",
+   "bytes": 1296,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r8_canal.glb",
+   "bytes": 217580,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_r8_canal.mask.png",
+   "bytes": 1113,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_r8_canal.scatter.bin",
+   "bytes": 1728,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_s1_railway.glb",
+   "bytes": 193740,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_s1_railway.mask.png",
+   "bytes": 1382,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_s1_railway.scatter.bin",
+   "bytes": 1824,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_s2_green.glb",
+   "bytes": 189088,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_s2_green.mask.png",
+   "bytes": 2472,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_s2_green.scatter.bin",
+   "bytes": 2304,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_s3_bazaar.glb",
+   "bytes": 362636,
+   "sources": [
+    "asphalt_02",
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "leafy_grass",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "chunks/c_s3_bazaar.mask.png",
+   "bytes": 1511,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "chunks/c_s3_bazaar.scatter.bin",
+   "bytes": 1344,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far0.glb",
+   "bytes": 6524,
+   "sources": [
+    "custom",
+    "leafy_grass"
+   ]
+  },
+  {
+   "path": "far/far0.scatter.bin",
+   "bytes": 480,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far1.glb",
+   "bytes": 6488,
+   "sources": [
+    "custom",
+    "leafy_grass"
+   ]
+  },
+  {
+   "path": "far/far1.scatter.bin",
+   "bytes": 384,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "far/far2.glb",
+   "bytes": 6540,
+   "sources": [
+    "custom",
+    "leafy_grass"
+   ]
+  },
+  {
+   "path": "far/far2.scatter.bin",
+   "bytes": 528,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "impostors/atlas.json",
+   "bytes": 2620,
+   "sources": [
+    "LeafSet022",
+    "LeafSet029",
+    "bark_brown_02",
+    "custom",
+    "palm_bark",
+    "root_cluster_01"
+   ]
+  },
+  {
+   "path": "impostors/atlas_albedo.ktx2",
+   "bytes": 205700,
+   "sources": [
+    "LeafSet022",
+    "LeafSet029",
+    "bark_brown_02",
+    "custom",
+    "palm_bark",
+    "root_cluster_01"
+   ]
+  },
+  {
+   "path": "impostors/atlas_normal_depth.ktx2",
+   "bytes": 99818,
+   "sources": [
+    "LeafSet022",
+    "LeafSet029",
+    "bark_brown_02",
+    "custom",
+    "palm_bark",
+    "root_cluster_01"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r1_shops.ktx2",
+   "bytes": 180603,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r1_shops.probes.png",
+   "bytes": 2526,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r2_park.ktx2",
+   "bytes": 177250,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r2_park.probes.png",
+   "bytes": 2451,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r3_market.ktx2",
+   "bytes": 116901,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r3_market.probes.png",
+   "bytes": 2660,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r4_roundabout.ktx2",
+   "bytes": 190696,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r4_roundabout.probes.png",
+   "bytes": 2645,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r5_promenade.ktx2",
+   "bytes": 188906,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r5_promenade.probes.png",
+   "bytes": 2676,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r6_towers.ktx2",
+   "bytes": 212128,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r6_towers.probes.png",
+   "bytes": 2557,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r7_school.ktx2",
+   "bytes": 189159,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r7_school.probes.png",
+   "bytes": 2490,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r8_canal.ktx2",
+   "bytes": 211900,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_r8_canal.probes.png",
+   "bytes": 2513,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_s1_railway.ktx2",
+   "bytes": 112986,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_s1_railway.probes.png",
+   "bytes": 2538,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_s2_green.ktx2",
+   "bytes": 112030,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_s2_green.probes.png",
+   "bytes": 2561,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_s3_bazaar.ktx2",
+   "bytes": 111725,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/finale/c_s3_bazaar.probes.png",
+   "bytes": 2577,
+   "sources": [
+    "custom",
+    "evening_road_01_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r1_shops.ktx2",
+   "bytes": 218569,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r1_shops.probes.png",
+   "bytes": 1553,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r2_park.ktx2",
+   "bytes": 241786,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r2_park.probes.png",
+   "bytes": 1815,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r3_market.ktx2",
+   "bytes": 129842,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r3_market.probes.png",
+   "bytes": 1508,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r4_roundabout.ktx2",
+   "bytes": 227377,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r4_roundabout.probes.png",
+   "bytes": 1677,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r5_promenade.ktx2",
+   "bytes": 229806,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r5_promenade.probes.png",
+   "bytes": 1435,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r6_towers.ktx2",
+   "bytes": 218552,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r6_towers.probes.png",
+   "bytes": 1630,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r7_school.ktx2",
+   "bytes": 223226,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r7_school.probes.png",
+   "bytes": 1672,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r8_canal.ktx2",
+   "bytes": 248551,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_r8_canal.probes.png",
+   "bytes": 1706,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_s1_railway.ktx2",
+   "bytes": 134657,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_s1_railway.probes.png",
+   "bytes": 1476,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_s2_green.ktx2",
+   "bytes": 127753,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_s2_green.probes.png",
+   "bytes": 1315,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_s3_bazaar.ktx2",
+   "bytes": 133028,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "lm/main/c_s3_bazaar.probes.png",
+   "bytes": 1595,
+   "sources": [
+    "custom",
+    "syferfontein_18d_clear_puresky"
+   ]
+  },
+  {
+   "path": "models/canopy_giant_lod0.glb",
+   "bytes": 171384,
+   "sources": [
+    "root_cluster_01"
+   ]
+  },
+  {
+   "path": "models/canopy_giant_lod1.glb",
+   "bytes": 47232,
+   "sources": [
+    "root_cluster_01"
+   ]
+  },
+  {
+   "path": "models/city_bus.glb",
+   "bytes": 4300,
+   "sources": [
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "models/city_clock_tower.glb",
+   "bytes": 5896,
+   "sources": [
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "models/city_cranes.glb",
+   "bytes": 7828,
+   "sources": [
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "models/city_lotus_tower.glb",
+   "bytes": 6016,
+   "sources": [
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "models/city_train.glb",
+   "bytes": 5928,
+   "sources": [
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "models/city_tuktuk.glb",
+   "bytes": 5288,
+   "sources": [
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "models/coconut_palm_lod0.glb",
+   "bytes": 108524,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "models/coconut_palm_lod1.glb",
+   "bytes": 23524,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/city_trim/albedo.ktx2",
+   "bytes": 167226,
+   "sources": [
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "tex/city_trim/normal.ktx2",
+   "bytes": 59887,
+   "sources": [
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "tex/city_trim/orm.ktx2",
+   "bytes": 15624,
+   "sources": [
+    "blue_plaster_weathered",
+    "clay_roof_tiles_02",
+    "concrete_floor_01",
+    "concrete_pavers",
+    "concrete_tile_facade",
+    "corrugated_iron_02",
+    "custom",
+    "painted_metal_shutter",
+    "painted_plaster_wall",
+    "red_brick_03",
+    "red_plaster_weathered",
+    "white_stucco_02",
+    "yellow_plaster_02"
+   ]
+  },
+  {
+   "path": "tex/jungle_ivy/albedo.ktx2",
+   "bytes": 15462,
+   "sources": [
+    "LeafSet029"
+   ]
+  },
+  {
+   "path": "tex/palm_frond/albedo.ktx2",
+   "bytes": 13215,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/park_grass/albedo.ktx2",
+   "bytes": 73985,
+   "sources": [
+    "leafy_grass"
+   ]
+  },
+  {
+   "path": "tex/park_grass/normal.ktx2",
+   "bytes": 338348,
+   "sources": [
+    "leafy_grass"
+   ]
+  },
+  {
+   "path": "world.json",
+   "bytes": 79347,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "manifest.json",
+   "bytes": 34127,
+   "sources": [
+    "custom"
+   ]
+  },
+  {
+   "path": "tex/city_windows.ktx2",
+   "bytes": 38199,
+   "sources": [
+    "concrete_tile_facade",
+    "custom"
+   ]
+  }
+ ],
+ "sources": {
+  "backdrop/finale_0.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "backdrop/finale_1.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "backdrop/main_0.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "backdrop/main_1.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "chunks/c_r1_shops.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_r1_shops.mask.png": [
+   "custom"
+  ],
+  "chunks/c_r1_shops.scatter.bin": [
+   "custom"
+  ],
+  "chunks/c_r2_park.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_r2_park.mask.png": [
+   "custom"
+  ],
+  "chunks/c_r2_park.scatter.bin": [
+   "custom"
+  ],
+  "chunks/c_r3_market.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_r3_market.mask.png": [
+   "custom"
+  ],
+  "chunks/c_r3_market.scatter.bin": [
+   "custom"
+  ],
+  "chunks/c_r4_roundabout.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_r4_roundabout.mask.png": [
+   "custom"
+  ],
+  "chunks/c_r4_roundabout.scatter.bin": [
+   "custom"
+  ],
+  "chunks/c_r5_promenade.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_r5_promenade.mask.png": [
+   "custom"
+  ],
+  "chunks/c_r5_promenade.scatter.bin": [
+   "custom"
+  ],
+  "chunks/c_r6_towers.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_r6_towers.mask.png": [
+   "custom"
+  ],
+  "chunks/c_r6_towers.scatter.bin": [
+   "custom"
+  ],
+  "chunks/c_r7_school.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_r7_school.mask.png": [
+   "custom"
+  ],
+  "chunks/c_r7_school.scatter.bin": [
+   "custom"
+  ],
+  "chunks/c_r8_canal.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_r8_canal.mask.png": [
+   "custom"
+  ],
+  "chunks/c_r8_canal.scatter.bin": [
+   "custom"
+  ],
+  "chunks/c_s1_railway.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_s1_railway.mask.png": [
+   "custom"
+  ],
+  "chunks/c_s1_railway.scatter.bin": [
+   "custom"
+  ],
+  "chunks/c_s2_green.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_s2_green.mask.png": [
+   "custom"
+  ],
+  "chunks/c_s2_green.scatter.bin": [
+   "custom"
+  ],
+  "chunks/c_s3_bazaar.glb": [
+   "asphalt_02",
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "leafy_grass",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "chunks/c_s3_bazaar.mask.png": [
+   "custom"
+  ],
+  "chunks/c_s3_bazaar.scatter.bin": [
+   "custom"
+  ],
+  "far/far0.glb": [
+   "custom",
+   "leafy_grass"
+  ],
+  "far/far0.scatter.bin": [
+   "custom"
+  ],
+  "far/far1.glb": [
+   "custom",
+   "leafy_grass"
+  ],
+  "far/far1.scatter.bin": [
+   "custom"
+  ],
+  "far/far2.glb": [
+   "custom",
+   "leafy_grass"
+  ],
+  "far/far2.scatter.bin": [
+   "custom"
+  ],
+  "impostors/atlas.json": [
+   "LeafSet022",
+   "LeafSet029",
+   "bark_brown_02",
+   "custom",
+   "palm_bark",
+   "root_cluster_01"
+  ],
+  "impostors/atlas_albedo.ktx2": [
+   "LeafSet022",
+   "LeafSet029",
+   "bark_brown_02",
+   "custom",
+   "palm_bark",
+   "root_cluster_01"
+  ],
+  "impostors/atlas_normal_depth.ktx2": [
+   "LeafSet022",
+   "LeafSet029",
+   "bark_brown_02",
+   "custom",
+   "palm_bark",
+   "root_cluster_01"
+  ],
+  "lm/finale/c_r1_shops.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r1_shops.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r2_park.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r2_park.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r3_market.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r3_market.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r4_roundabout.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r4_roundabout.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r5_promenade.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r5_promenade.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r6_towers.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r6_towers.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r7_school.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r7_school.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r8_canal.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_r8_canal.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_s1_railway.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_s1_railway.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_s2_green.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_s2_green.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_s3_bazaar.ktx2": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/finale/c_s3_bazaar.probes.png": [
+   "custom",
+   "evening_road_01_puresky"
+  ],
+  "lm/main/c_r1_shops.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r1_shops.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r2_park.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r2_park.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r3_market.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r3_market.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r4_roundabout.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r4_roundabout.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r5_promenade.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r5_promenade.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r6_towers.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r6_towers.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r7_school.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r7_school.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r8_canal.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_r8_canal.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_s1_railway.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_s1_railway.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_s2_green.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_s2_green.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_s3_bazaar.ktx2": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "lm/main/c_s3_bazaar.probes.png": [
+   "custom",
+   "syferfontein_18d_clear_puresky"
+  ],
+  "models/canopy_giant_lod0.glb": [
+   "root_cluster_01"
+  ],
+  "models/canopy_giant_lod1.glb": [
+   "root_cluster_01"
+  ],
+  "models/city_bus.glb": [
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "models/city_clock_tower.glb": [
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "models/city_cranes.glb": [
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "models/city_lotus_tower.glb": [
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "models/city_train.glb": [
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "models/city_tuktuk.glb": [
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "models/coconut_palm_lod0.glb": [
+   "custom"
+  ],
+  "models/coconut_palm_lod1.glb": [
+   "custom"
+  ],
+  "tex/city_trim/albedo.ktx2": [
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "tex/city_trim/normal.ktx2": [
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "tex/city_trim/orm.ktx2": [
+   "blue_plaster_weathered",
+   "clay_roof_tiles_02",
+   "concrete_floor_01",
+   "concrete_pavers",
+   "concrete_tile_facade",
+   "corrugated_iron_02",
+   "custom",
+   "painted_metal_shutter",
+   "painted_plaster_wall",
+   "red_brick_03",
+   "red_plaster_weathered",
+   "white_stucco_02",
+   "yellow_plaster_02"
+  ],
+  "tex/jungle_ivy/albedo.ktx2": [
+   "LeafSet029"
+  ],
+  "tex/palm_frond/albedo.ktx2": [
+   "custom"
+  ],
+  "tex/park_grass/albedo.ktx2": [
+   "leafy_grass"
+  ],
+  "tex/park_grass/normal.ktx2": [
+   "leafy_grass"
+  ],
+  "world.json": [
+   "custom"
+  ],
+  "manifest.json": [
+   "custom"
+  ],
+  "tex/city_windows.ktx2": [
+   "concrete_tile_facade",
+   "custom"
+  ]
+ },
+ "totalBytes": 8188443
+}

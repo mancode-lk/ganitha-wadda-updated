@@ -1,0 +1,530 @@
+{
+ "$schema": "../_schema.json",
+ "kind": "world",
+ "zone": "space",
+ "title": "Moonbase expressway (Space, levels 41-50)",
+ "notes": "WP13 (DESIGN 10.5), written by scripts/world/layout_space.mjs. One sky (the nebula) for all ten levels: the finale entry is the main sky, so bake_queue bakes 11 lightmaps and pack-world reuses them. Lane strips are violet (lane_strip, swapped at run time for LaneStripMaterial), the hologram ribbons (holo) get the zone module hologram shader; no scenery emissive uses the reserved cyan, mint or coral (R3).",
+ "loop": [
+  "s_r1_craters",
+  "s_r2_domes",
+  "s_r3_crystals",
+  "s_s1_dock",
+  "s_r4_solar",
+  "s_r5_canyon_edge",
+  "s_s2_canyon",
+  "s_r6_cargo",
+  "s_r7_antenna",
+  "s_r8_dust",
+  "s_s3_rocket"
+ ],
+ "kit": "D:/ganitha/assets-build/space/kit/space_kit.glb",
+ "species": [
+  "art/species/space.json"
+ ],
+ "speciesPacks": [
+  "public/worlds/space/species",
+  "public/common/species"
+ ],
+ "placeholders": {},
+ "skies": {
+  "main": {
+   "sky": "sky/main/sky.json",
+   "lut": "../../common/luts/deep-space.png",
+   "dusk": false
+  },
+  "finale": {
+   "sky": "sky/main/sky.json",
+   "lut": "../../common/luts/deep-space.png",
+   "dusk": false
+  }
+ },
+ "joinProfile": [
+  [
+   -60,
+   6
+  ],
+  [
+   -45,
+   3
+  ],
+  [
+   -30,
+   1
+  ],
+  [
+   -22,
+   -1.2
+  ],
+  [
+   -17,
+   -0.8
+  ],
+  [
+   -14,
+   0
+  ],
+  [
+   14,
+   0
+  ],
+  [
+   17,
+   -0.8
+  ],
+  [
+   22,
+   -1.2
+  ],
+  [
+   30,
+   1
+  ],
+  [
+   45,
+   3
+  ],
+  [
+   60,
+   6
+  ]
+ ],
+ "terrainLayers": [
+  "regolith",
+  "craters",
+  "rocks"
+ ],
+ "materials": {
+  "regolith": {
+   "color": [
+    0.18,
+    0.17,
+    0.16
+   ],
+   "roughness": 0.95,
+   "tile": 4,
+   "texture": "moon_01",
+   "source": [
+    "moon_01"
+   ]
+  },
+  "craters": {
+   "color": [
+    0.16,
+    0.15,
+    0.14
+   ],
+   "roughness": 0.95,
+   "tile": 6,
+   "texture": "moon_meteor_01",
+   "source": [
+    "moon_meteor_01"
+   ]
+  },
+  "rocks": {
+   "color": [
+    0.2,
+    0.19,
+    0.18
+   ],
+   "roughness": 0.9,
+   "tile": 3,
+   "texture": "aerial_rocks_02",
+   "source": [
+    "aerial_rocks_02"
+   ]
+  },
+  "regolith_far": {
+   "color": [
+    0.18,
+    0.17,
+    0.16
+   ],
+   "roughness": 0.95,
+   "tile": 14,
+   "texture": "moon_01",
+   "source": [
+    "moon_01"
+   ],
+   "notes": "far strips"
+  },
+  "deck": {
+   "color": [
+    0.2,
+    0.2,
+    0.22
+   ],
+   "roughness": 0.45,
+   "metalness": 0.6,
+   "tile": 2,
+   "texture": "metal_plate_02",
+   "source": [
+    "metal_plate_02"
+   ],
+   "notes": "deck plates; box UVs (metres / 2) baked by kit_space.py"
+  },
+  "canyon_rock": {
+   "color": [
+    0.22,
+    0.21,
+    0.2
+   ],
+   "roughness": 0.9,
+   "tile": 6,
+   "texture": "aerial_rocks_02",
+   "source": [
+    "aerial_rocks_02"
+   ]
+  },
+  "space_trim": {
+   "color": [
+    0.18,
+    0.16,
+    0.21
+   ],
+   "roughness": 0.5,
+   "metalness": 0.2,
+   "tile": 1,
+   "maps": {
+    "albedo": "assets-build/space/kit/trim_albedo.png",
+    "normal": "assets-build/space/kit/trim_normal.png",
+    "orm": "assets-build/space/kit/trim_orm.png"
+   },
+   "size": 1024,
+   "source": [
+    "metal_plate_02",
+    "MetalPlates017A",
+    "moon_01",
+    "aerial_rocks_02",
+    "custom"
+   ],
+   "notes": "Trim atlas of kit_space.py (hull, plates, dark, solar, grille, regolith, rock, crystal, glass, 16 swatches)."
+  },
+  "lane_strip": {
+   "color": [
+    0.08,
+    0.06,
+    0.12
+   ],
+   "roughness": 0.35,
+   "tile": 1,
+   "emissive": [
+    0.54,
+    0.36,
+    1
+   ],
+   "emissiveIntensity": 3,
+   "source": [
+    "custom"
+   ],
+   "notes": "violet lane strips (R3: never cyan); the zone module swaps in LaneStripMaterial"
+  },
+  "holo": {
+   "color": [
+    0.2,
+    0.1,
+    0.4
+   ],
+   "roughness": 0.4,
+   "tile": 1,
+   "emissive": [
+    0.62,
+    0.38,
+    1
+   ],
+   "emissiveIntensity": 2,
+   "source": [
+    "custom"
+   ],
+   "notes": "hologram ribbons; the zone module swaps in its hologram shader"
+  },
+  "glow_warm": {
+   "color": [
+    0.95,
+    0.8,
+    0.6
+   ],
+   "roughness": 0.3,
+   "tile": 1,
+   "emissive": [
+    1,
+    0.76,
+    0.5
+   ],
+   "emissiveIntensity": 2.2,
+   "source": [
+    "custom"
+   ],
+   "notes": "dome windows, warm interiors"
+  },
+  "glow_violet": {
+   "color": [
+    0.6,
+    0.45,
+    1
+   ],
+   "roughness": 0.3,
+   "tile": 1,
+   "emissive": [
+    0.66,
+    0.44,
+    1
+   ],
+   "emissiveIntensity": 3,
+   "source": [
+    "custom"
+   ],
+   "notes": "beacons, crystal cores, rail glow"
+  },
+  "crystal": {
+   "color": [
+    0.3,
+    0.16,
+    0.55
+   ],
+   "roughness": 0.08,
+   "metalness": 0.2,
+   "tile": 1,
+   "emissive": [
+    0.42,
+    0.22,
+    0.85
+   ],
+   "emissiveIntensity": 0.6,
+   "source": [
+    "custom"
+   ]
+  },
+  "rail_glass": {
+   "color": [
+    0.06,
+    0.05,
+    0.1
+   ],
+   "roughness": 0.05,
+   "metalness": 0.3,
+   "tile": 1,
+   "source": [
+    "custom"
+   ],
+   "notes": "glass edge rails (opaque glossy stand-in)"
+  }
+ },
+ "farStrips": {
+  "variants": 3,
+  "length": 64,
+  "xInner": 40,
+  "xOuter": 160,
+  "profile": [
+   [
+    40,
+    2
+   ],
+   [
+    60,
+    6
+   ],
+   [
+    80,
+    12
+   ],
+   [
+    110,
+    22
+   ],
+   [
+    135,
+    30
+   ],
+   [
+    160,
+    36
+   ]
+  ],
+  "noise": {
+   "amp": 7,
+   "scale": 30,
+   "octaves": 3,
+   "seed": 17
+  },
+  "material": "regolith_far",
+  "impostors": [
+   {
+    "species": "moon_rock_02",
+    "count": 6,
+    "scale": [
+     24,
+     48
+    ]
+   },
+   {
+    "species": "moon_rock_04",
+    "count": 5,
+    "scale": [
+     27,
+     52
+    ]
+   }
+  ],
+  "seed": 141
+ },
+ "backdrop": {
+  "radius": 900,
+  "cameraY": 4.1,
+  "elMin": -8,
+  "elMax": 37,
+  "width": 8192,
+  "height": 1024,
+  "samples": 24,
+  "ground": [
+   0.1,
+   0.1,
+   0.105
+  ],
+  "ridges": [
+   {
+    "distance": [
+     380,
+     560
+    ],
+    "azimuth": [
+     -180,
+     180
+    ],
+    "height": [
+     30,
+     90
+    ],
+    "scale": 130,
+    "color": [
+     0.13,
+     0.125,
+     0.12
+    ],
+    "seed": 41,
+    "trees": 0
+   },
+   {
+    "distance": [
+     600,
+     800
+    ],
+    "azimuth": [
+     -180,
+     180
+    ],
+    "height": [
+     60,
+     170
+    ],
+    "scale": 240,
+    "color": [
+     0.15,
+     0.145,
+     0.14
+    ],
+    "seed": 42,
+    "trees": 0
+   },
+   {
+    "distance": [
+     850,
+     1150
+    ],
+    "azimuth": [
+     -180,
+     180
+    ],
+    "height": [
+     120,
+     300
+    ],
+    "scale": 380,
+    "color": [
+     0.18,
+     0.17,
+     0.17
+    ],
+    "seed": 43,
+    "trees": 0
+   }
+  ],
+  "landmarks": []
+ },
+ "landmarks": [
+  {
+   "id": "station",
+   "asset": "space_station",
+   "distance": 950,
+   "azimuth": 32,
+   "height": 380,
+   "approach": 0.15
+  }
+ ],
+ "life": {
+  "note": "Opaque block for WP10 (DESIGN 10.5 Life). Never inside the camera-to-gate volume while a question is active.",
+  "comets": {
+   "everySeconds": 20
+  },
+  "shootingStars": {
+   "perMinute": 6
+  },
+  "aurora": {
+   "ribbons": 3,
+   "colours": [
+    "violet",
+    "magenta"
+   ]
+  },
+  "drones": {
+   "count": 3,
+   "blink": "violet",
+   "height": [
+    7,
+    14
+   ]
+  },
+  "beacons": "pylon tops (glow_violet)",
+  "warpStreaks": {
+   "aboveSpeed": 16,
+   "screenEdgesOnly": true
+  },
+  "rocket": {
+   "mover": "space_rocket",
+   "chunk": "s_s3_rocket",
+   "launch": "zone module: lifts off as the runner approaches, smoke and contrail"
+  },
+  "glowStrength": 1.2
+ },
+ "windStrength": 0,
+ "grassPalette": {
+  "base": [
+   0.1,
+   0.1,
+   0.1
+  ],
+  "tip": [
+   0.2,
+   0.2,
+   0.2
+  ],
+  "dry": [
+   0.2,
+   0.2,
+   0.2
+  ]
+ },
+ "gateSkin": "chrome-hologram",
+ "obstacleSkin": "space",
+ "budgetMB": 10,
+ "lightmapCodec": {
+  "main": "etc1s",
+  "finale": "etc1s"
+ },
+ "bake": {
+  "samples": 128,
+  "sunSamples": 24,
+  "bounces": 3,
+  "denoise": true,
+  "neighbours": 2
+ }
+}

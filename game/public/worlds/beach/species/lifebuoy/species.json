@@ -1,0 +1,151 @@
+{
+ "id": "lifebuoy",
+ "kind": "prop",
+ "world": "beach",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "lifebuoy",
+  "url": "https://polyhaven.com/a/lifebuoy",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/lifebuoy/lifebuoy_1k.gltf",
+   "polyhaven/lifebuoy/textures/lifebuoy_nor_gl_1k.jpg",
+   "polyhaven/lifebuoy/textures/lifebuoy_diff_1k.jpg",
+   "polyhaven/lifebuoy/textures/lifebuoy_arm_1k.jpg",
+   "polyhaven/lifebuoy/lifebuoy.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "lifebuoy_lod0.glb",
+   "bytes": 11204,
+   "tris": 999,
+   "maxTrisPerVariant": 999,
+   "target": 1000
+  },
+  {
+   "level": 1,
+   "file": "lifebuoy_lod1.glb",
+   "bytes": 5940,
+   "tris": 298,
+   "maxTrisPerVariant": 298,
+   "target": 300
+  }
+ ],
+ "variants": [
+  {
+   "name": "lifebuoy",
+   "bounds": {
+    "min": [
+     -0.39,
+     -0.461,
+     -0.07
+    ],
+    "max": [
+     0.393,
+     0.379,
+     0.084
+    ],
+    "center": [
+     0.001,
+     -0.041,
+     0.007
+    ],
+    "radius": 0.434,
+    "radiusXZ": 0.393,
+    "height": 0.84
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "lifebuoy",
+    "tris": 999,
+    "verts": 689,
+    "target": 1000
+   },
+   "lod1": {
+    "mesh": "lifebuoy",
+    "tris": 298,
+    "verts": 256,
+    "target": 300
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "lifebuoy",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.363,
+   "textures": {
+    "albedo": "lifebuoy_albedo.ktx2",
+    "normal": "lifebuoy_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "lifebuoy_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.363 (material roughnessFactor)",
+   "bytes": 73959
+  },
+  {
+   "file": "lifebuoy_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 25427
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "The stencilled name and number on the ring are painted out (no text in the world)."
+ ]
+}

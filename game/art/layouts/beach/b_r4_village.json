@@ -1,0 +1,211 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "b_r4_village",
+  "theme": "R4 Fishing-village edge: two beached oruwa outrigger canoes and nets drying on poles on the right, fishermen's huts with barrels and crates under the palms on the left",
+  "length": 48,
+  "seed": 3104,
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 24,
+        "profile": [
+          [-60, 3.2],
+          [-44, 2.4],
+          [-30, 1.3],
+          [-20, 0.5],
+          [-16, 0.12],
+          [-12, 0.03],
+          [-6, 0],
+          [6, 0],
+          [12, 0.04],
+          [14.5, 0.1],
+          [16.9, 0.15],
+          [18.8, 0.11],
+          [20.3, 0.03],
+          [22.3, -0.25],
+          [25.8, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.18,
+      "scale": 14,
+      "octaves": 3,
+      "fromX": 22,
+      "seed": 104
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [18.3, 60],
+        "side": "right",
+        "value": 1,
+        "feather": 2.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [20, 60],
+        "side": "left",
+        "value": 0.8,
+        "feather": 5,
+        "noise": 0.6
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "bt_track",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "bt_oruwa",
+      "pos": [13, 0.12, 12],
+      "rotY": 6
+    },
+    {
+      "asset": "bt_oruwa",
+      "pos": [15.5, 0.15, 22],
+      "rotY": -10
+    },
+    {
+      "asset": "bt_net_poles",
+      "pos": [10.5, 0, 30],
+      "rotY": 0
+    },
+    {
+      "asset": "bt_hut",
+      "pos": [-11.5, 0, 14],
+      "rotY": 90
+    },
+    {
+      "asset": "bt_hut",
+      "pos": [-14, 0.02, 33],
+      "rotY": 80
+    },
+    {
+      "asset": "bt_driftwood",
+      "pos": [-8, 0.02, 26],
+      "rotY": 15
+    }
+  ],
+  "scatter": [
+    {
+      "species": "barrel_02",
+      "count": 2,
+      "band": "L1",
+      "side": "left",
+      "minX": 7,
+      "maxX": 9.5,
+      "d": [8, 40],
+      "scale": [1.3, 1.3],
+      "seed": 1
+    },
+    {
+      "species": "wooden_crate_01",
+      "count": 3,
+      "band": "L1",
+      "side": "left",
+      "minX": 7,
+      "maxX": 9.5,
+      "d": [8, 40],
+      "scale": [1.3, 1.3],
+      "seed": 2
+    },
+    {
+      "species": "grass_bermuda_01",
+      "count": 30,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 3
+    },
+    {
+      "species": "shrub_04",
+      "count": 8,
+      "band": "L1",
+      "side": "left",
+      "minX": 16,
+      "maxX": 22,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "seed": 4
+    },
+    {
+      "species": "lambis_shell",
+      "count": 6,
+      "band": "L1",
+      "side": "right",
+      "minX": 6,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "seed": 5
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 4,
+      "band": "L2",
+      "side": "left",
+      "minX": 17,
+      "maxX": 32,
+      "scale": [0.85, 1.1],
+      "seed": 21
+    },
+    {
+      "species": "coconut_palm",
+      "count": 4,
+      "band": "L2",
+      "side": "left",
+      "minX": 20,
+      "maxX": 44,
+      "scale": [0.9, 1.1],
+      "seed": 22
+    },
+    {
+      "species": "beach_palm_b",
+      "count": 1,
+      "band": "L2",
+      "side": "right",
+      "minX": 12,
+      "maxX": 16,
+      "d": [38, 46],
+      "scale": [0.9, 1],
+      "seed": 23
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [16, 40],
+      "side": "left",
+      "value": 0.5,
+      "feather": 3,
+      "noise": 0.6
+    },
+    {
+      "channel": "debris",
+      "x": [6, 24],
+      "side": "right",
+      "value": 0.6,
+      "feather": 2,
+      "noise": 0.6
+    }
+  ]
+}

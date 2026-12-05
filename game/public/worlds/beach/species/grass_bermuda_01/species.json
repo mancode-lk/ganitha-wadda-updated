@@ -1,0 +1,232 @@
+{
+ "id": "grass_bermuda_01",
+ "kind": "grass",
+ "world": "beach",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "grass_bermuda_01",
+  "url": "https://polyhaven.com/a/grass_bermuda_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/grass_bermuda_01/textures/grass_bermuda_01_nor_gl_1k.jpg",
+   "polyhaven/grass_bermuda_01/grass_bermuda_01_1k.gltf",
+   "polyhaven/grass_bermuda_01/textures/grass_bermuda_01_arm_1k.jpg",
+   "polyhaven/grass_bermuda_01/grass_bermuda_01.bin",
+   "polyhaven/grass_bermuda_01/textures/grass_bermuda_01_diff_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.8
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "grass_bermuda_01_lod0.glb",
+   "bytes": 19568,
+   "tris": 822,
+   "maxTrisPerVariant": 250,
+   "target": 250
+  }
+ ],
+ "variants": [
+  {
+   "name": "grass_bermuda_01_clump_a",
+   "bounds": {
+    "min": [
+     -0.114,
+     -0.008,
+     -0.106
+    ],
+    "max": [
+     0.1,
+     0.137,
+     0.146
+    ],
+    "center": [
+     -0.007,
+     0.064,
+     0.02
+    ],
+    "radius": 0.164,
+    "radiusXZ": 0.15,
+    "height": 0.145
+   },
+   "offsetApplied": [
+    0.0035,
+    0,
+    0.0151
+   ],
+   "lod0": {
+    "mesh": "grass_bermuda_01_clump_a",
+    "tris": 196,
+    "verts": 175,
+    "target": 250
+   }
+  },
+  {
+   "name": "grass_bermuda_01_clump_b",
+   "bounds": {
+    "min": [
+     -0.17,
+     -0.003,
+     -0.109
+    ],
+    "max": [
+     0.098,
+     0.161,
+     0.153
+    ],
+    "center": [
+     -0.036,
+     0.079,
+     0.022
+    ],
+    "radius": 0.159,
+    "radiusXZ": 0.172,
+    "height": 0.164
+   },
+   "offsetApplied": [
+    -0.0185,
+    0,
+    0.0201
+   ],
+   "lod0": {
+    "mesh": "grass_bermuda_01_clump_b",
+    "tris": 250,
+    "verts": 249,
+    "target": 250
+   }
+  },
+  {
+   "name": "grass_bermuda_01_clump_c",
+   "bounds": {
+    "min": [
+     -0.139,
+     -0.006,
+     -0.1
+    ],
+    "max": [
+     0.106,
+     0.092,
+     0.089
+    ],
+    "center": [
+     -0.016,
+     0.043,
+     -0.005
+    ],
+    "radius": 0.141,
+    "radiusXZ": 0.145,
+    "height": 0.098
+   },
+   "offsetApplied": [
+    0.0047,
+    0,
+    0.008
+   ],
+   "lod0": {
+    "mesh": "grass_bermuda_01_clump_c",
+    "tris": 182,
+    "verts": 164,
+    "target": 250
+   }
+  },
+  {
+   "name": "grass_bermuda_01_clump_d",
+   "bounds": {
+    "min": [
+     -0.115,
+     -0.009,
+     -0.124
+    ],
+    "max": [
+     0.179,
+     0.13,
+     0.101
+    ],
+    "center": [
+     0.032,
+     0.061,
+     -0.012
+    ],
+    "radius": 0.175,
+    "radiusXZ": 0.18,
+    "height": 0.138
+   },
+   "offsetApplied": [
+    0.0003,
+    0,
+    -0.0094
+   ],
+   "lod0": {
+    "mesh": "grass_bermuda_01_clump_d",
+    "tris": 194,
+    "verts": 174,
+    "target": 250
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "grass_bermuda_01",
+   "family": "leaf-cutout",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "grass_bermuda_01_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "grass_bermuda_01_albedo.ktx2",
+   "role": "albedo+coverage",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), A coverage (alpha test / alpha-to-coverage at 0.5)",
+   "bytes": 71413
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.03,
+  "flutterScale": 0.6,
+  "frondBend": false,
+  "worldStrength": 0.7,
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Dune grass: 4 clumps assembled from the 21 source tufts."
+ ]
+}

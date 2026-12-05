@@ -1,0 +1,224 @@
+{
+ "id": "flower_gazania",
+ "kind": "plant",
+ "world": "city",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "flower_gazania",
+  "url": "https://polyhaven.com/a/flower_gazania",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/flower_gazania/flower_gazania_1k.gltf",
+   "polyhaven/flower_gazania/flower_gazania.bin",
+   "polyhaven/flower_gazania/textures/flower_gazania_nor_gl_1k.jpg",
+   "polyhaven/flower_gazania/textures/flower_gazania_diff_1k.jpg",
+   "polyhaven/flower_gazania/textures/flower_gazania_arm_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.6
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "flower_gazania_lod0.glb",
+   "bytes": 37292,
+   "tris": 1790,
+   "maxTrisPerVariant": 600,
+   "target": 600
+  },
+  {
+   "level": 1,
+   "file": "flower_gazania_lod1.glb",
+   "bytes": 18008,
+   "tris": 590,
+   "maxTrisPerVariant": 200,
+   "target": 200
+  }
+ ],
+ "variants": [
+  {
+   "name": "flower_gazania_d",
+   "bounds": {
+    "min": [
+     -0.114,
+     -0.003,
+     -0.135
+    ],
+    "max": [
+     0.131,
+     0.097,
+     0.131
+    ],
+    "center": [
+     0.008,
+     0.047,
+     -0.002
+    ],
+    "radius": 0.147,
+    "radiusXZ": 0.141,
+    "height": 0.1
+   },
+   "offsetApplied": [
+    -0.5995,
+    0,
+    -0.1981
+   ],
+   "lod0": {
+    "mesh": "flower_gazania_d",
+    "tris": 600,
+    "verts": 676,
+    "target": 600
+   },
+   "lod1": {
+    "mesh": "flower_gazania_d",
+    "tris": 194,
+    "verts": 244,
+    "target": 200
+   }
+  },
+  {
+   "name": "flower_gazania_f",
+   "bounds": {
+    "min": [
+     -0.147,
+     -0.002,
+     -0.162
+    ],
+    "max": [
+     0.165,
+     0.107,
+     0.142
+    ],
+    "center": [
+     0.009,
+     0.052,
+     -0.01
+    ],
+    "radius": 0.168,
+    "radiusXZ": 0.168,
+    "height": 0.109
+   },
+   "offsetApplied": [
+    0.2013,
+    0,
+    0.208
+   ],
+   "lod0": {
+    "mesh": "flower_gazania_f",
+    "tris": 595,
+    "verts": 872,
+    "target": 600
+   },
+   "lod1": {
+    "mesh": "flower_gazania_f",
+    "tris": 200,
+    "verts": 250,
+    "target": 200
+   }
+  },
+  {
+   "name": "flower_gazania_e",
+   "bounds": {
+    "min": [
+     -0.128,
+     -0.005,
+     -0.055
+    ],
+    "max": [
+     0.112,
+     0.102,
+     0.131
+    ],
+    "center": [
+     -0.008,
+     0.048,
+     0.038
+    ],
+    "radius": 0.135,
+    "radiusXZ": 0.138,
+    "height": 0.107
+   },
+   "offsetApplied": [
+    0.608,
+    0,
+    0.2012
+   ],
+   "lod0": {
+    "mesh": "flower_gazania_e",
+    "tris": 595,
+    "verts": 872,
+    "target": 600
+   },
+   "lod1": {
+    "mesh": "flower_gazania_e",
+    "tris": 196,
+    "verts": 258,
+    "target": 200
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "flower_gazania",
+   "family": "leaf-cutout",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "flower_gazania_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "flower_gazania_albedo.ktx2",
+   "role": "albedo+coverage",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), A coverage (alpha test / alpha-to-coverage at 0.5)",
+   "bytes": 96399
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.03,
+  "flutterScale": 1,
+  "frondBend": false,
+  "worldStrength": 0.3,
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Flowering variants d, e, f (a-c are leaf rosettes without flowers)."
+ ]
+}

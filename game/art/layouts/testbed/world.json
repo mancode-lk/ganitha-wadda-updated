@@ -1,0 +1,82 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "world",
+  "zone": "testbed",
+  "title": "Pipeline testbed: a 2-chunk loop under the Jungle morning sky",
+  "notes": "Proves the WP04 tool chain end to end (chunk_build -> bake_queue -> farstrip/backdrop -> pack-world -> validate-pack). Uses the Jungle sky of WP01 and whatever Jungle species the species packer has shipped; anything missing falls back to the placeholders below. Not a game world: keep public/worlds/testbed <= 1 MB, which is why its lightmaps use ETC1S for both skies (a UASTC + RDO lightmap of this testbed is about 730 KB on its own).",
+  "loop": ["tb_a", "tb_b"],
+  "kit": null,
+  "species": ["art/species/catalog.json", "art/species/jungle.json"],
+  "speciesPacks": ["public/worlds/jungle/species", "public/common/species"],
+  "placeholders": {
+    "ph_fern": { "shape": "fern", "height": 1.1, "radius": 0.8, "color": [0.06, 0.16, 0.03], "wind": "shrub" },
+    "ph_bush": { "shape": "bush", "height": 1.7, "radius": 1.2, "color": [0.05, 0.12, 0.03], "wind": "shrub" },
+    "ph_rock": { "shape": "rock", "height": 0.8, "radius": 0.9, "color": [0.16, 0.15, 0.1] },
+    "ph_log": { "shape": "log", "height": 0.6, "radius": 1.8, "color": [0.09, 0.07, 0.05] },
+    "ph_tree": { "shape": "tree", "height": 15, "radius": 5, "color": [0.05, 0.11, 0.03], "trunk": [0.1, 0.075, 0.055], "wind": "tree", "shadow": "layer2" },
+    "ph_palm": { "shape": "palm", "height": 12, "radius": 3.8, "color": [0.07, 0.14, 0.03], "trunk": [0.1, 0.08, 0.06], "wind": "palm", "shadow": "layer2" }
+  },
+  "skies": {
+    "main": { "sky": "../jungle/sky/main/sky.json", "lut": "../../common/luts/lush-morning.png", "dusk": false },
+    "finale": { "sky": "../jungle/sky/main/sky.json", "lut": "../../common/luts/lush-morning.png", "dusk": false }
+  },
+  "joinProfile": [[-60, 2.0], [-36, 0.9], [-20, 0.15], [-14, 0], [14, 0], [20, 0.15], [36, 0.9], [60, 2.0]],
+  "terrainLayers": ["laterite", "leaf_litter", "forest_floor"],
+  "materials": {
+    "laterite": { "color": [0.13, 0.049, 0.028], "roughness": 0.74, "tile": 2, "maps": { "albedo": "assets-src/cc0/polyhaven/red_laterite_soil_stones/red_laterite_soil_stones_diff_1k.jpg" }, "size": 256, "source": ["red_laterite_soil_stones"] },
+    "leaf_litter": { "color": [0.132, 0.091, 0.034], "roughness": 0.92, "tile": 2, "texture": "brown_mud_leaves_01", "source": ["brown_mud_leaves_01"] },
+    "forest_floor": { "color": [0.146, 0.103, 0.059], "roughness": 0.9, "tile": 2, "texture": "forest_ground_04", "source": ["forest_ground_04"] },
+    "ballast": { "color": [0.079, 0.078, 0.074], "roughness": 0.78, "tile": 2, "maps": { "albedo": "assets-src/cc0/polyhaven/gravel_stones/gravel_stones_diff_1k.jpg" }, "size": 256, "source": ["gravel_stones"] },
+    "sleeper": { "color": [0.081, 0.057, 0.044], "roughness": 0.74, "tile": 1.65, "texture": "weathered_planks", "source": ["weathered_planks"] },
+    "rail": { "color": [0.3, 0.21, 0.11], "roughness": 0.45, "metalness": 0.6, "tile": 1, "texture": "rusty_metal_02", "source": ["rusty_metal_02"] },
+    "rail_head": { "color": [0.56, 0.57, 0.58], "roughness": 0.2, "metalness": 1, "tile": 1, "source": ["custom"] },
+    "concrete": { "color": [0.187, 0.152, 0.103], "roughness": 0.6, "tile": 2, "texture": "concrete_floor_01", "source": ["concrete_floor_01"] },
+    "wood": { "color": [0.081, 0.057, 0.044], "roughness": 0.74, "tile": 1.5, "texture": "weathered_planks", "source": ["weathered_planks"] },
+    "plaster": { "color": [0.42, 0.36, 0.27], "roughness": 0.85, "tile": 2, "texture": "white_plaster_rough_01", "source": ["white_plaster_rough_01"] },
+    "roof": { "color": [0.306, 0.085, 0.026], "roughness": 0.92, "tile": 2, "texture": "clay_roof_tiles_02", "source": ["clay_roof_tiles_02"] },
+    "rock": { "color": [0.159, 0.152, 0.099], "roughness": 0.81, "tile": 3, "texture": "mossy_rock", "source": ["mossy_rock"] },
+    "rock_wall": { "color": [0.12, 0.075, 0.04], "roughness": 0.8, "tile": 3, "texture": "rock_wall_10", "source": ["rock_wall_10"] },
+    "metal": { "color": [0.25, 0.26, 0.27], "roughness": 0.5, "metalness": 0.8, "tile": 1, "source": ["custom"] },
+    "paint_white": { "color": [0.7, 0.7, 0.66], "roughness": 0.6, "tile": 1, "source": ["custom"] },
+    "paint_red": { "color": [0.5, 0.06, 0.04], "roughness": 0.55, "tile": 1, "source": ["custom"] },
+    "lamp": { "color": [0.9, 0.8, 0.6], "roughness": 0.3, "tile": 1, "emissive": [1, 0.75, 0.45], "emissiveIntensity": 3, "source": ["custom"] },
+    "far_ground": { "color": [0.08, 0.11, 0.045], "roughness": 0.9, "tile": 4, "texture": "forest_ground_04", "source": ["forest_ground_04"] }
+  },
+  "farStrips": {
+    "variants": 3,
+    "length": 64,
+    "xInner": 40,
+    "xOuter": 160,
+    "profile": [[40, 0.4], [60, 2.5], [90, 9], [125, 21], [160, 32]],
+    "noise": { "amp": 5, "scale": 26, "octaves": 3, "seed": 5 },
+    "material": "far_ground",
+    "impostors": [{ "species": "island_tree_02", "fallback": "ph_tree", "count": 48, "scale": [1.6, 2.4] }],
+    "seed": 77
+  },
+  "backdrop": {
+    "radius": 900,
+    "cameraY": 4.1,
+    "elMin": -8,
+    "elMax": 37,
+    "width": 8192,
+    "height": 1024,
+    "samples": 32,
+    "ground": [0.06, 0.08, 0.035],
+    "ridges": [
+      { "distance": [420, 620], "azimuth": [-180, 180], "height": [30, 90], "scale": 140, "color": [0.07, 0.1, 0.04], "seed": 1, "trees": 40 },
+      { "distance": [700, 950], "azimuth": [-180, 180], "height": [70, 190], "scale": 260, "color": [0.08, 0.1, 0.06], "seed": 2, "trees": 20 }
+    ],
+    "landmarks": [
+      { "id": "monolith", "shape": "monolith", "distance": 650, "azimuth": -24, "height": 170, "width": 150, "color": [0.15, 0.1, 0.07] }
+    ]
+  },
+  "landmarks": [{ "id": "monolith", "asset": null, "distance": 650, "azimuth": -24, "height": 170, "approach": 0.25 }],
+  "life": { "note": "testbed: no ambient life" },
+  "windStrength": 0.25,
+  "grassPalette": { "base": [0.035, 0.07, 0.015], "tip": [0.16, 0.25, 0.05], "dry": [0.24, 0.19, 0.08] },
+  "gateSkin": "teak-brass",
+  "obstacleSkin": "jungle",
+  "budgetMB": 1,
+  "lightmapCodec": { "main": "etc1s", "finale": "etc1s" },
+  "bake": { "samples": 256, "sunSamples": 32, "bounces": 3, "denoise": true, "neighbours": 2 }
+}

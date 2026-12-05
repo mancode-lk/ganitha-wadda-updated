@@ -1,0 +1,78 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "waterfallMist",
+ "class": "water",
+ "durationS": 3.2,
+ "notes": "Waterfall base (§12.2): about 30 mist sprites live, billowing out of the plunge pool; emitted continuously by Waterfall.ts at the base of every visible waterfall.",
+ "budget": 1,
+ "emitters": [
+  {
+   "name": "mist",
+   "blend": "alpha",
+   "cells": [
+    32,
+    35
+   ],
+   "frameMode": "random",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "box",
+    "size": [
+     1.2,
+     0.3,
+     2.6
+    ]
+   },
+   "offset": [
+    0,
+    0.6,
+    0
+   ],
+   "dir": [
+    0.4,
+    1,
+    0
+   ],
+   "lifeS": [
+    2.4,
+    3.2
+   ],
+   "speedMps": [
+    0.6,
+    1.4
+   ],
+   "drag": 0.6,
+   "gravity": 0.15,
+   "sizeM": [
+    2.2,
+    3.4
+   ],
+   "sizeEnd": 2.2,
+   "rotationDeg": [
+    0,
+    360
+   ],
+   "spinDps": [
+    -12,
+    12
+   ],
+   "colors": [
+    "#EEF3F2"
+   ],
+   "alpha": [
+    0.38,
+    0
+   ],
+   "fade": [
+    0.15,
+    0.45
+   ]
+  }
+ ]
+}

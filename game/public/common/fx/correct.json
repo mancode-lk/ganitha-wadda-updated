@@ -1,0 +1,252 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "correct",
+ "class": "feedback",
+ "durationS": 2.2,
+ "notes": "Correct answer (§15): the child must feel a win without losing sight of the next row. Metallic confetti bursts from the answered gate, star sparkles twinkle, a light ring sweeps down the lane and a pulse spreads on the ground. Never covers the next question (all of it is gone in 2.2 s, the next row starts 30 m away).",
+ "budget": 150,
+ "emitters": [
+  {
+   "name": "confetti",
+   "blend": "alpha",
+   "cells": [
+    16,
+    19
+   ],
+   "frameMode": "random",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    120,
+    120
+   ],
+   "shape": {
+    "type": "disc",
+    "radius": 1.1
+   },
+   "offset": [
+    0,
+    3.1,
+    1
+   ],
+   "dir": [
+    0,
+    1,
+    0.5
+   ],
+   "lifeS": [
+    1.4,
+    2
+   ],
+   "speedMps": [
+    4,
+    8
+   ],
+   "drag": 1.4,
+   "gravity": -6,
+   "sizeM": [
+    0.13,
+    0.2
+   ],
+   "sizeEnd": 0.9,
+   "rotationDeg": [
+    0,
+    360
+   ],
+   "spinDps": [
+    -540,
+    540
+   ],
+   "colors": [
+    "#FFC94A",
+    "#3EE6A0",
+    "#F5F7FF",
+    "#FF8FC7",
+    "#A98BFF",
+    "#FFA54A"
+   ],
+   "alpha": [
+    1,
+    1
+   ],
+   "fade": [
+    0.02,
+    0.75
+   ],
+   "sway": 0.25,
+   "flutterHz": 5,
+   "inherit": 0.85
+  },
+  {
+   "name": "stars",
+   "blend": "add",
+   "cells": [
+    8,
+    8
+   ],
+   "frameMode": "fixed",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    24,
+    24
+   ],
+   "shape": {
+    "type": "sphere",
+    "radius": 1.2
+   },
+   "offset": [
+    0,
+    2.2,
+    0.8
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "lifeS": [
+    0.6,
+    1.1
+   ],
+   "speedMps": [
+    0.8,
+    2.2
+   ],
+   "drag": 2.5,
+   "gravity": 0.6,
+   "sizeM": [
+    0.26,
+    0.42
+   ],
+   "sizeEnd": 0.2,
+   "rotationDeg": [
+    0,
+    90
+   ],
+   "spinDps": [
+    -90,
+    90
+   ],
+   "colors": [
+    "#FFE7A0",
+    "#F5F7FF",
+    "#3EE6A0"
+   ],
+   "alpha": [
+    1,
+    0.6
+   ],
+   "intensity": 2.6,
+   "fade": [
+    0.1,
+    0.4
+   ],
+   "inherit": 0.7
+  },
+  {
+   "name": "ringSweep",
+   "blend": "add",
+   "cells": [
+    12,
+    12
+   ],
+   "frameMode": "fixed",
+   "billboard": "ground",
+   "anchor": "world",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "offset": [
+    0,
+    0.06,
+    -0.5
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "lifeS": [
+    0.8,
+    0.8
+   ],
+   "speedMps": [
+    20,
+    20
+   ],
+   "drag": 0.6,
+   "sizeM": [
+    1.3,
+    1.3
+   ],
+   "sizeEnd": 1.8,
+   "colors": [
+    "#3EE6A0"
+   ],
+   "alpha": [
+    0.9,
+    0
+   ],
+   "intensity": 1.8,
+   "fade": [
+    0.05,
+    0.3
+   ]
+  },
+  {
+   "name": "pulse",
+   "blend": "add",
+   "cells": [
+    14,
+    14
+   ],
+   "frameMode": "fixed",
+   "billboard": "ground",
+   "anchor": "runner",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "offset": [
+    0,
+    0.05,
+    0
+   ],
+   "lifeS": [
+    0.55,
+    0.55
+   ],
+   "speedMps": [
+    0,
+    0
+   ],
+   "sizeM": [
+    0.8,
+    0.8
+   ],
+   "sizeEnd": 3.2,
+   "colors": [
+    "#3EE6A0"
+   ],
+   "colorEnd": "#FFE7A0",
+   "alpha": [
+    0.8,
+    0
+   ],
+   "intensity": 1.4,
+   "fade": [
+    0,
+    0.25
+   ]
+  }
+ ]
+}

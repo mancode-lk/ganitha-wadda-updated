@@ -1,0 +1,223 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "b_r8_seawall",
+  "theme": "R8 Sea-wall promenade: a coral-stone sea wall with sandstone coping along the right (x 9.6), a stone apron and rock armour down to the beach and the surf (spray), palms and grass on the left",
+  "length": 48,
+  "seed": 3108,
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 6,
+        "profile": [
+          [-60, 3.2],
+          [-44, 2.4],
+          [-30, 1.3],
+          [-20, 0.5],
+          [-16, 0.12],
+          [-12, 0.04],
+          [-6, 0],
+          [6, 0],
+          [9.5, 0.03],
+          [10.4, 0.12],
+          [13.6, 0.11],
+          [15.8, 0.035],
+          [17, -0.3],
+          [20, -0.65],
+          [26, -1],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 42,
+        "profile": [
+          [-60, 3.2],
+          [-44, 2.4],
+          [-30, 1.3],
+          [-20, 0.5],
+          [-16, 0.12],
+          [-12, 0.04],
+          [-6, 0],
+          [6, 0],
+          [9.5, 0.03],
+          [10.4, 0.12],
+          [13.6, 0.11],
+          [15.8, 0.035],
+          [17, -0.3],
+          [20, -0.65],
+          [26, -1],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.18,
+      "scale": 14,
+      "octaves": 3,
+      "fromX": 22,
+      "seed": 108
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [14.5, 60],
+        "side": "right",
+        "value": 1,
+        "feather": 2.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [18, 60],
+        "side": "left",
+        "value": 0.85,
+        "feather": 5,
+        "noise": 0.6
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "bt_track",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "bt_seawall",
+      "pos": [9.6, 0, 0]
+    },
+    {
+      "asset": "bt_buoy_post",
+      "pos": [-6.4, 0, 24],
+      "rotY": 0
+    }
+  ],
+  "scatter": [
+    {
+      "species": "namaqualand_boulder_04",
+      "count": 6,
+      "band": "L1",
+      "side": "right",
+      "minX": 13.5,
+      "maxX": 17,
+      "scale": [1.2, 1.8],
+      "cluster": 0.5,
+      "seed": 1
+    },
+    {
+      "species": "namaqualand_boulder_05",
+      "count": 4,
+      "band": "L2",
+      "side": "right",
+      "minX": 25,
+      "maxX": 32,
+      "scale": [2, 2.5],
+      "cluster": 0.6,
+      "seed": 2
+    },
+    {
+      "species": "boulder_01",
+      "count": 2,
+      "band": "L2",
+      "side": "right",
+      "minX": 27,
+      "maxX": 34,
+      "scale": [1.8, 2.5],
+      "seed": 3
+    },
+    {
+      "species": "grass_bermuda_01",
+      "count": 30,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 16,
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 5
+    },
+    {
+      "species": "shrub_04",
+      "count": 10,
+      "band": "L1",
+      "side": "left",
+      "minX": 7,
+      "maxX": 18,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "seed": 6
+    },
+    {
+      "species": "barrel_02",
+      "count": 1,
+      "band": "L1",
+      "side": "left",
+      "minX": 7,
+      "maxX": 8.5,
+      "d": [30, 40],
+      "scale": [1.3, 1.3],
+      "seed": 7
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 4,
+      "band": "L2",
+      "side": "left",
+      "minX": 9,
+      "maxX": 26,
+      "scale": [0.85, 1.1],
+      "seed": 21
+    },
+    {
+      "species": "coconut_palm",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 18,
+      "maxX": 42,
+      "scale": [0.9, 1.1],
+      "seed": 22
+    },
+    {
+      "species": "beach_palm_b",
+      "count": 2,
+      "band": "L2",
+      "side": "left",
+      "minX": 14,
+      "maxX": 34,
+      "scale": [0.9, 1.05],
+      "seed": 23
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [7, 40],
+      "side": "left",
+      "value": 0.55,
+      "feather": 3,
+      "noise": 0.6
+    },
+    {
+      "channel": "debris",
+      "x": [17, 26],
+      "side": "right",
+      "value": 0.4,
+      "feather": 2,
+      "noise": 0.6
+    }
+  ]
+}

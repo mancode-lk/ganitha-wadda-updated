@@ -1,0 +1,391 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ganitha.layout/1",
+  "title": "Ganitha Run world and chunk layouts (art/layouts/<world>/*.json)",
+  "description": "Hand-authored data for scripts/blender/chunk_build.py, bake_chunk.py, farstrip_build.py, backdrop_render.py and scripts/assets/pack-world.mjs (WP04). One world.json per world folder plus one file per chunk. Frame: metres; x lateral (+ right when facing the run direction), y up, d = distance along the run from the chunk start (0..length). Lanes are at x = -3, -1, 1, 3. A layout position [x, y, d] ships as three.js (x, y, -d). Angles in layouts are degrees. Validated by scripts/assets/pack/jsonschema.mjs (Node) and worldlib.py (Blender) with the same subset of JSON Schema: type, properties, required, additionalProperties, items, prefixItems, minItems, maxItems, enum, const, minimum, maximum, exclusiveMinimum, minLength, pattern, oneOf, anyOf, allOf, $ref.",
+  "oneOf": [{ "$ref": "#/$defs/world" }, { "$ref": "#/$defs/chunk" }],
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$", "minLength": 1 },
+    "num": { "type": "number" },
+    "pos01": { "type": "number", "minimum": 0, "maximum": 1 },
+    "rgb": {
+      "description": "Linear RGB, 0..1",
+      "type": "array", "items": { "type": "number", "minimum": 0, "maximum": 1 }, "minItems": 3, "maxItems": 3
+    },
+    "hdrRgb": { "type": "array", "items": { "type": "number", "minimum": 0 }, "minItems": 3, "maxItems": 3 },
+    "vec3": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+    "range": {
+      "description": "[min, max]",
+      "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2
+    },
+    "skySlot": { "enum": ["main", "finale"] },
+    "path": { "type": "string", "minLength": 1 },
+    "profile": {
+      "description": "Terrain cross-section control points [x, height] sorted by x, covering -60..60 m; heights between points use monotone cubic interpolation.",
+      "type": "array", "minItems": 2,
+      "items": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }
+    },
+    "noise": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "amp": { "type": "number", "minimum": 0, "description": "metres" },
+        "scale": { "type": "number", "exclusiveMinimum": 0, "description": "feature size in metres" },
+        "octaves": { "type": "integer", "minimum": 1, "maximum": 6 },
+        "fromX": { "type": "number", "minimum": 14, "description": "noise only beyond |x| > fromX (>= 14: the join band stays flat)" },
+        "seed": { "type": "integer" }
+      },
+      "required": ["amp", "scale"]
+    },
+    "paintOp": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "layer": { "type": "integer", "minimum": 1, "maximum": 2, "description": "terrain layer painted over the base (1 or 2)" },
+        "x": { "$ref": "#/$defs/range" },
+        "d": { "$ref": "#/$defs/range" },
+        "side": { "enum": ["both", "left", "right"], "description": "x is |x| for both/left/right; absent: x is signed" },
+        "value": { "$ref": "#/$defs/pos01" },
+        "feather": { "type": "number", "minimum": 0 },
+        "noise": { "$ref": "#/$defs/pos01", "description": "break the edge with noise (0..1)" }
+      },
+      "required": ["x", "value"]
+    },
+    "maskOp": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "channel": { "enum": ["grass", "flowers", "debris"] },
+        "x": { "$ref": "#/$defs/range" },
+        "d": { "$ref": "#/$defs/range" },
+        "side": { "enum": ["both", "left", "right"] },
+        "value": { "$ref": "#/$defs/pos01" },
+        "op": { "enum": ["max", "set", "multiply"] },
+        "feather": { "type": "number", "minimum": 0 },
+        "noise": { "$ref": "#/$defs/pos01" }
+      },
+      "required": ["channel", "x", "value"]
+    },
+    "kitPlacement": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "asset": { "type": "string", "minLength": 1, "description": "node name in the world kit GLB, or a built-in placeholder (track_4, track_line, pole, signal, km_marker, sleeper_stack, hut, platform, bench, rock_block, rock_wall, footbridge, wall_low, crate, lamp_post)" },
+        "pos": { "$ref": "#/$defs/vec3", "description": "[x, y, d]" },
+        "rotY": { "type": "number", "description": "degrees, + turns from +x towards the run direction (counter-clockwise seen from above)" },
+        "scale": { "oneOf": [{ "type": "number", "exclusiveMinimum": 0 }, { "$ref": "#/$defs/vec3" }] },
+        "mesh": { "enum": ["track", "structures"], "description": "merged mesh (track = planar lightmap, structures = UV2); default from the kit node, else track when it stays below 1 m inside |x| <= 14" },
+        "material": { "$ref": "#/$defs/id", "description": "override every material of the piece" },
+        "array": {
+          "type": "object", "additionalProperties": false,
+          "properties": { "count": { "type": "integer", "minimum": 1 }, "step": { "$ref": "#/$defs/vec3" } },
+          "required": ["count", "step"]
+        },
+        "mirror": { "type": "boolean", "description": "also place a copy at -x (rotY mirrored)" },
+        "emissiveGroup": { "$ref": "#/$defs/id" },
+        "castShadow": { "type": "boolean", "description": "false: not an occluder in the bake (default true)" },
+        "notes": { "type": "string" }
+      },
+      "required": ["asset", "pos"]
+    },
+    "scatterRule": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "species": { "type": "string", "minLength": 1, "description": "species id from the world's species files or species packs" },
+        "fallback": { "type": "string", "minLength": 1, "description": "placeholder id (world 'placeholders') used when the species is missing" },
+        "count": { "type": "integer", "minimum": 0, "description": "instances at density 1.0 (High)" },
+        "band": { "enum": ["L1", "L2"] },
+        "minX": { "type": "number", "minimum": 0, "description": "|x| range; defaults L1 5.2..12, L2 12..40" },
+        "maxX": { "type": "number", "minimum": 0 },
+        "side": { "enum": ["both", "left", "right"] },
+        "d": { "$ref": "#/$defs/range" },
+        "cluster": { "$ref": "#/$defs/pos01", "description": "0 = even spread, 1 = tight clumps" },
+        "spacing": { "type": "number", "minimum": 0, "description": "minimum distance between instances of this rule (default from the species radius)" },
+        "scale": { "$ref": "#/$defs/range" },
+        "seed": { "type": "integer" },
+        "variants": { "type": "array", "items": { "type": "string" }, "description": "restrict to these variant names" },
+        "notes": { "type": "string" }
+      },
+      "required": ["species", "count", "band"]
+    },
+    "waterShape": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "type": { "enum": ["ellipse", "polygon", "ribbon", "lip"] },
+        "center": { "$ref": "#/$defs/range", "description": "[x, d] (ellipse)" },
+        "radius": { "$ref": "#/$defs/range", "description": "[rx, rd] (ellipse)" },
+        "points": {
+          "type": "array", "minItems": 2,
+          "items": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 3 },
+          "description": "[x, d] or [x, y, d] points (polygon outline, ribbon centre line, waterfall lip)"
+        },
+        "width": { "type": "number", "exclusiveMinimum": 0, "description": "ribbon width" },
+        "level": { "type": "number", "description": "surface height y" },
+        "drop": { "type": "number", "minimum": 0, "description": "waterfall height" },
+        "flow": { "$ref": "#/$defs/vec3", "description": "flow direction [x, y, d]" }
+      },
+      "required": ["type"]
+    },
+    "skyEntry": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "sky": { "$ref": "#/$defs/path", "description": "sky.json path relative to the pack folder public/worlds/<zone>/ (WP01 output)" },
+        "lut": { "oneOf": [{ "$ref": "#/$defs/path" }, { "type": "null" }] },
+        "dusk": { "type": "boolean", "description": "emissive groups lit and baked" }
+      },
+      "required": ["sky"]
+    },
+    "materialDef": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "color": { "$ref": "#/$defs/rgb" },
+        "roughness": { "$ref": "#/$defs/pos01" },
+        "metalness": { "$ref": "#/$defs/pos01" },
+        "tile": { "type": "number", "exclusiveMinimum": 0, "description": "metres per texture repeat" },
+        "texture": { "type": "string", "description": "texture set id: public/worlds/<zone>/materials/<id>/, public/common/materials/<id>/ or D:/ganitha/assets-build/tex/<id>/" },
+        "maps": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "albedo": { "$ref": "#/$defs/path" }, "normal": { "$ref": "#/$defs/path" },
+            "nh": { "$ref": "#/$defs/path" }, "orm": { "$ref": "#/$defs/path" },
+            "roughness": { "$ref": "#/$defs/path" }
+          },
+          "description": "source images (jpg/png, relative to D:/ganitha) encoded by pack-world when no texture set exists"
+        },
+        "size": { "type": "integer", "minimum": 16, "maximum": 2048, "description": "max px for encoded maps" },
+        "emissive": { "$ref": "#/$defs/rgb" },
+        "emissiveIntensity": { "type": "number", "minimum": 0 },
+        "opacity": { "$ref": "#/$defs/pos01" },
+        "source": { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "ledger ids or 'custom'" },
+        "notes": { "type": "string" }
+      },
+      "required": ["color"]
+    },
+    "placeholder": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "shape": { "enum": ["tree", "palm", "bush", "fern", "rock", "grass", "log", "bamboo"] },
+        "height": { "type": "number", "exclusiveMinimum": 0 },
+        "radius": { "type": "number", "exclusiveMinimum": 0 },
+        "color": { "$ref": "#/$defs/rgb" },
+        "trunk": { "$ref": "#/$defs/rgb" },
+        "wind": { "enum": ["none", "grass", "shrub", "tree", "palm"] },
+        "shadow": { "enum": ["none", "layer2"] }
+      },
+      "required": ["shape", "height", "radius"]
+    },
+    "ridge": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "distance": { "$ref": "#/$defs/range", "description": "[near, far] metres from the track" },
+        "azimuth": { "$ref": "#/$defs/range", "description": "degrees from the run direction (+ right), may span 360" },
+        "height": { "$ref": "#/$defs/range", "description": "[min, max] metres" },
+        "scale": { "type": "number", "exclusiveMinimum": 0, "description": "feature size (m)" },
+        "color": { "$ref": "#/$defs/rgb" },
+        "seed": { "type": "integer" },
+        "trees": { "type": "number", "minimum": 0, "description": "canopy bumps per 100 m of ridge" }
+      },
+      "required": ["distance", "azimuth", "height"]
+    },
+    "backdropLandmark": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "shape": { "enum": ["monolith", "stupa", "tower", "lighthouse", "dome", "rocket", "kit"] },
+        "asset": { "type": "string", "description": "kit node name when shape = kit" },
+        "distance": { "type": "number", "minimum": 300 },
+        "azimuth": { "type": "number" },
+        "height": { "type": "number", "exclusiveMinimum": 0 },
+        "width": { "type": "number", "exclusiveMinimum": 0 },
+        "color": { "$ref": "#/$defs/rgb" }
+      },
+      "required": ["id", "shape", "distance", "azimuth", "height"]
+    },
+    "world": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "$schema": { "type": "string" },
+        "kind": { "const": "world" },
+        "zone": { "enum": ["jungle", "beach", "city", "tea-hills", "space", "testbed"] },
+        "title": { "type": "string" },
+        "loop": { "type": "array", "items": { "$ref": "#/$defs/id" }, "minItems": 1, "maxItems": 11, "description": "11 chunk ids in loop order (the testbed may use fewer)" },
+        "kit": { "oneOf": [{ "$ref": "#/$defs/path" }, { "type": "null" }], "description": "world kit GLB (Blender export, one node per piece), absolute or relative to D:/ganitha/mobile" },
+        "species": { "type": "array", "items": { "$ref": "#/$defs/path" }, "description": "species files in the WP03 catalog schema (art/species/*.json), relative to D:/ganitha/mobile" },
+        "speciesPacks": { "type": "array", "items": { "$ref": "#/$defs/path" }, "description": "species-packer folders (<id>/species.json), relative to D:/ganitha/mobile" },
+        "placeholders": { "type": "object", "additionalProperties": { "$ref": "#/$defs/placeholder" } },
+        "skies": {
+          "type": "object", "additionalProperties": false,
+          "properties": { "main": { "$ref": "#/$defs/skyEntry" }, "finale": { "$ref": "#/$defs/skyEntry" } },
+          "required": ["main", "finale"]
+        },
+        "joinProfile": { "$ref": "#/$defs/profile", "description": "the fixed cross-section at d = 0 and d = length of every chunk (height 0 for |x| <= 14)" },
+        "terrainLayers": { "type": "array", "items": { "$ref": "#/$defs/id" }, "minItems": 2, "maxItems": 3 },
+        "materials": { "type": "object", "additionalProperties": { "$ref": "#/$defs/materialDef" } },
+        "farStrips": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "variants": { "type": "integer", "minimum": 1, "maximum": 3 },
+            "length": { "type": "number", "exclusiveMinimum": 0 },
+            "xInner": { "type": "number", "minimum": 0 },
+            "xOuter": { "type": "number", "minimum": 0 },
+            "profile": { "$ref": "#/$defs/profile", "description": "[|x|, height] outward from xInner" },
+            "noise": { "$ref": "#/$defs/noise" },
+            "material": { "$ref": "#/$defs/id" },
+            "impostors": {
+              "type": "array",
+              "items": {
+                "type": "object", "additionalProperties": false,
+                "properties": { "species": { "type": "string" }, "fallback": { "type": "string" }, "count": { "type": "integer", "minimum": 0 }, "scale": { "$ref": "#/$defs/range" } },
+                "required": ["species", "count"]
+              }
+            },
+            "seed": { "type": "integer" }
+          },
+          "required": ["profile"]
+        },
+        "backdrop": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "radius": { "type": "number", "minimum": 300 },
+            "cameraY": { "type": "number" },
+            "elMin": { "type": "number", "maximum": -6 },
+            "elMax": { "type": "number", "minimum": 5 },
+            "width": { "type": "integer", "minimum": 256 },
+            "height": { "type": "integer", "minimum": 32 },
+            "samples": { "type": "integer", "minimum": 1 },
+            "ground": { "$ref": "#/$defs/rgb" },
+            "ridges": { "type": "array", "items": { "$ref": "#/$defs/ridge" } },
+            "landmarks": { "type": "array", "items": { "$ref": "#/$defs/backdropLandmark" } }
+          }
+        },
+        "landmarks": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/id" }, "asset": { "oneOf": [{ "type": "string" }, { "type": "null" }] },
+              "distance": { "type": "number", "minimum": 300 }, "azimuth": { "type": "number" },
+              "height": { "type": "number", "exclusiveMinimum": 0 }, "approach": { "$ref": "#/$defs/pos01" }
+            },
+            "required": ["id", "distance", "azimuth", "height"]
+          }
+        },
+        "life": { "description": "opaque block for WP10 (DESIGN §10 Life)" },
+        "windStrength": { "type": "number", "minimum": 0, "maximum": 2 },
+        "grassPalette": {
+          "type": "object", "additionalProperties": false,
+          "properties": { "base": { "$ref": "#/$defs/rgb" }, "tip": { "$ref": "#/$defs/rgb" }, "dry": { "$ref": "#/$defs/rgb" } },
+          "required": ["base", "tip", "dry"]
+        },
+        "gateSkin": { "enum": ["teak-brass", "driftwood-rope", "aluminium", "mossy-stone-brass", "chrome-hologram"] },
+        "obstacleSkin": { "type": "string", "minLength": 1 },
+        "budgetMB": { "type": "number", "exclusiveMinimum": 0 },
+        "bake": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "samples": { "type": "integer", "minimum": 1 },
+            "sunSamples": { "type": "integer", "minimum": 1 },
+            "bounces": { "type": "integer", "minimum": 0, "maximum": 8 },
+            "denoise": { "type": "boolean" },
+            "neighbours": { "type": "integer", "minimum": 0, "maximum": 2 }
+          }
+        },
+        "lightmapCodec": {
+          "type": "object", "additionalProperties": false,
+          "description": "pack-time KTX2 codec of the lightmaps per sky (not a bake input). DESIGN 8.4 default: main uastc (UASTC + RDO + zstd), finale etc1s (ETC1S q255, dithered). Measured on a 1024x1024 testbed bake: UASTC about 730 KB, ETC1S about 200 KB; pack-world prints the projected 11-chunk total against the 5.0 MB line of DESIGN 3.8.",
+          "properties": { "main": { "enum": ["uastc", "etc1s"] }, "finale": { "enum": ["uastc", "etc1s"] } }
+        },
+        "notes": { "type": "string" }
+      },
+      "required": ["kind", "zone", "loop", "skies", "joinProfile", "materials", "windStrength", "grassPalette", "gateSkin", "obstacleSkin"]
+    },
+    "chunk": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "$schema": { "type": "string" },
+        "kind": { "const": "chunk" },
+        "id": { "$ref": "#/$defs/id" },
+        "theme": { "type": "string" },
+        "setPiece": { "type": "boolean" },
+        "length": { "const": 48 },
+        "seed": { "type": "integer" },
+        "atlas": { "type": "array", "prefixItems": [{ "enum": [1024, 2048] }, { "const": 1024 }], "minItems": 2, "maxItems": 2, "description": "[width, height]: 2048x1024 for set pieces" },
+        "terrain": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "sections": {
+              "type": "array", "minItems": 2,
+              "items": {
+                "type": "object", "additionalProperties": false,
+                "properties": {
+                  "d": { "type": "number", "minimum": 0, "maximum": 48 },
+                  "profile": { "oneOf": [{ "const": "join" }, { "$ref": "#/$defs/profile" }] }
+                },
+                "required": ["d", "profile"]
+              },
+              "description": "cross-sections along the chunk, blended with smoothstep; the first (d = 0) and last (d = 48) must be 'join'"
+            },
+            "noise": { "$ref": "#/$defs/noise" },
+            "layers": { "type": "array", "items": { "$ref": "#/$defs/id" }, "minItems": 2, "maxItems": 3 },
+            "paint": { "type": "array", "items": { "$ref": "#/$defs/paintOp" } },
+            "wetness": { "type": "array", "items": { "$ref": "#/$defs/paintOp" } }
+          },
+          "required": ["sections"]
+        },
+        "kit": { "type": "array", "items": { "$ref": "#/$defs/kitPlacement" } },
+        "scatter": { "type": "array", "items": { "$ref": "#/$defs/scatterRule" } },
+        "masks": { "type": "array", "items": { "$ref": "#/$defs/maskOp" } },
+        "water": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "properties": {
+              "tag": { "enum": ["river", "waterfall", "puddle", "shore"] },
+              "shape": { "$ref": "#/$defs/waterShape" },
+              "params": { "type": "object" }
+            },
+            "required": ["tag", "shape"]
+          }
+        },
+        "overhead": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "properties": {
+              "d": { "$ref": "#/$defs/range" },
+              "kind": { "enum": ["tunnel", "bridge", "arch", "canopy", "other"] },
+              "dipExposure": { "type": "boolean" }
+            },
+            "required": ["d", "kind"]
+          },
+          "description": "ranges with geometry above |x| <= 5.2 m (it must be >= 5.5 m high); chunk_build fails on undeclared overhead"
+        },
+        "emissive": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "properties": {
+              "group": { "$ref": "#/$defs/id" },
+              "color": { "$ref": "#/$defs/rgb" },
+              "intensity": { "type": "number", "minimum": 0 },
+              "skies": { "type": "array", "items": { "$ref": "#/$defs/skySlot" } }
+            },
+            "required": ["group", "color", "intensity"]
+          }
+        },
+        "movers": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "properties": {
+              "asset": { "type": "string", "minLength": 1 },
+              "path": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/vec3" }, "description": "[x, y, d] points" },
+              "period": { "type": "number", "exclusiveMinimum": 0 },
+              "phase": { "$ref": "#/$defs/pos01" }
+            },
+            "required": ["asset", "path", "period"]
+          }
+        },
+        "localLight": { "$ref": "#/$defs/hdrRgb", "description": "colour of probe channel B (tunnel, lamps)" },
+        "notes": { "type": "string" }
+      },
+      "required": ["kind", "id", "length", "terrain"]
+    }
+  }
+}

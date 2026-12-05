@@ -1,0 +1,272 @@
+{
+ "id": "grass_medium_02",
+ "kind": "grass",
+ "world": "common",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "grass_medium_02",
+  "url": "https://polyhaven.com/a/grass_medium_02",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/grass_medium_02/grass_medium_02_1k.gltf",
+   "polyhaven/grass_medium_02/textures/grass_medium_02_nor_gl_1k.jpg",
+   "polyhaven/grass_medium_02/textures/grass_medium_02_diff_1k.jpg",
+   "polyhaven/grass_medium_02/textures/grass_medium_02_arm_1k.jpg",
+   "polyhaven/grass_medium_02/grass_medium_02.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.8
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "grass_medium_02_lod0.glb",
+   "bytes": 34860,
+   "tris": 1250,
+   "maxTrisPerVariant": 250,
+   "target": 250
+  }
+ ],
+ "variants": [
+  {
+   "name": "grass_medium_02_a",
+   "bounds": {
+    "min": [
+     -0.059,
+     -0.003,
+     -0.056
+    ],
+    "max": [
+     0.058,
+     0.153,
+     0.064
+    ],
+    "center": [
+     -0.001,
+     0.075,
+     0.004
+    ],
+    "radius": 0.093,
+    "radiusXZ": 0.075,
+    "height": 0.155
+   },
+   "offsetApplied": [
+    -0.0049,
+    0,
+    0.0009
+   ],
+   "lod0": {
+    "mesh": "grass_medium_02_a",
+    "tris": 250,
+    "verts": 261,
+    "target": 250
+   }
+  },
+  {
+   "name": "grass_medium_02_b",
+   "bounds": {
+    "min": [
+     -0.064,
+     -0.004,
+     -0.102
+    ],
+    "max": [
+     0.11,
+     0.172,
+     0.085
+    ],
+    "center": [
+     0.023,
+     0.084,
+     -0.009
+    ],
+    "radius": 0.119,
+    "radiusXZ": 0.112,
+    "height": 0.176
+   },
+   "offsetApplied": [
+    -0.2111,
+    0,
+    0.0019
+   ],
+   "lod0": {
+    "mesh": "grass_medium_02_b",
+    "tris": 250,
+    "verts": 339,
+    "target": 250
+   }
+  },
+  {
+   "name": "grass_medium_02_c",
+   "bounds": {
+    "min": [
+     -0.146,
+     -0.003,
+     -0.165
+    ],
+    "max": [
+     0.113,
+     0.226,
+     0.081
+    ],
+    "center": [
+     -0.017,
+     0.111,
+     -0.042
+    ],
+    "radius": 0.186,
+    "radiusXZ": 0.167,
+    "height": 0.23
+   },
+   "offsetApplied": [
+    -0.4956,
+    0,
+    -0.0044
+   ],
+   "lod0": {
+    "mesh": "grass_medium_02_c",
+    "tris": 250,
+    "verts": 302,
+    "target": 250
+   }
+  },
+  {
+   "name": "grass_medium_02_d",
+   "bounds": {
+    "min": [
+     -0.137,
+     -0.002,
+     -0.165
+    ],
+    "max": [
+     0.129,
+     0.228,
+     0.196
+    ],
+    "center": [
+     -0.004,
+     0.113,
+     0.015
+    ],
+    "radius": 0.19,
+    "radiusXZ": 0.199,
+    "height": 0.229
+   },
+   "offsetApplied": [
+    -0.793,
+    0,
+    -0.0115
+   ],
+   "lod0": {
+    "mesh": "grass_medium_02_d",
+    "tris": 250,
+    "verts": 356,
+    "target": 250
+   }
+  },
+  {
+   "name": "grass_medium_02_e",
+   "bounds": {
+    "min": [
+     -0.21,
+     -0.003,
+     -0.176
+    ],
+    "max": [
+     0.13,
+     0.4,
+     0.209
+    ],
+    "center": [
+     -0.04,
+     0.198,
+     0.017
+    ],
+    "radius": 0.233,
+    "radiusXZ": 0.218,
+    "height": 0.403
+   },
+   "offsetApplied": [
+    -1.1095,
+    0,
+    -0.0011
+   ],
+   "lod0": {
+    "mesh": "grass_medium_02_e",
+    "tris": 250,
+    "verts": 337,
+    "target": 250
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "grass_medium_02",
+   "family": "leaf",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "grass_medium_02_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "grass_medium_02_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), no alpha",
+   "bytes": 23111
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.03,
+  "flutterScale": 0.6,
+  "frondBend": false,
+  "worldStrength": {
+   "jungle": 0.25,
+   "beach": 0.7,
+   "city": 0.3,
+   "tea-hills": 0.4,
+   "space": 0,
+   "common": null
+  },
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Grass clumps; GPU grass takes over beyond (no LOD1, DESIGN.md 11.2)."
+ ]
+}

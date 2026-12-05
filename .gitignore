@@ -1,0 +1,47 @@
+# dependencies
+node_modules/
+
+# Expo / web builds
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native build / artifacts
+/ios/
+/android/
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# Debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# Environment files
+.env
+.env.*
+!.env.example
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Isolated development database and generated demo credentials
+.local-data/
+
+# Generated bundled game; game/public contains the committed source assets.
+/backend/public/games/
+/.game-import-*/

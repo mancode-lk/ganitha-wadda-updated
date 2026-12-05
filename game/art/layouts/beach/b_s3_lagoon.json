@@ -1,0 +1,261 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "b_s3_lagoon",
+  "theme": "S3 Lagoon crossing: the boardwalk becomes a low timber bridge (pilings, cross beams, handrails at |x| 5.05, 0.95 m) over a calm lagoon that opens toward the sea behind a sand bar; an oruwa moored in the lagoon, palms on the higher ground",
+  "setPiece": true,
+  "length": 48,
+  "seed": 3203,
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 7,
+        "profile": "join"
+      },
+      {
+        "d": 14,
+        "profile": [
+          [-60, 3.4],
+          [-44, 2.2],
+          [-34, 0.6],
+          [-28, -0.9],
+          [-20, -1.4],
+          [-6, -1.4],
+          [6, -1.4],
+          [9.5, -0.9],
+          [11.5, 0],
+          [13, 0.14],
+          [16.5, 0.17],
+          [18, 0.11],
+          [19.5, 0.03],
+          [21.5, -0.25],
+          [25, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 34,
+        "profile": [
+          [-60, 3.4],
+          [-44, 2.2],
+          [-34, 0.6],
+          [-28, -0.9],
+          [-20, -1.4],
+          [-6, -1.4],
+          [6, -1.4],
+          [9.5, -0.9],
+          [11.5, 0],
+          [13, 0.14],
+          [16.5, 0.17],
+          [18, 0.11],
+          [19.5, 0.03],
+          [21.5, -0.25],
+          [25, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 41,
+        "profile": "join"
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.15,
+      "scale": 12,
+      "octaves": 3,
+      "fromX": 30,
+      "seed": 203
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [17.5, 60],
+        "side": "right",
+        "value": 1,
+        "feather": 2.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 1,
+        "x": [0, 30],
+        "side": "left",
+        "d": [9, 39],
+        "value": 0.9,
+        "feather": 3,
+        "noise": 0.4
+      },
+      {
+        "layer": 1,
+        "x": [0, 19],
+        "side": "right",
+        "d": [9, 39],
+        "value": 0.9,
+        "feather": 3,
+        "noise": 0.4
+      },
+      {
+        "layer": 2,
+        "x": [34, 60],
+        "side": "left",
+        "value": 0.85,
+        "feather": 4,
+        "noise": 0.6
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "bt_track_plain",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "bt_lagoon_bridge",
+      "pos": [0, 0, 0]
+    },
+    {
+      "asset": "bt_oruwa",
+      "pos": [-16, -0.78, 22],
+      "rotY": 12
+    }
+  ],
+  "water": [
+    {
+      "tag": "river",
+      "shape": {
+        "type": "polygon",
+        "points": [
+          [-46, 14.5],
+          [-20, 12.5],
+          [0, 12.5],
+          [9.6, 13.5],
+          [10.6, 24],
+          [9.6, 34.5],
+          [0, 35.5],
+          [-20, 35.5],
+          [-46, 33.5]
+        ],
+        "level": -0.42,
+        "flow": [1, 0, 0]
+      },
+      "params": {
+        "speed": 0.05,
+        "depth": 0.9,
+        "kind": "lagoon"
+      }
+    }
+  ],
+  "scatter": [
+    {
+      "species": "grass_bermuda_01",
+      "count": 16,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 14,
+      "d": [0, 8],
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 1
+    },
+    {
+      "species": "grass_bermuda_01",
+      "count": 16,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 14,
+      "d": [40, 48],
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 2
+    },
+    {
+      "species": "shrub_04",
+      "count": 8,
+      "band": "L2",
+      "side": "left",
+      "minX": 34,
+      "maxX": 44,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "seed": 3
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 4,
+      "band": "L2",
+      "side": "left",
+      "minX": 34,
+      "maxX": 44,
+      "scale": [0.85, 1.1],
+      "seed": 21
+    },
+    {
+      "species": "coconut_palm",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 36,
+      "maxX": 46,
+      "scale": [0.9, 1.1],
+      "seed": 22
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 2,
+      "band": "L2",
+      "side": "left",
+      "minX": 8,
+      "maxX": 20,
+      "d": [0, 6],
+      "scale": [0.85, 1],
+      "seed": 23
+    },
+    {
+      "species": "beach_palm_b",
+      "count": 2,
+      "band": "L2",
+      "side": "right",
+      "minX": 13,
+      "maxX": 17,
+      "d": [16, 32],
+      "scale": [0.85, 1],
+      "seed": 24
+    },
+    {
+      "species": "lambis_shell",
+      "count": 5,
+      "band": "L2",
+      "side": "right",
+      "minX": 12.5,
+      "maxX": 16.5,
+      "scale": [1.6, 2.4],
+      "seed": 25
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [34, 44],
+      "side": "left",
+      "value": 0.5,
+      "feather": 3,
+      "noise": 0.6
+    }
+  ]
+}

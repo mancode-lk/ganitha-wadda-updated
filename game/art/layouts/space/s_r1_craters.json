@@ -1,0 +1,324 @@
+{
+ "$schema": "../_schema.json",
+ "kind": "chunk",
+ "id": "s_r1_craters",
+ "theme": "R1 Open deck over craters: the deck runs on its struts across a crater floor",
+ "setPiece": false,
+ "length": 48,
+ "seed": 4101,
+ "terrain": {
+  "layers": [
+   "regolith",
+   "craters",
+   "rocks"
+  ],
+  "sections": [
+   {
+    "d": 0,
+    "profile": "join"
+   },
+   {
+    "d": 14,
+    "profile": [
+     [
+      -60,
+      6
+     ],
+     [
+      -45,
+      3
+     ],
+     [
+      -30,
+      0.5
+     ],
+     [
+      -20,
+      -2.5
+     ],
+     [
+      -14,
+      -3.6
+     ],
+     [
+      -8,
+      -4.4
+     ],
+     [
+      0,
+      -4.6
+     ],
+     [
+      8,
+      -4.4
+     ],
+     [
+      14,
+      -3.6
+     ],
+     [
+      20,
+      -2.5
+     ],
+     [
+      30,
+      0.5
+     ],
+     [
+      45,
+      3
+     ],
+     [
+      60,
+      6
+     ]
+    ]
+   },
+   {
+    "d": 34,
+    "profile": [
+     [
+      -60,
+      6
+     ],
+     [
+      -45,
+      3
+     ],
+     [
+      -30,
+      0.5
+     ],
+     [
+      -20,
+      -2.5
+     ],
+     [
+      -14,
+      -3.6
+     ],
+     [
+      -8,
+      -4.4
+     ],
+     [
+      0,
+      -4.6
+     ],
+     [
+      8,
+      -4.4
+     ],
+     [
+      14,
+      -3.6
+     ],
+     [
+      20,
+      -2.5
+     ],
+     [
+      30,
+      0.5
+     ],
+     [
+      45,
+      3
+     ],
+     [
+      60,
+      6
+     ]
+    ]
+   },
+   {
+    "d": 48,
+    "profile": "join"
+   }
+  ],
+  "noise": {
+   "amp": 1.4,
+   "scale": 14,
+   "octaves": 3,
+   "fromX": 16,
+   "seed": 4104
+  },
+  "paint": [
+   {
+    "layer": 1,
+    "x": [
+     0,
+     30
+    ],
+    "side": "both",
+    "value": 0.8,
+    "feather": 4,
+    "noise": 0.7
+   }
+  ]
+ },
+ "kit": [
+  {
+   "asset": "st_deck",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mesh": "track"
+  },
+  {
+   "asset": "st_struts",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "asset": "st_arch",
+   "pos": [
+    0,
+    0,
+    24
+   ]
+  },
+  {
+   "asset": "st_arch_holo",
+   "pos": [
+    0,
+    0,
+    24
+   ],
+   "castShadow": false
+  }
+ ],
+ "scatter": [
+  {
+   "species": "moon_rock_02",
+   "count": 4,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 11
+  },
+  {
+   "species": "moon_rock_04",
+   "count": 4,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 12
+  },
+  {
+   "species": "moon_rock_06",
+   "count": 4,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 13
+  },
+  {
+   "species": "moon_rock_07",
+   "count": 4,
+   "band": "L1",
+   "minX": 5.8,
+   "maxX": 14,
+   "scale": [
+    5,
+    14
+   ],
+   "cluster": 0.3,
+   "seed": 14
+  },
+  {
+   "species": "moon_rock_02",
+   "count": 3,
+   "band": "L2",
+   "minX": 16,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 31
+  },
+  {
+   "species": "moon_rock_04",
+   "count": 3,
+   "band": "L2",
+   "minX": 16,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 32
+  },
+  {
+   "species": "moon_rock_06",
+   "count": 3,
+   "band": "L2",
+   "minX": 16,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 33
+  },
+  {
+   "species": "moon_rock_07",
+   "count": 3,
+   "band": "L2",
+   "minX": 16,
+   "maxX": 46,
+   "scale": [
+    28,
+    90
+   ],
+   "spacing": 6,
+   "seed": 34
+  }
+ ],
+ "masks": [
+  {
+   "channel": "debris",
+   "x": [
+    5.2,
+    12
+   ],
+   "side": "both",
+   "value": 0.5,
+   "feather": 1,
+   "noise": 0.6
+  }
+ ],
+ "overhead": [
+  {
+   "d": [
+    23.1,
+    24.9
+   ],
+   "kind": "arch"
+  }
+ ]
+}

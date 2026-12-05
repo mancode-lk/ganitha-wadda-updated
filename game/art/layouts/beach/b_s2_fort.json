@@ -1,0 +1,231 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "b_s2_fort",
+  "theme": "S2 Fort-wall promenade: a coral-stone rampart with merlons along the left, a Galle-inspired gatehouse whose elliptical arch spans the boardwalk (piers at |x| >= 5.4 m, intrados >= 6.0 m), a short wall and round bastion on the beach side, an old round tower behind the rampart; no cannons",
+  "setPiece": true,
+  "length": 48,
+  "seed": 3202,
+  "atlas": [2048, 1024],
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 8,
+        "profile": [
+          [-60, 3.4],
+          [-44, 2.6],
+          [-30, 1.5],
+          [-20, 0.6],
+          [-15, 0.1],
+          [-13, 0],
+          [-6, 0],
+          [6, 0],
+          [12, 0.04],
+          [14.5, 0.1],
+          [17.1, 0.15],
+          [19.2, 0.11],
+          [20.7, 0.03],
+          [22.7, -0.25],
+          [26.2, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 40,
+        "profile": [
+          [-60, 3.4],
+          [-44, 2.6],
+          [-30, 1.5],
+          [-20, 0.6],
+          [-15, 0.1],
+          [-13, 0],
+          [-6, 0],
+          [6, 0],
+          [12, 0.04],
+          [14.5, 0.1],
+          [17.1, 0.15],
+          [19.2, 0.11],
+          [20.7, 0.03],
+          [22.7, -0.25],
+          [26.2, -0.7],
+          [32, -1.45],
+          [42, -2.3],
+          [60, -3.2]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.18,
+      "scale": 14,
+      "octaves": 3,
+      "fromX": 22,
+      "seed": 202
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [18.7, 60],
+        "side": "right",
+        "value": 1,
+        "feather": 2.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [16, 60],
+        "side": "left",
+        "value": 0.85,
+        "feather": 4,
+        "noise": 0.6
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "bt_track",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "bt_fort_gate",
+      "pos": [0, 0, 0]
+    }
+  ],
+  "scatter": [
+    {
+      "species": "grass_bermuda_01",
+      "count": 30,
+      "band": "L1",
+      "side": "left",
+      "minX": 13,
+      "maxX": 24,
+      "scale": [1.6, 2.4],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 1
+    },
+    {
+      "species": "grass_bermuda_01",
+      "count": 12,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.4,
+      "maxX": 7.8,
+      "scale": [1.4, 2],
+      "cluster": 0.6,
+      "spacing": 0.5,
+      "seed": 2
+    },
+    {
+      "species": "shrub_04",
+      "count": 8,
+      "band": "L2",
+      "side": "left",
+      "minX": 13,
+      "maxX": 26,
+      "scale": [2, 3],
+      "cluster": 0.5,
+      "seed": 3
+    },
+    {
+      "species": "modular_fort_01",
+      "variants": ["tower_round"],
+      "count": 1,
+      "band": "L2",
+      "side": "left",
+      "minX": 30,
+      "maxX": 36,
+      "d": [32, 44],
+      "scale": [1.3, 1.3],
+      "seed": 4
+    },
+    {
+      "species": "beach_palm_a",
+      "count": 3,
+      "band": "L2",
+      "side": "left",
+      "minX": 15,
+      "maxX": 30,
+      "scale": [0.85, 1.1],
+      "seed": 21
+    },
+    {
+      "species": "coconut_palm",
+      "count": 4,
+      "band": "L2",
+      "side": "left",
+      "minX": 18,
+      "maxX": 44,
+      "scale": [0.9, 1.1],
+      "seed": 22
+    },
+    {
+      "species": "beach_palm_b",
+      "count": 2,
+      "band": "L2",
+      "side": "right",
+      "minX": 10,
+      "maxX": 16,
+      "d": [34, 46],
+      "scale": [0.85, 1],
+      "seed": 23
+    },
+    {
+      "species": "namaqualand_boulder_04",
+      "count": 2,
+      "band": "L2",
+      "side": "right",
+      "minX": 24,
+      "maxX": 30,
+      "d": [18, 32],
+      "scale": [1.4, 2],
+      "seed": 24
+    },
+    {
+      "species": "lambis_shell",
+      "count": 6,
+      "band": "L1",
+      "side": "right",
+      "minX": 6,
+      "maxX": 16,
+      "d": [0, 18],
+      "scale": [1.6, 2.4],
+      "seed": 25
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [13, 40],
+      "side": "left",
+      "value": 0.5,
+      "feather": 3,
+      "noise": 0.6
+    },
+    {
+      "channel": "debris",
+      "x": [6, 24],
+      "side": "right",
+      "d": [0, 18],
+      "value": 0.4,
+      "feather": 2,
+      "noise": 0.6
+    }
+  ],
+  "overhead": [
+    {
+      "d": [21.5, 27.5],
+      "kind": "arch"
+    }
+  ]
+}

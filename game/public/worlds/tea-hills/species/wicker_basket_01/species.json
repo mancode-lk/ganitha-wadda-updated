@@ -1,0 +1,136 @@
+{
+ "id": "wicker_basket_01",
+ "kind": "prop",
+ "world": "tea-hills",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "wicker_basket_01",
+  "url": "https://polyhaven.com/a/wicker_basket_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/wicker_basket_01/wicker_basket_01_1k.gltf",
+   "polyhaven/wicker_basket_01/textures/wicker_basket_01_arm_1k.jpg",
+   "polyhaven/wicker_basket_01/textures/wicker_basket_01_nor_gl_1k.jpg",
+   "polyhaven/wicker_basket_01/textures/wicker_basket_01_diff_1k.jpg",
+   "polyhaven/wicker_basket_01/wicker_basket_01.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "wicker_basket_01_lod0.glb",
+   "bytes": 25716,
+   "tris": 1199,
+   "maxTrisPerVariant": 1199,
+   "target": 1200
+  },
+  {
+   "level": 1,
+   "file": "wicker_basket_01_lod1.glb",
+   "bytes": 14472,
+   "tris": 582,
+   "maxTrisPerVariant": 582,
+   "target": 600
+  }
+ ],
+ "variants": [
+  {
+   "name": "wicker_basket_01",
+   "bounds": {
+    "min": [
+     -0.189,
+     0.001,
+     -0.145
+    ],
+    "max": [
+     0.186,
+     0.114,
+     0.144
+    ],
+    "center": [
+     -0.002,
+     0.057,
+     -0.001
+    ],
+    "radius": 0.237,
+    "radiusXZ": 0.23,
+    "height": 0.114
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "wicker_basket_01",
+    "tris": 1199,
+    "verts": 2004,
+    "target": 1200
+   },
+   "lod1": {
+    "mesh": "wicker_basket_01",
+    "tris": 582,
+    "verts": 983,
+    "target": 600
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "wicker_basket_01",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.88,
+   "textures": {
+    "albedo": "wicker_basket_01_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "wicker_basket_01_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.88 (material roughnessFactor)",
+   "bytes": 70397
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Woven strands cannot survive decimation: voxel-remeshed shell (4 mm) with albedo x AO baked from the strands (no normal map, roughness 0.88)."
+ ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "ganitha.materials-index/1",
+  "generator": "scripts/assets/textures.mjs",
+  "built": "2026-11-29",
+  "pack": "tea-hills",
+  "totalBytes": 3116595,
+  "gpuBytesASTCIfAllResident": {
+    "low": 3495520,
+    "medium": 7689824,
+    "high": 7689824,
+    "ultra": 7689824
+  },
+  "budgets": {
+    "tea-hills": {
+      "budgetBytes": 3000000,
+      "bytes": 2767452
+    },
+    "tea-hills-foliage": {
+      "budgetBytes": 600000,
+      "bytes": 349143
+    }
+  },
+  "materials": [
+    {
+      "id": "bark_bluegum",
+      "class": "bark",
+      "family": "WorldMaterial",
+      "dir": "bark_bluegum/",
+      "bytes": 636034,
+      "maps": {
+        "albedoRough": "bark_bluegum/albedo_rough.ktx2",
+        "normal": "bark_bluegum/normal.ktx2"
+      },
+      "tilingMetres": [
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "id": "cobblestone_floor_08",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "cobblestone_floor_08/",
+      "bytes": 701172,
+      "maps": {
+        "albedoRough": "cobblestone_floor_08/albedo_rough.ktx2",
+        "normalHeight": "cobblestone_floor_08/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "LeafSet024",
+      "class": "foliage",
+      "family": "FoliageMaterial",
+      "dir": "LeafSet024/",
+      "bytes": 349143,
+      "maps": {
+        "albedoAlpha": "LeafSet024/albedo_alpha.ktx2",
+        "normalThickness": "LeafSet024/normal_thickness.ktx2"
+      },
+      "tilingMetres": null
+    },
+    {
+      "id": "mossy_stone_wall",
+      "class": "trim",
+      "family": "WorldMaterial",
+      "dir": "mossy_stone_wall/",
+      "bytes": 677188,
+      "maps": {
+        "albedoRough": "mossy_stone_wall/albedo_rough.ktx2",
+        "normal": "mossy_stone_wall/normal.ktx2"
+      },
+      "tilingMetres": [
+        2.6,
+        2.6
+      ]
+    },
+    {
+      "id": "rocky_trail",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "rocky_trail/",
+      "bytes": 753058,
+      "maps": {
+        "albedoRough": "rocky_trail/albedo_rough.ktx2",
+        "normalHeight": "rocky_trail/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    }
+  ]
+}

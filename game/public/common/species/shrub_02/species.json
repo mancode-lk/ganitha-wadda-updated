@@ -1,0 +1,228 @@
+{
+ "id": "shrub_02",
+ "kind": "plant",
+ "world": "common",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "shrub_02",
+  "url": "https://polyhaven.com/a/shrub_02",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/shrub_02/shrub_02_1k.gltf",
+   "polyhaven/shrub_02/textures/shrub_02_arm_1k.jpg",
+   "polyhaven/shrub_02/textures/shrub_02_nor_gl_1k.jpg",
+   "polyhaven/shrub_02/shrub_02.bin",
+   "polyhaven/shrub_02/textures/shrub_02_diff_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.2,
+  1.6
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "shrub_02_lod0.glb",
+   "bytes": 153456,
+   "tris": 14999,
+   "maxTrisPerVariant": 5000,
+   "target": 5000
+  },
+  {
+   "level": 1,
+   "file": "shrub_02_lod1.glb",
+   "bytes": 64412,
+   "tris": 4496,
+   "maxTrisPerVariant": 1500,
+   "target": 1500
+  }
+ ],
+ "variants": [
+  {
+   "name": "shrub_02_a",
+   "bounds": {
+    "min": [
+     -0.575,
+     -0.012,
+     -0.871
+    ],
+    "max": [
+     0.737,
+     1.677,
+     0.77
+    ],
+    "center": [
+     0.081,
+     0.833,
+     -0.05
+    ],
+    "radius": 0.995,
+    "radiusXZ": 0.924,
+    "height": 1.689
+   },
+   "offsetApplied": [
+    1.5176,
+    0,
+    0.0125
+   ],
+   "lod0": {
+    "mesh": "shrub_02_a",
+    "tris": 4999,
+    "verts": 3707,
+    "target": 5000
+   },
+   "lod1": {
+    "mesh": "shrub_02_a",
+    "tris": 1498,
+    "verts": 1351,
+    "target": 1500
+   }
+  },
+  {
+   "name": "shrub_02_b",
+   "bounds": {
+    "min": [
+     -0.588,
+     -0.008,
+     -0.475
+    ],
+    "max": [
+     0.522,
+     1.498,
+     0.805
+    ],
+    "center": [
+     -0.033,
+     0.745,
+     0.165
+    ],
+    "radius": 0.867,
+    "radiusXZ": 0.977,
+    "height": 1.506
+   },
+   "offsetApplied": [
+    -0.0385,
+    0,
+    0.041
+   ],
+   "lod0": {
+    "mesh": "shrub_02_b",
+    "tris": 5000,
+    "verts": 3472,
+    "target": 5000
+   },
+   "lod1": {
+    "mesh": "shrub_02_b",
+    "tris": 1500,
+    "verts": 1277,
+    "target": 1500
+   }
+  },
+  {
+   "name": "shrub_02_c",
+   "bounds": {
+    "min": [
+     -0.725,
+     -0.022,
+     -1.104
+    ],
+    "max": [
+     1.041,
+     1.293,
+     1.181
+    ],
+    "center": [
+     0.158,
+     0.635,
+     0.038
+    ],
+    "radius": 1.325,
+    "radiusXZ": 1.193,
+    "height": 1.315
+   },
+   "offsetApplied": [
+    -1.552,
+    0,
+    0.0255
+   ],
+   "lod0": {
+    "mesh": "shrub_02_c",
+    "tris": 5000,
+    "verts": 3866,
+    "target": 5000
+   },
+   "lod1": {
+    "mesh": "shrub_02_c",
+    "tris": 1498,
+    "verts": 1458,
+    "target": 1500
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "shrub_02",
+   "family": "leaf",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "shrub_02_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "shrub_02_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), no alpha",
+   "bytes": 61039
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.203,
+  "flutterScale": 1,
+  "frondBend": false,
+  "worldStrength": {
+   "jungle": 0.25,
+   "beach": 0.7,
+   "city": 0.3,
+   "tea-hills": 0.4,
+   "space": 0,
+   "common": null
+  },
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   10
+  ],
+  "lod1": [
+   10,
+   34.8
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

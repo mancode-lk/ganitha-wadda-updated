@@ -1,0 +1,34 @@
+{
+ "schema": "ganitha.sky-index/1",
+ "zone": "jungle",
+ "skies": {
+  "main": {
+   "levels": [
+    1,
+    7
+   ],
+   "json": "main/sky.json",
+   "source": "kloofendal_38d_partly_cloudy_puresky",
+   "timeOfDay": {
+    "id": "morning",
+    "label": "Morning"
+   },
+   "grade": "lush-morning",
+   "bytes": 2763307
+  },
+  "finale": {
+   "levels": [
+    8,
+    10
+   ],
+   "json": "finale/sky.json",
+   "source": "table_mountain_2_puresky",
+   "timeOfDay": {
+    "id": "golden-hour",
+    "label": "Golden hour"
+   },
+   "grade": "golden-shafts",
+   "bytes": 2795966
+  }
+ }
+}

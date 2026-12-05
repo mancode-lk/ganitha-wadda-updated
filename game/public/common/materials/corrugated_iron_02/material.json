@@ -1,0 +1,170 @@
+{
+  "schema": "ganitha.material/1",
+  "generator": "scripts/assets/textures.mjs",
+  "generatorVersion": 4,
+  "built": "2026-11-29",
+  "id": "corrugated_iron_02",
+  "world": "shared",
+  "class": "trim",
+  "classLabel": "Prop and structure material",
+  "family": "WorldMaterial",
+  "use": "Corrugated metal (ORM): City awnings; Tea Hills red-painted bungalow and factory roofs",
+  "priority": 0.2,
+  "trackLayer": false,
+  "alphaMode": "OPAQUE",
+  "doubleSided": false,
+  "tiling": {
+    "metres": [
+      2.6,
+      2.6
+    ],
+    "note": "World metres per texture repeat (estimate; confirm at lookdev). Terrain and track layers use 2 m (§8.5); kit materials include the 1.3x kid scale (§9.1)."
+  },
+  "uvConvention": "KTX2 is uploaded with flipY = false: texel row 0 is the top of the image (glTF convention, v = 0 at the top).",
+  "normalConvention": "OpenGL (+Y towards the top of the image), as a glTF normalTexture. With flipY = false and the derivative tangent frame use normalScale (1, -1) like GLTFLoader; with glTF vertex tangents use (1, 1).",
+  "maps": {
+    "albedoRough": {
+      "file": "albedo_rough.ktx2",
+      "width": 512,
+      "height": 512,
+      "levels": 10,
+      "bytes": 86437,
+      "encoding": "ETC1S",
+      "settings": {
+        "qualityLevel": 160,
+        "compressionLevel": 2,
+        "supercompression": "BasisLZ"
+      },
+      "colorSpace": "srgb",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "base colour (sRGB), texture AO pre-multiplied by factors.aoInAlbedo",
+        "a": "roughness (linear, perceptual roughness as authored)"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 349552,
+        "high": 349552,
+        "ultra": 349552
+      },
+      "verify": {
+        "psnrRGB": 39.93,
+        "psnrA": 37.86
+      }
+    },
+    "normal": {
+      "file": "normal.ktx2",
+      "width": 512,
+      "height": 512,
+      "levels": 10,
+      "bytes": 86172,
+      "encoding": "UASTC",
+      "settings": {
+        "uastcLevel": 1,
+        "rdo": 1,
+        "supercompression": "zstd 19",
+        "normalMapMode": true,
+        "mipRenormalize": true
+      },
+      "colorSpace": "linear",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "tangent-space normal XYZ, OpenGL convention (+Y towards the top of the image), n = rgb * 2 - 1"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 349552,
+        "high": 349552,
+        "ultra": 349552
+      },
+      "verify": {
+        "meanDeg": 1.23,
+        "p95Deg": 4.69
+      }
+    },
+    "orm": {
+      "file": "orm.ktx2",
+      "width": 512,
+      "height": 512,
+      "levels": 10,
+      "bytes": 47767,
+      "encoding": "ETC1S",
+      "settings": {
+        "qualityLevel": 160,
+        "compressionLevel": 2,
+        "supercompression": "BasisLZ"
+      },
+      "colorSpace": "linear",
+      "mipWrap": true,
+      "channels": {
+        "r": "ambient occlusion",
+        "g": "roughness",
+        "b": "metalness"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 349552,
+        "high": 349552,
+        "ultra": 349552
+      },
+      "verify": {
+        "psnrRGB": 31.69
+      }
+    }
+  },
+  "factors": {
+    "normalStrength": 1,
+    "roughness": 1,
+    "metalness": 1,
+    "aoInAlbedo": 0
+  },
+  "tierMaxSize": {
+    "low": 512,
+    "medium": 1024,
+    "high": 1024,
+    "ultra": 1024
+  },
+  "stats": {
+    "albedoMeanLinear": [
+      0.0997,
+      0.098,
+      0.083
+    ],
+    "roughnessMean": 0.521,
+    "roughnessMedian": 0.518,
+    "metalnessMax": 0.337,
+    "metalFraction": 0.9999,
+    "opaqueFraction": 1,
+    "albedoMeanSrgb": "#595851"
+  },
+  "notes": [],
+  "source": {
+    "site": "Poly Haven",
+    "page": "https://polyhaven.com/a/corrugated_iron_02",
+    "license": "CC0 1.0 Universal (public domain)",
+    "ledger": [
+      "polyhaven\\corrugated_iron_02\\corrugated_iron_02_diff_1k.jpg",
+      "polyhaven\\corrugated_iron_02\\corrugated_iron_02_nor_gl_1k.jpg",
+      "polyhaven\\corrugated_iron_02\\corrugated_iron_02_arm_1k.jpg"
+    ],
+    "resolution": "1024x1024"
+  }
+}

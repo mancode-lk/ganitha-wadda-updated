@@ -1,0 +1,97 @@
+{
+  "schema": "ganitha.materials-index/1",
+  "generator": "scripts/assets/textures.mjs",
+  "built": "2026-11-29",
+  "pack": "space",
+  "totalBytes": 1345533,
+  "gpuBytesASTCIfAllResident": {
+    "low": 3058640,
+    "medium": 5155792,
+    "high": 5155792,
+    "ultra": 5155792
+  },
+  "budgets": {
+    "space": {
+      "budgetBytes": 1600000,
+      "bytes": 1345533
+    }
+  },
+  "materials": [
+    {
+      "id": "aerial_rocks_02",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "aerial_rocks_02/",
+      "bytes": 205045,
+      "maps": {
+        "albedoRough": "aerial_rocks_02/albedo_rough.ktx2",
+        "normalHeight": "aerial_rocks_02/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        12,
+        12
+      ]
+    },
+    {
+      "id": "metal_plate_02",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "metal_plate_02/",
+      "bytes": 600787,
+      "maps": {
+        "albedoRough": "metal_plate_02/albedo_rough.ktx2",
+        "normalHeight": "metal_plate_02/normal_height.ktx2",
+        "orm": "metal_plate_02/orm.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "MetalPlates017A",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "MetalPlates017A/",
+      "bytes": 145837,
+      "maps": {
+        "albedoRough": "MetalPlates017A/albedo_rough.ktx2",
+        "normalHeight": "MetalPlates017A/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "moon_01",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "moon_01/",
+      "bytes": 137517,
+      "maps": {
+        "albedoRough": "moon_01/albedo_rough.ktx2",
+        "normalHeight": "moon_01/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "moon_meteor_01",
+      "class": "terrain",
+      "family": "TerrainMaterial",
+      "dir": "moon_meteor_01/",
+      "bytes": 256347,
+      "maps": {
+        "albedoRough": "moon_meteor_01/albedo_rough.ktx2",
+        "normalHeight": "moon_meteor_01/normal_height.ktx2"
+      },
+      "tilingMetres": [
+        6,
+        6
+      ]
+    }
+  ]
+}

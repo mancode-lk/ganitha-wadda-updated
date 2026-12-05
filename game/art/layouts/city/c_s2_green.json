@@ -1,0 +1,284 @@
+{
+  "$schema": "../_schema.json",
+  "kind": "chunk",
+  "id": "c_s2_green",
+  "theme": "S2 Seafront green: an open lawn on the right with food carts, benches and palms, the service road crossing it, the railway viaduct and the sea (WP10 ocean) beyond; kites (life); shophouses on the left",
+  "setPiece": true,
+  "length": 48,
+  "seed": 4202,
+  "atlas": [2048, 1024],
+  "terrain": {
+    "sections": [
+      {
+        "d": 0,
+        "profile": "join"
+      },
+      {
+        "d": 24,
+        "profile": [
+          [-60, 0.6],
+          [-40, 0.4],
+          [-25, 0.2],
+          [-17, 0.05],
+          [-9.4, 0],
+          [-6, 0],
+          [6, 0],
+          [9.4, 0],
+          [17, 0.06],
+          [24, 0.15],
+          [33, 0.3],
+          [35.5, 0.12],
+          [37, -0.4],
+          [42, -1.4],
+          [50, -2.4],
+          [60, -3]
+        ]
+      },
+      {
+        "d": 48,
+        "profile": "join"
+      }
+    ],
+    "noise": {
+      "amp": 0.12,
+      "scale": 18,
+      "octaves": 2,
+      "fromX": 38,
+      "seed": 202
+    },
+    "paint": [
+      {
+        "layer": 1,
+        "x": [18.5, 23.5],
+        "side": "right",
+        "value": 1,
+        "feather": 0.6,
+        "noise": 0.15
+      },
+      {
+        "layer": 2,
+        "x": [29.5, 35],
+        "side": "right",
+        "value": 0.85,
+        "feather": 1.5,
+        "noise": 0.5
+      },
+      {
+        "layer": 2,
+        "x": [24, 40],
+        "side": "left",
+        "value": 0.6,
+        "feather": 3,
+        "noise": 0.6
+      },
+      {
+        "layer": 2,
+        "x": [9.4, 18.3],
+        "side": "right",
+        "value": 1,
+        "feather": 0.8,
+        "noise": 0.3
+      },
+      {
+        "layer": 2,
+        "x": [23.7, 35],
+        "side": "right",
+        "value": 1,
+        "feather": 0.8,
+        "noise": 0.3
+      }
+    ]
+  },
+  "kit": [
+    {
+      "asset": "ct_road",
+      "pos": [0, 0, 0],
+      "mesh": "track"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [-6.7, 0.15, 4],
+      "rotY": 0,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [6.9, 0.15, 4],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [-6.7, 0.15, 20],
+      "rotY": 0,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [6.9, 0.15, 20],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [-6.7, 0.15, 36],
+      "rotY": 0,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_lamp",
+      "pos": [6.9, 0.15, 36],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_power_pole",
+      "pos": [-8, 0.15, 28],
+      "rotY": 90
+    },
+    {
+      "asset": "ct_wires",
+      "pos": [-8, 0.15, 0],
+      "castShadow": false
+    },
+    {
+      "asset": "ct_viaduct",
+      "pos": [27, 0, 0]
+    },
+    {
+      "asset": "cs_shop_d_red",
+      "pos": [-9, 0, 11],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "cs_shop_a_blue",
+      "pos": [-9, 0, 22.5],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "cs_shop_b_stucco",
+      "pos": [-9, 0, 32.5],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "cs_shop_c_yellow",
+      "pos": [-9, 0, 45],
+      "rotY": 180,
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_neon_board",
+      "pos": [-9, 0, 27.5],
+      "rotY": 180
+    },
+    {
+      "asset": "ct_neon_cup",
+      "pos": [-9, 0, 27.5],
+      "rotY": 180,
+      "material": "neon_amber",
+      "emissiveGroup": "dusk_lights"
+    },
+    {
+      "asset": "ct_food_cart",
+      "pos": [12, 0.05, 14],
+      "rotY": 0
+    },
+    {
+      "asset": "ct_food_cart",
+      "pos": [14.5, 0.05, 33],
+      "rotY": 20
+    },
+    {
+      "asset": "ct_bench",
+      "pos": [10.5, 0, 22],
+      "rotY": -90
+    },
+    {
+      "asset": "ct_bench",
+      "pos": [10.5, 0, 42],
+      "rotY": -90
+    }
+  ],
+  "scatter": [
+    {
+      "species": "coconut_palm",
+      "count": 4,
+      "band": "L2",
+      "side": "right",
+      "minX": 10,
+      "maxX": 17,
+      "scale": [0.85, 1.05],
+      "spacing": 8,
+      "seed": 61
+    },
+    {
+      "species": "grass_medium_02",
+      "count": 24,
+      "band": "L1",
+      "side": "right",
+      "minX": 9.6,
+      "maxX": 17.5,
+      "scale": [1.6, 2.2],
+      "cluster": 0.6,
+      "seed": 62
+    },
+    {
+      "species": "grass_medium_02",
+      "count": 14,
+      "band": "L2",
+      "side": "right",
+      "minX": 24,
+      "maxX": 34,
+      "scale": [1.6, 2.2],
+      "cluster": 0.6,
+      "seed": 63
+    },
+    {
+      "species": "metal_trash_can",
+      "count": 2,
+      "band": "L1",
+      "side": "left",
+      "minX": 5.8,
+      "maxX": 8.4,
+      "scale": [1.3, 1.3],
+      "spacing": 8,
+      "seed": 64
+    },
+    {
+      "species": "boulder_01",
+      "count": 5,
+      "band": "L2",
+      "side": "right",
+      "minX": 33.5,
+      "maxX": 37,
+      "scale": [1.6, 2.4],
+      "seed": 65
+    }
+  ],
+  "masks": [
+    {
+      "channel": "grass",
+      "x": [9.5, 35],
+      "side": "right",
+      "value": 0.85,
+      "feather": 1.5,
+      "noise": 0.4
+    }
+  ],
+  "water": [
+    {
+      "tag": "puddle",
+      "shape": {
+        "type": "ellipse",
+        "center": [-4.2, 8],
+        "radius": [0.8, 1.8],
+        "level": 0.008
+      }
+    }
+  ],
+  "emissive": [{"group":"dusk_lights","color":[1,0.76,0.48],"intensity":3,"skies":["finale"]}],
+  "localLight": [1, 0.76, 0.48]
+}

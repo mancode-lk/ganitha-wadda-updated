@@ -1,0 +1,151 @@
+{
+ "id": "root_cluster_01",
+ "kind": "rock",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "root_cluster_01",
+  "url": "https://polyhaven.com/a/root_cluster_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/root_cluster_01/root_cluster_01_1k.gltf",
+   "polyhaven/root_cluster_01/textures/root_cluster_01_arm_1k.jpg",
+   "polyhaven/root_cluster_01/textures/root_cluster_01_nor_gl_1k.jpg",
+   "polyhaven/root_cluster_01/textures/root_cluster_01_diff_1k.jpg",
+   "polyhaven/root_cluster_01/root_cluster_01.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  2
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "root_cluster_01_lod0.glb",
+   "bytes": 52972,
+   "tris": 3956,
+   "maxTrisPerVariant": 3956,
+   "target": 4000
+  },
+  {
+   "level": 1,
+   "file": "root_cluster_01_lod1.glb",
+   "bytes": 19476,
+   "tris": 991,
+   "maxTrisPerVariant": 991,
+   "target": 1000
+  }
+ ],
+ "variants": [
+  {
+   "name": "root_cluster_01",
+   "bounds": {
+    "min": [
+     -2.062,
+     -0.044,
+     -0.992
+    ],
+    "max": [
+     2.055,
+     1.464,
+     1.689
+    ],
+    "center": [
+     -0.004,
+     0.71,
+     0.348
+    ],
+    "radius": 2.204,
+    "radiusXZ": 2.246,
+    "height": 1.508
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "root_cluster_01",
+    "tris": 3956,
+    "verts": 4515,
+    "target": 4000
+   },
+   "lod1": {
+    "mesh": "root_cluster_01",
+    "tris": 991,
+    "verts": 1441,
+    "target": 1000
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "root_cluster_01",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.833,
+   "textures": {
+    "albedo": "root_cluster_01_albedo.ktx2",
+    "normal": "root_cluster_01_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "root_cluster_01_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.833 (material roughnessFactor)",
+   "bytes": 68816
+  },
+  {
+   "file": "root_cluster_01_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 33127
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   22
+  ],
+  "lod1": [
+   22,
+   77.1
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Buttress roots under the canopy giants (custom species, not in this pack)."
+ ]
+}

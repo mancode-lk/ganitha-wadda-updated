@@ -1,0 +1,126 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "footSand",
+ "class": "footstep",
+ "durationS": 0.7,
+ "notes": "Footsteps, Beach (§15): a sand kick (grains thrown back) and a pale puff.",
+ "budget": 3,
+ "emitters": [
+  {
+   "name": "grains",
+   "blend": "alpha",
+   "cells": [
+    29,
+    29
+   ],
+   "frameMode": "fixed",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    2,
+    2
+   ],
+   "shape": {
+    "type": "disc",
+    "radius": 0.06
+   },
+   "offset": [
+    0,
+    0.06,
+    0.05
+   ],
+   "dir": [
+    0,
+    0.9,
+    1
+   ],
+   "lifeS": [
+    0.35,
+    0.5
+   ],
+   "speedMps": [
+    1.4,
+    2.4
+   ],
+   "drag": 1.2,
+   "gravity": -9,
+   "sizeM": [
+    0.2,
+    0.28
+   ],
+   "sizeEnd": 1.1,
+   "rotationDeg": [
+    0,
+    360
+   ],
+   "colors": [
+    "#E8D3A8"
+   ],
+   "alpha": [
+    1,
+    0.6
+   ],
+   "fade": [
+    0,
+    0.6
+   ],
+   "inherit": 0.4
+  },
+  {
+   "name": "puff",
+   "blend": "alpha",
+   "cells": [
+    0,
+    7
+   ],
+   "frameMode": "random",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "offset": [
+    0,
+    0.08,
+    0.05
+   ],
+   "dir": [
+    0,
+    0.4,
+    1
+   ],
+   "lifeS": [
+    0.35,
+    0.5
+   ],
+   "speedMps": [
+    0.5,
+    0.9
+   ],
+   "drag": 3,
+   "sizeM": [
+    0.16,
+    0.22
+   ],
+   "sizeEnd": 2,
+   "colors": [
+    "#E8D3A8"
+   ],
+   "alpha": [
+    0.35,
+    0
+   ],
+   "fade": [
+    0.05,
+    0.25
+   ],
+   "inherit": 0.35,
+   "soft": true
+  }
+ ]
+}

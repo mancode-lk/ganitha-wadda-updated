@@ -1,0 +1,659 @@
+{
+ "$schema": "../_schema.json",
+ "kind": "chunk",
+ "id": "t_r3_pluckers",
+ "theme": "R3 Pluckers' path: a red laterite path between the rows, basket racks and tea chests",
+ "setPiece": false,
+ "length": 48,
+ "seed": 3301,
+ "terrain": {
+  "layers": [
+   "tea_rows",
+   "laterite",
+   "rocky_trail"
+  ],
+  "sections": [
+   {
+    "d": 0,
+    "profile": "join"
+   },
+   {
+    "d": 48,
+    "profile": "join"
+   }
+  ],
+  "noise": {
+   "amp": 0.5,
+   "scale": 9,
+   "octaves": 2,
+   "fromX": 17,
+   "seed": 3304
+  },
+  "paint": [
+   {
+    "layer": 1,
+    "x": [
+     -15.6,
+     -5.2
+    ],
+    "d": [
+     20,
+     26
+    ],
+    "value": 0.9,
+    "feather": 0.8,
+    "noise": 0.4
+   },
+   {
+    "layer": 1,
+    "x": [
+     14.2,
+     15.6
+    ],
+    "side": "left",
+    "value": 0.85,
+    "feather": 0.6,
+    "noise": 0.4
+   },
+   {
+    "layer": 2,
+    "x": [
+     24,
+     60
+    ],
+    "side": "right",
+    "value": 0.25,
+    "feather": 6,
+    "noise": 0.8
+   }
+  ]
+ },
+ "kit": [
+  {
+   "asset": "tt_track",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mesh": "track"
+  },
+  {
+   "asset": "tt_far_line",
+   "pos": [
+    22,
+    -2.4,
+    0
+   ]
+  },
+  {
+   "asset": "tt_pole",
+   "pos": [
+    -14.5,
+    0,
+    20
+   ]
+  },
+  {
+   "asset": "tt_wires",
+   "pos": [
+    -14.5,
+    0,
+    0
+   ],
+   "castShadow": false
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -6.4,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -6.4,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -6.4,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -6.4,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -8.2,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -8.2,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -8.2,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -8.2,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -10,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -10,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -10,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -10,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -11.8,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -11.8,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -11.8,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -11.8,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -13.6,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -13.6,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    -13.6,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    -13.6,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    6.4,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    8.2,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    18
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    8.2,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    8.2,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    10,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    11.8,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    11.8,
+    0,
+    6
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    11.8,
+    0,
+    18
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    11.8,
+    0,
+    30
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge6",
+   "pos": [
+    11.8,
+    0,
+    42
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    13.6,
+    0,
+    0
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    13.6,
+    0,
+    12
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    13.6,
+    0,
+    24
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_hedge12",
+   "pos": [
+    13.6,
+    0,
+    36
+   ],
+   "mesh": "structures"
+  },
+  {
+   "asset": "tt_basket_post",
+   "pos": [
+    -8.6,
+    0,
+    22
+   ],
+   "rotY": 90
+  },
+  {
+   "asset": "tt_chests",
+   "pos": [
+    -6.4,
+    0,
+    27.5
+   ]
+  },
+  {
+   "asset": "tt_marker",
+   "pos": [
+    -5.45,
+    0,
+    19.5
+   ]
+  },
+  {
+   "asset": "tt_marker",
+   "pos": [
+    -5.45,
+    0,
+    28.5
+   ]
+  }
+ ],
+ "scatter": [
+  {
+   "species": "weed_plant_02",
+   "count": 10,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    2.6,
+    3.4
+   ],
+   "cluster": 0.4,
+   "seed": 51
+  },
+  {
+   "species": "grass_medium_02",
+   "count": 16,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    1.2,
+    1.6
+   ],
+   "cluster": 0.5,
+   "seed": 52
+  },
+  {
+   "species": "flower_gazania",
+   "count": 10,
+   "band": "L1",
+   "minX": 5.2,
+   "maxX": 5.8,
+   "scale": [
+    1.2,
+    1.5
+   ],
+   "cluster": 0.6,
+   "seed": 53
+  },
+  {
+   "species": "silver_oak",
+   "count": 6,
+   "band": "L2",
+   "side": "left",
+   "minX": 16,
+   "maxX": 40,
+   "scale": [
+    0.85,
+    1.15
+   ],
+   "cluster": 0.1,
+   "spacing": 7,
+   "seed": 61
+  },
+  {
+   "species": "silver_oak",
+   "count": 3,
+   "band": "L2",
+   "side": "right",
+   "minX": 28,
+   "maxX": 40,
+   "scale": [
+    0.85,
+    1.15
+   ],
+   "cluster": 0.1,
+   "spacing": 7,
+   "seed": 62
+  },
+  {
+   "species": "wicker_basket_01",
+   "count": 4,
+   "band": "L1",
+   "side": "left",
+   "minX": 7.6,
+   "maxX": 10,
+   "d": [
+    20,
+    25
+   ],
+   "scale": [
+    2.6,
+    3
+   ],
+   "spacing": 0.8,
+   "seed": 63
+  },
+  {
+   "species": "grass_medium_02",
+   "count": 14,
+   "band": "L1",
+   "side": "left",
+   "minX": 6,
+   "maxX": 13,
+   "d": [
+    18,
+    30
+   ],
+   "scale": [
+    1.2,
+    1.6
+   ],
+   "seed": 64
+  }
+ ],
+ "masks": [
+  {
+   "channel": "grass",
+   "x": [
+    5.1,
+    6
+   ],
+   "side": "both",
+   "value": 0.6,
+   "feather": 0.4,
+   "noise": 0.5
+  },
+  {
+   "channel": "flowers",
+   "x": [
+    5.1,
+    6
+   ],
+   "side": "both",
+   "value": 0.35,
+   "feather": 0.4,
+   "noise": 0.6
+  },
+  {
+   "channel": "debris",
+   "x": [
+    14,
+    16
+   ],
+   "side": "both",
+   "value": 0.3,
+   "feather": 1,
+   "noise": 0.6
+  }
+ ]
+}

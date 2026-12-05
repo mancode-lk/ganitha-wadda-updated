@@ -1,0 +1,116 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "footEnergy",
+ "class": "footstep",
+ "durationS": 0.9,
+ "notes": "Footsteps, Space (§15): a violet energy print that glows and fades on the deck (violet, never gate cyan, R3).",
+ "budget": 2,
+ "emitters": [
+  {
+   "name": "print",
+   "blend": "add",
+   "cells": [
+    31,
+    31
+   ],
+   "frameMode": "fixed",
+   "billboard": "ground",
+   "anchor": "world",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "offset": [
+    0,
+    0.04,
+    0
+   ],
+   "lifeS": [
+    0.8,
+    0.8
+   ],
+   "speedMps": [
+    0,
+    0
+   ],
+   "sizeM": [
+    0.34,
+    0.34
+   ],
+   "sizeEnd": 1.15,
+   "rotationDeg": [
+    180,
+    180
+   ],
+   "colors": [
+    "#B48CFF"
+   ],
+   "alpha": [
+    0.9,
+    0
+   ],
+   "intensity": 1.8,
+   "fade": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "name": "spark",
+   "blend": "add",
+   "cells": [
+    10,
+    10
+   ],
+   "frameMode": "fixed",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "point"
+   },
+   "offset": [
+    0,
+    0.1,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "lifeS": [
+    0.3,
+    0.4
+   ],
+   "speedMps": [
+    0.4,
+    0.8
+   ],
+   "sizeM": [
+    0.2,
+    0.24
+   ],
+   "sizeEnd": 0.3,
+   "colors": [
+    "#B48CFF"
+   ],
+   "alpha": [
+    0.8,
+    0
+   ],
+   "intensity": 1.6,
+   "fade": [
+    0,
+    0.3
+   ]
+  }
+ ]
+}

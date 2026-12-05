@@ -1,0 +1,190 @@
+{
+ "id": "shrub_04",
+ "kind": "plant",
+ "world": "common",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "shrub_04",
+  "url": "https://polyhaven.com/a/shrub_04",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/shrub_04/shrub_04_1k.gltf",
+   "polyhaven/shrub_04/textures/shrub_04_nor_gl_1k.jpg",
+   "polyhaven/shrub_04/textures/shrub_04_diff_1k.jpg",
+   "polyhaven/shrub_04/textures/shrub_04_arm_1k.jpg",
+   "polyhaven/shrub_04/shrub_04.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  2,
+  3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "shrub_04_lod0.glb",
+   "bytes": 94648,
+   "tris": 7978,
+   "maxTrisPerVariant": 3995,
+   "target": 4000
+  },
+  {
+   "level": 1,
+   "file": "shrub_04_lod1.glb",
+   "bytes": 39796,
+   "tris": 1960,
+   "maxTrisPerVariant": 984,
+   "target": 1000
+  }
+ ],
+ "variants": [
+  {
+   "name": "shrub_04_a",
+   "bounds": {
+    "min": [
+     -0.114,
+     -0.003,
+     -0.066
+    ],
+    "max": [
+     0.129,
+     0.16,
+     0.064
+    ],
+    "center": [
+     0.007,
+     0.079,
+     -0.001
+    ],
+    "radius": 0.135,
+    "radiusXZ": 0.137,
+    "height": 0.162
+   },
+   "offsetApplied": [
+    -0.0895,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "shrub_04_a",
+    "tris": 3995,
+    "verts": 3096,
+    "target": 4000
+   },
+   "lod1": {
+    "mesh": "shrub_04_a",
+    "tris": 976,
+    "verts": 1107,
+    "target": 1000
+   }
+  },
+  {
+   "name": "shrub_04_b",
+   "bounds": {
+    "min": [
+     -0.15,
+     -0.006,
+     -0.074
+    ],
+    "max": [
+     0.141,
+     0.213,
+     0.072
+    ],
+    "center": [
+     -0.005,
+     0.104,
+     -0.001
+    ],
+    "radius": 0.159,
+    "radiusXZ": 0.151,
+    "height": 0.219
+   },
+   "offsetApplied": [
+    -0.4185,
+    0,
+    0.0011
+   ],
+   "lod0": {
+    "mesh": "shrub_04_b",
+    "tris": 3983,
+    "verts": 3353,
+    "target": 4000
+   },
+   "lod1": {
+    "mesh": "shrub_04_b",
+    "tris": 984,
+    "verts": 1304,
+    "target": 1000
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "shrub_04",
+   "family": "leaf",
+   "shaderFamily": "FoliageMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": true,
+   "roughness": 1,
+   "textures": {
+    "albedo": "shrub_04_albedo.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "shrub_04_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB), no alpha",
+   "bytes": 60690
+  }
+ ],
+ "vertexColors": "COLOR_0 is wind data, not colour (keep vertexColors off on stock materials)",
+ "wind": {
+  "vertexColors": "COLOR_0: R trunk flex (normalised height squared), G phase (per leaf/card/blade), B leaf-flutter mask, A baked AO",
+  "swayScale": 0.03,
+  "flutterScale": 1,
+  "frondBend": false,
+  "worldStrength": {
+   "jungle": 0.25,
+   "beach": 0.7,
+   "city": 0.3,
+   "tea-hills": 0.4,
+   "space": 0,
+   "common": null
+  },
+  "note": "sway = (0.6*sin(t*0.6 + phase*6.283) + gust) * R * swayScale * uWindStrength (metres along uWindDir); flutter = 0.03 * sin(t*6 + G*20) * B * flutterScale * uWindStrength along the normal (DESIGN.md 11.4)"
+ },
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   8
+  ],
+  "lod1": [
+   8,
+   30
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "Split variants: the source mesh holds several small plants side by side."
+ ]
+}

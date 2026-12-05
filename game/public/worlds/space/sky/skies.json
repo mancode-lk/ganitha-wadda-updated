@@ -1,0 +1,20 @@
+{
+ "schema": "ganitha.sky-index/1",
+ "zone": "space",
+ "skies": {
+  "main": {
+   "levels": [
+    41,
+    50
+   ],
+   "json": "main/sky.json",
+   "source": "ganitha_nebula",
+   "timeOfDay": {
+    "id": "deep-space",
+    "label": "Deep space"
+   },
+   "grade": "deep-space",
+   "bytes": 2670538
+  }
+ }
+}

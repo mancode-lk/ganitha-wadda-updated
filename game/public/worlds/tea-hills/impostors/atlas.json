@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "world": "tea-hills",
+ "generator": "scripts/assets/pack-world.mjs (impostorAtlas, WP07)",
+ "size": [
+  2048,
+  1024
+ ],
+ "frameSize": [
+  128,
+  256
+ ],
+ "columns": 16,
+ "rows": 4,
+ "usedRows": 2,
+ "frames": {
+  "count": 16,
+  "yawStepDeg": 22.5,
+  "elevationDeg": 5,
+  "convention": "column k = view from azimuth k*22.5 deg, measured in the species' local frame from +Z toward +X (glTF/three Y-up), camera 5 deg above the horizon, orthographic. Pick k = round(atan2(v.x, v.z) / 22.5deg) mod 16 for v = direction from the instance to the camera in instance space, and crossfade with the neighbour across 4 deg (DESIGN.md 11.3). Image right = the camera's right (frame 0 looks from +Z toward -Z with +X to the right)."
+ },
+ "textures": {
+  "albedo": {
+   "file": "atlas_albedo.ktx2",
+   "width": 2048,
+   "height": 1024,
+   "levels": 12,
+   "srgb": true,
+   "model": "ETC1S",
+   "channels": "RGB albedo (sRGB, unlit), A coverage (alpha test at 0.5)",
+   "bytes": 195460
+  },
+  "normalDepth": {
+   "file": "atlas_normal_depth.ktx2",
+   "width": 1024,
+   "height": 512,
+   "levels": 11,
+   "srgb": false,
+   "model": "ETC1S",
+   "channels": "RGB object-space normal in glTF axes (n*0.5+0.5), A depth: 0.5 - d/(2*radius), d = signed distance from the pivot plane toward the camera. Half the albedo resolution (64x128 per frame), same UVs",
+   "bytes": 101788
+  }
+ },
+ "rowsLayout": [
+  {
+   "row": 0,
+   "species": "silver_oak",
+   "variant": null,
+   "source": "catalog",
+   "quad": {
+    "width": 16.2863,
+    "height": 25.5047,
+    "bottom": -0.4367
+   },
+   "radius": 12.289,
+   "frames": 16
+  },
+  {
+   "row": 1,
+   "species": "eucalyptus",
+   "variant": null,
+   "source": "catalog",
+   "quad": {
+    "width": 20.6834,
+    "height": 29.019,
+    "bottom": -0.5763
+   },
+   "radius": 13.7867,
+   "frames": 16
+  }
+ ],
+ "rowOf": {
+  "silver_oak": 0,
+  "eucalyptus": 1
+ },
+ "quadNote": "Draw each frame on a vertical, camera-facing (Y-axis) quad of quad.width x quad.height metres at scale 1, bottom edge at quad.bottom (y), centred on the pivot; multiply by the instance scale. Atlas addressing: image row 0 is the top and KTX2 textures load with flipY = false, so in three.js UV space v = 0 is the top of the atlas. Frame (k, r) covers u in [k/16, (k+1)/16] and v in [r/4, (r+1)/4]; the quad's top edge samples v = r/4 and its bottom edge v = (r+1)/4. A species listed in rowOf under another species' row (share) uses that row's frames and quad.",
+ "sources": [
+  "LeafSet024",
+  "LeafSet026",
+  "bark_bluegum",
+  "bark_willow_02",
+  "custom"
+ ]
+}

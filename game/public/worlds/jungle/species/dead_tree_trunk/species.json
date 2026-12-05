@@ -1,0 +1,149 @@
+{
+ "id": "dead_tree_trunk",
+ "kind": "rock",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "dead_tree_trunk",
+  "url": "https://polyhaven.com/a/dead_tree_trunk",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/dead_tree_trunk/dead_tree_trunk_1k.gltf",
+   "polyhaven/dead_tree_trunk/textures/dead_tree_trunk_arm_1k.jpg",
+   "polyhaven/dead_tree_trunk/textures/dead_tree_trunk_diff_1k.jpg",
+   "polyhaven/dead_tree_trunk/textures/dead_tree_trunk_nor_gl_1k.jpg",
+   "polyhaven/dead_tree_trunk/dead_tree_trunk.bin"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "dead_tree_trunk_lod0.glb",
+   "bytes": 30208,
+   "tris": 1997,
+   "maxTrisPerVariant": 1997,
+   "target": 2000
+  },
+  {
+   "level": 1,
+   "file": "dead_tree_trunk_lod1.glb",
+   "bytes": 11312,
+   "tris": 500,
+   "maxTrisPerVariant": 500,
+   "target": 500
+  }
+ ],
+ "variants": [
+  {
+   "name": "dead_tree_trunk",
+   "bounds": {
+    "min": [
+     -1.539,
+     -0.028,
+     -0.171
+    ],
+    "max": [
+     1.512,
+     0.26,
+     0.104
+    ],
+    "center": [
+     -0.014,
+     0.116,
+     -0.033
+    ],
+    "radius": 1.531,
+    "radiusXZ": 1.539,
+    "height": 0.287
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "dead_tree_trunk",
+    "tris": 1997,
+    "verts": 2431,
+    "target": 2000
+   },
+   "lod1": {
+    "mesh": "dead_tree_trunk",
+    "tris": 500,
+    "verts": 733,
+    "target": 500
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "dead_tree_trunk",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.9,
+   "textures": {
+    "albedo": "dead_tree_trunk_albedo.ktx2",
+    "normal": "dead_tree_trunk_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "dead_tree_trunk_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.9 (material roughnessFactor)",
+   "bytes": 42555
+  },
+  {
+   "file": "dead_tree_trunk_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 16171
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   15.3
+  ],
+  "lod1": [
+   15.3,
+   53.6
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

@@ -1,0 +1,130 @@
+{
+ "format": "ig_vfx",
+ "version": 1,
+ "id": "waterfallSplash",
+ "class": "water",
+ "durationS": 1.1,
+ "notes": "Waterfall splash ring (§12.2): foam rings spreading on the pool, plus spray droplets.",
+ "budget": 4,
+ "emitters": [
+  {
+   "name": "ring",
+   "blend": "alpha",
+   "cells": [
+    48,
+    51
+   ],
+   "frameMode": "over_life",
+   "billboard": "ground",
+   "anchor": "world",
+   "count": [
+    1,
+    1
+   ],
+   "shape": {
+    "type": "box",
+    "size": [
+     0.6,
+     0,
+     2.2
+    ]
+   },
+   "offset": [
+    0,
+    0.05,
+    0
+   ],
+   "lifeS": [
+    0.9,
+    1.1
+   ],
+   "speedMps": [
+    0,
+    0
+   ],
+   "sizeM": [
+    2.2,
+    2.8
+   ],
+   "sizeEnd": 1.8,
+   "rotationDeg": [
+    0,
+    360
+   ],
+   "colors": [
+    "#F5F7FF"
+   ],
+   "alpha": [
+    0.75,
+    0
+   ],
+   "fade": [
+    0.05,
+    0.5
+   ]
+  },
+  {
+   "name": "spray",
+   "blend": "alpha",
+   "cells": [
+    55,
+    55
+   ],
+   "frameMode": "fixed",
+   "billboard": "camera",
+   "anchor": "world",
+   "count": [
+    3,
+    3
+   ],
+   "shape": {
+    "type": "box",
+    "size": [
+     0.6,
+     0.2,
+     2.4
+    ]
+   },
+   "offset": [
+    0,
+    0.4,
+    0
+   ],
+   "dir": [
+    0.5,
+    1,
+    0
+   ],
+   "lifeS": [
+    0.6,
+    0.9
+   ],
+   "speedMps": [
+    2,
+    4
+   ],
+   "drag": 0.6,
+   "gravity": -6,
+   "sizeM": [
+    0.6,
+    1
+   ],
+   "sizeEnd": 1.8,
+   "rotationDeg": [
+    0,
+    360
+   ],
+   "colors": [
+    "#F5F7FF"
+   ],
+   "alpha": [
+    0.5,
+    0
+   ],
+   "fade": [
+    0.05,
+    0.4
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+/* "Glass & Gold" design tokens (DESIGN §17.1-17.2). Imported first by styles.css.
+   The run HUD uses only --night, --glass*, --ink, --gold, --cyan, --mint and --coral: world accents
+   are for menus, the map and the level intro only. */
+
+@font-face {
+  font-family: 'Fredoka';
+  src: url('/fonts/fredoka-latin.woff2') format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+:root {
+  /* Base */
+  --ink: #f7faff;
+  --ink-2: #c9d6ea; /* secondary text on glass, 9.6:1 on --glass-deep */
+  --ink-3: #9fb2cc; /* tertiary text (hints), 6.4:1 on --glass */
+  --night: #0a1626;
+  --night-2: #12243b;
+  --glass: rgba(10, 22, 40, 0.78);
+  --glass-deep: rgba(8, 18, 34, 0.92);
+  --glass-hi: rgba(255, 255, 255, 0.14);
+  --glass-line: rgba(255, 255, 255, 0.1);
+
+  /* Rewards: gold runs #FFC94A -> #FFE7A3 */
+  --gold: #ffc94a;
+  --gold-hi: #ffe7a3;
+  --gold-deep: #c98a12;
+  --gold-ink: #3a2400; /* text on gold, 10:1 */
+  --gold-grad: linear-gradient(180deg, var(--gold-hi) 0%, var(--gold) 46%, #f2ab2a 100%);
+
+  /* Reserved language (R3): cyan = gates and focus, mint = correct, coral = wrong */
+  --cyan: #5ad7ff;
+  --mint: #3ee6a0;
+  --coral: #ff6b5a;
+
+  /* World accents: menus, map and level intro only */
+  --w-jungle: #46d27a;
+  --w-beach: #36c6f0;
+  --w-city: #ff8a4c;
+  --w-tea: #7fd36b;
+  --w-space: #a884ff;
+
+  /* Shape */
+  --r-sm: 20px;
+  --r-md: 24px;
+  --r-lg: 28px;
+  --r-pill: 999px;
+  /* Static shadows only: at most 2 per element, blur <= 16 px */
+  --shadow-panel: 0 10px 16px rgba(2, 8, 18, 0.45), inset 0 1px 0 var(--glass-hi);
+  --shadow-lift: 0 4px 10px rgba(2, 8, 18, 0.4), inset 0 1px 0 var(--glass-hi);
+
+  /* Motion: 160-320 ms on one spring-ish curve; Reduce motion zeroes it (styles.css) */
+  --ease: cubic-bezier(0.2, 0.9, 0.25, 1.15);
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 160ms;
+  --t-mid: 240ms;
+  --t-slow: 320ms;
+
+  /* Type */
+  --font: 'Fredoka', 'Trebuchet MS', 'Segoe UI', 'Noto Sans Sinhala', 'Noto Sans Tamil', sans-serif;
+  /* Fredoka's visible digit ink is about 70% of its CSS size. */
+  --fs-equation: clamp(59px, 15vw, 64px);
+  --fs-hud: 24px;
+  --fs-label: 13px;
+  --track-label: 0.12em;
+
+  /* Safe areas */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* The frosted look without backdrop-filter (§17.4): two gradients, the 1 px highlight and a
+     static noise PNG (public/ui/noise.png, 128 px, white at 0-10 % alpha). */
+  --frost: url('/ui/noise.png');
+  --glass-fill: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0) 42%), var(--frost), var(--glass);
+  --glass-deep-fill: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0) 40%), var(--glass-deep);
+}
+
+/* Colour assist (Settings): blue / orange instead of mint / coral, still with ✓ and ✗. */
+.assist {
+  --mint: #4aa8ff;
+  --coral: #ff9f1a;
+}

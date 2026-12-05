@@ -1,0 +1,149 @@
+{
+ "id": "lateral_sea_marker",
+ "kind": "prop",
+ "world": "beach",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "lateral_sea_marker",
+  "url": "https://polyhaven.com/a/lateral_sea_marker",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/lateral_sea_marker/lateral_sea_marker_1k.gltf",
+   "polyhaven/lateral_sea_marker/textures/lateral_sea_marker_arm_1k.jpg",
+   "polyhaven/lateral_sea_marker/lateral_sea_marker.bin",
+   "polyhaven/lateral_sea_marker/textures/lateral_sea_marker_diff_1k.jpg",
+   "polyhaven/lateral_sea_marker/textures/lateral_sea_marker_nor_gl_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "lateral_sea_marker_lod0.glb",
+   "bytes": 22660,
+   "tris": 1494,
+   "maxTrisPerVariant": 1494,
+   "target": 1500
+  },
+  {
+   "level": 1,
+   "file": "lateral_sea_marker_lod1.glb",
+   "bytes": 11152,
+   "tris": 500,
+   "maxTrisPerVariant": 500,
+   "target": 500
+  }
+ ],
+ "variants": [
+  {
+   "name": "lateral_sea_marker",
+   "bounds": {
+    "min": [
+     -1.502,
+     -1.271,
+     -1.502
+    ],
+    "max": [
+     1.502,
+     5.557,
+     1.502
+    ],
+    "center": [
+     0,
+     2.143,
+     0
+    ],
+    "radius": 3.451,
+    "radiusXZ": 1.506,
+    "height": 6.828
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "lateral_sea_marker",
+    "tris": 1494,
+    "verts": 1853,
+    "target": 1500
+   },
+   "lod1": {
+    "mesh": "lateral_sea_marker",
+    "tris": 500,
+    "verts": 742,
+    "target": 500
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "lateral_sea_marker",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.528,
+   "textures": {
+    "albedo": "lateral_sea_marker_albedo.ktx2",
+    "normal": "lateral_sea_marker_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "lateral_sea_marker_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.528 (material roughnessFactor)",
+   "bytes": 74885
+  },
+  {
+   "file": "lateral_sea_marker_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 16969
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   34.5
+  ],
+  "lod1": [
+   34.5,
+   120.8
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}

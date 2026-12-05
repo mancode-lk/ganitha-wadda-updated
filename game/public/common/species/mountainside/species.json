@@ -1,0 +1,151 @@
+{
+ "id": "mountainside",
+ "kind": "rock",
+ "world": "common",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "mountainside",
+  "url": "https://polyhaven.com/a/mountainside",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/mountainside/mountainside_1k.gltf",
+   "polyhaven/mountainside/textures/mountainside_arm_1k.jpg",
+   "polyhaven/mountainside/textures/mountainside_diff_1k.jpg",
+   "polyhaven/mountainside/mountainside.bin",
+   "polyhaven/mountainside/textures/mountainside_nor_gl_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  3,
+  30
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "mountainside_lod0.glb",
+   "bytes": 47628,
+   "tris": 3995,
+   "maxTrisPerVariant": 3995,
+   "target": 4000
+  },
+  {
+   "level": 1,
+   "file": "mountainside_lod1.glb",
+   "bytes": 19640,
+   "tris": 1000,
+   "maxTrisPerVariant": 1000,
+   "target": 1000
+  }
+ ],
+ "variants": [
+  {
+   "name": "mountainside",
+   "bounds": {
+    "min": [
+     -5.022,
+     -0.2,
+     -3.681
+    ],
+    "max": [
+     5.17,
+     10.32,
+     1.511
+    ],
+    "center": [
+     0.074,
+     5.06,
+     -1.085
+    ],
+    "radius": 6.925,
+    "radiusXZ": 5.878,
+    "height": 10.52
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "mountainside",
+    "tris": 3995,
+    "verts": 4058,
+    "target": 4000
+   },
+   "lod1": {
+    "mesh": "mountainside",
+    "tris": 1000,
+    "verts": 1462,
+    "target": 1000
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "mountainside",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.774,
+   "textures": {
+    "albedo": "mountainside_albedo.ktx2",
+    "normal": "mountainside_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "mountainside_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    1024,
+    1024
+   ],
+   "mips": 11,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.774 (material roughnessFactor)",
+   "bytes": 213889
+  },
+  {
+   "file": "mountainside_normal.ktx2",
+   "role": "normal",
+   "size": [
+    1024,
+    1024
+   ],
+   "mips": 11,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 291827
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   69.3
+  ],
+  "lod1": [
+   69.3,
+   242.4
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": [
+  "L3 ridges and L4 monolith parts; scaled up a lot, hence the 1k baked normal."
+ ]
+}

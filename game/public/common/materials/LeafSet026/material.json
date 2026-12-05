@@ -1,0 +1,146 @@
+{
+  "schema": "ganitha.material/1",
+  "generator": "scripts/assets/textures.mjs",
+  "generatorVersion": 4,
+  "built": "2026-11-29",
+  "id": "LeafSet026",
+  "world": "shared",
+  "class": "foliage",
+  "classLabel": "Foliage leaf atlas",
+  "family": "FoliageMaterial",
+  "use": "Undergrowth and vegetation cards",
+  "priority": 0.6,
+  "trackLayer": false,
+  "alphaMode": "MASK",
+  "doubleSided": true,
+  "tiling": {
+    "metres": null,
+    "note": "Atlas: UV-mapped by the species or kit builder, not tiled."
+  },
+  "uvConvention": "KTX2 is uploaded with flipY = false: texel row 0 is the top of the image (glTF convention, v = 0 at the top).",
+  "normalConvention": "OpenGL (+Y towards the top of the image), as a glTF normalTexture. With flipY = false and the derivative tangent frame use normalScale (1, -1) like GLTFLoader; with glTF vertex tangents use (1, 1).",
+  "maps": {
+    "albedoAlpha": {
+      "file": "albedo_alpha.ktx2",
+      "width": 1024,
+      "height": 512,
+      "levels": 11,
+      "bytes": 211934,
+      "encoding": "UASTC",
+      "settings": {
+        "uastcLevel": 1,
+        "rdo": 1,
+        "supercompression": "zstd 19",
+        "normalMapMode": false,
+        "mipRenormalize": false
+      },
+      "colorSpace": "srgb",
+      "mipWrap": false,
+      "channels": {
+        "rgb": "base colour (sRGB); colour is dilated past the alpha edge so mips do not halo",
+        "a": "opacity / coverage (linear)"
+      },
+      "skipLevels": {
+        "low": 1,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 174800,
+        "medium": 699088,
+        "high": 699088,
+        "ultra": 699088
+      },
+      "verify": {
+        "psnrRGB": 45.38,
+        "psnrA": 45.72
+      }
+    },
+    "normalThickness": {
+      "file": "normal_thickness.ktx2",
+      "width": 1024,
+      "height": 512,
+      "levels": 11,
+      "bytes": 280451,
+      "encoding": "UASTC",
+      "settings": {
+        "uastcLevel": 1,
+        "rdo": 1,
+        "supercompression": "zstd 19",
+        "normalMapMode": false,
+        "mipRenormalize": false
+      },
+      "colorSpace": "linear",
+      "mipWrap": false,
+      "channels": {
+        "r": "normal X",
+        "g": "normal Y (OpenGL, +Y towards the top of the image)",
+        "b": "translucency amount (the \"thickness\" term of §8.2, 1 = thin leaf)",
+        "a": "unused (1)",
+        "z": "rebuild: z = sqrt(saturate(1 - x*x - y*y)) with xy = rg * 2 - 1"
+      },
+      "skipLevels": {
+        "low": 1,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 174800,
+        "medium": 699088,
+        "high": 699088,
+        "ultra": 699088
+      },
+      "verify": {
+        "meanDeg": 1.05,
+        "p95Deg": 4.84,
+        "psnrB": 38.06
+      }
+    }
+  },
+  "factors": {
+    "normalStrength": 1,
+    "roughness": 0.424,
+    "alphaCutoff": 0.5,
+    "metalness": 0,
+    "aoInAlbedo": 0
+  },
+  "tierMaxSize": {
+    "low": 512,
+    "medium": 1024,
+    "high": 2048,
+    "ultra": 2048
+  },
+  "stats": {
+    "albedoMeanLinear": [
+      0.0933,
+      0.1928,
+      0.0142
+    ],
+    "roughnessMean": 0.428,
+    "roughnessMedian": 0.424,
+    "metalnessMax": 0,
+    "metalFraction": 0,
+    "opaqueFraction": 0.2797,
+    "albedoMeanSrgb": "#567a20",
+    "height": {
+      "p01": 0.231,
+      "p50": 0.533,
+      "p99": 0.804
+    }
+  },
+  "notes": [
+    "Source displacement not shipped: only terrain layers carry height.",
+    "Roughness map reduced to a constant (factors.roughness, median inside the alpha mask): §8.2 allows 2 fetches."
+  ],
+  "source": {
+    "site": "ambientCG",
+    "page": "https://ambientcg.com/view?id=LeafSet026",
+    "license": "CC0 1.0 Universal (public domain)",
+    "ledger": [
+      "ambientcg\\LeafSet026\\LeafSet026_2K-JPG.zip"
+    ],
+    "resolution": "2048x1024"
+  }
+}

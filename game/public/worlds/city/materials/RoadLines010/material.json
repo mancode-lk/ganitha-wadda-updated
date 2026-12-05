@@ -1,0 +1,142 @@
+{
+  "schema": "ganitha.material/1",
+  "generator": "scripts/assets/textures.mjs",
+  "generatorVersion": 4,
+  "built": "2026-11-29",
+  "id": "RoadLines010",
+  "world": "city",
+  "class": "decal",
+  "classLabel": "Decal with alpha",
+  "family": "Decal",
+  "use": "Lane paint decals",
+  "priority": 0.7,
+  "trackLayer": false,
+  "alphaMode": "BLEND",
+  "doubleSided": false,
+  "tiling": {
+    "metres": [
+      4,
+      4
+    ],
+    "note": "World metres per texture repeat (estimate; confirm at lookdev). Terrain and track layers use 2 m (§8.5); kit materials include the 1.3x kid scale (§9.1)."
+  },
+  "uvConvention": "KTX2 is uploaded with flipY = false: texel row 0 is the top of the image (glTF convention, v = 0 at the top).",
+  "normalConvention": "OpenGL (+Y towards the top of the image), as a glTF normalTexture. With flipY = false and the derivative tangent frame use normalScale (1, -1) like GLTFLoader; with glTF vertex tangents use (1, 1).",
+  "maps": {
+    "albedoAlpha": {
+      "file": "albedo_alpha.ktx2",
+      "width": 1024,
+      "height": 1024,
+      "levels": 11,
+      "bytes": 68270,
+      "encoding": "ETC1S",
+      "settings": {
+        "qualityLevel": 192,
+        "compressionLevel": 2,
+        "supercompression": "BasisLZ"
+      },
+      "colorSpace": "srgb",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "base colour (sRGB); colour is dilated past the alpha edge so mips do not halo",
+        "a": "opacity / coverage (linear)"
+      },
+      "skipLevels": {
+        "low": 1,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 1398128,
+        "high": 1398128,
+        "ultra": 1398128
+      },
+      "verify": {
+        "psnrRGB": 48.42,
+        "psnrA": 41.19
+      }
+    },
+    "normal": {
+      "file": "normal.ktx2",
+      "width": 512,
+      "height": 512,
+      "levels": 10,
+      "bytes": 53963,
+      "encoding": "UASTC",
+      "settings": {
+        "uastcLevel": 1,
+        "rdo": 1,
+        "supercompression": "zstd 19",
+        "normalMapMode": true,
+        "mipRenormalize": true
+      },
+      "colorSpace": "linear",
+      "mipWrap": true,
+      "channels": {
+        "rgb": "tangent-space normal XYZ, OpenGL convention (+Y towards the top of the image), n = rgb * 2 - 1"
+      },
+      "skipLevels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "ultra": 0
+      },
+      "gpuBytesASTC": {
+        "low": 349552,
+        "medium": 349552,
+        "high": 349552,
+        "ultra": 349552
+      },
+      "verify": {
+        "meanDeg": 0.25,
+        "p95Deg": 1.62
+      }
+    }
+  },
+  "factors": {
+    "normalStrength": 1,
+    "roughness": 0.549,
+    "alphaCutoff": null,
+    "metalness": 0,
+    "aoInAlbedo": 0
+  },
+  "tierMaxSize": {
+    "low": 512,
+    "medium": 1024,
+    "high": 1024,
+    "ultra": 1024
+  },
+  "stats": {
+    "albedoMeanLinear": [
+      0.4833,
+      0.4851,
+      0.4538
+    ],
+    "roughnessMean": 0.526,
+    "roughnessMedian": 0.549,
+    "metalnessMax": 0,
+    "metalFraction": 0,
+    "opaqueFraction": 0.0388,
+    "albedoMeanSrgb": "#b9b9b4",
+    "height": {
+      "p01": 0.196,
+      "p50": 0.596,
+      "p99": 0.796
+    }
+  },
+  "notes": [
+    "Source displacement not shipped: only terrain layers carry height.",
+    "Roughness map reduced to a constant (factors.roughness, median inside the alpha mask): §8.2 allows 2 fetches."
+  ],
+  "source": {
+    "site": "ambientCG",
+    "page": "https://ambientcg.com/view?id=RoadLines010",
+    "license": "CC0 1.0 Universal (public domain)",
+    "ledger": [
+      "ambientcg\\RoadLines010\\RoadLines010_1K-JPG.zip"
+    ],
+    "resolution": "1024x1024"
+  }
+}

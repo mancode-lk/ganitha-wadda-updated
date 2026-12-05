@@ -1,0 +1,149 @@
+{
+ "id": "tree_stump_01",
+ "kind": "rock",
+ "world": "jungle",
+ "version": 1,
+ "source": {
+  "provider": "polyhaven",
+  "id": "tree_stump_01",
+  "url": "https://polyhaven.com/a/tree_stump_01",
+  "license": "CC0 1.0 Universal (public domain)",
+  "ledgerFiles": [
+   "polyhaven/tree_stump_01/tree_stump_01_1k.gltf",
+   "polyhaven/tree_stump_01/tree_stump_01.bin",
+   "polyhaven/tree_stump_01/textures/tree_stump_01_nor_gl_1k.jpg",
+   "polyhaven/tree_stump_01/textures/tree_stump_01_arm_1k.jpg",
+   "polyhaven/tree_stump_01/textures/tree_stump_01_diff_1k.jpg"
+  ]
+ },
+ "units": "metres, glTF Y-up; each variant is its own node at the origin: x/z centred on its base (or kept at the source pivot), y = 0 is the ground",
+ "recommendedScale": [
+  1.3,
+  1.3
+ ],
+ "lods": [
+  {
+   "level": 0,
+   "file": "tree_stump_01_lod0.glb",
+   "bytes": 28356,
+   "tris": 1492,
+   "maxTrisPerVariant": 1492,
+   "target": 1500
+  },
+  {
+   "level": 1,
+   "file": "tree_stump_01_lod1.glb",
+   "bytes": 11568,
+   "tris": 399,
+   "maxTrisPerVariant": 399,
+   "target": 400
+  }
+ ],
+ "variants": [
+  {
+   "name": "tree_stump_01",
+   "bounds": {
+    "min": [
+     -0.784,
+     -0.193,
+     -0.759
+    ],
+    "max": [
+     0.641,
+     0.375,
+     0.826
+    ],
+    "center": [
+     -0.072,
+     0.091,
+     0.034
+    ],
+    "radius": 0.954,
+    "radiusXZ": 0.98,
+    "height": 0.568
+   },
+   "offsetApplied": [
+    0,
+    0,
+    0
+   ],
+   "lod0": {
+    "mesh": "tree_stump_01",
+    "tris": 1492,
+    "verts": 2151,
+    "target": 1500
+   },
+   "lod1": {
+    "mesh": "tree_stump_01",
+    "tris": 399,
+    "verts": 717,
+    "target": 400
+   }
+  }
+ ],
+ "materials": [
+  {
+   "name": "tree_stump_01",
+   "family": "world",
+   "shaderFamily": "WorldMaterial",
+   "alphaMode": "OPAQUE",
+   "doubleSided": false,
+   "roughness": 0.91,
+   "textures": {
+    "albedo": "tree_stump_01_albedo.ktx2",
+    "normal": "tree_stump_01_normal.ktx2"
+   }
+  }
+ ],
+ "textures": [
+  {
+   "file": "tree_stump_01_albedo.ktx2",
+   "role": "albedo",
+   "size": [
+    512,
+    512
+   ],
+   "mips": 10,
+   "colorSpace": "srgb",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "RGB albedo (sRGB, AO pre-multiplied), no alpha; constant roughness 0.91 (material roughnessFactor)",
+   "bytes": 73014
+  },
+  {
+   "file": "tree_stump_01_normal.ktx2",
+   "role": "normal",
+   "size": [
+    256,
+    256
+   ],
+   "mips": 9,
+   "colorSpace": "linear",
+   "ktx2": "ETC1S",
+   "supercompression": "BasisLZ",
+   "channels": "tangent-space normal, OpenGL convention (+Y up), RGB",
+   "bytes": 32904
+  }
+ ],
+ "vertexColors": "none",
+ "wind": null,
+ "impostor": null,
+ "lodDistances": {
+  "lod0": [
+   0,
+   9.5
+  ],
+  "lod1": [
+   9.5,
+   33.4
+  ],
+  "crossfade": 3
+ },
+ "checks": {
+  "lod0": true,
+  "lod1": true,
+  "texturesKTX2": true,
+  "glbParsedWithMeshoptDecoder": true
+ },
+ "notes": []
+}
